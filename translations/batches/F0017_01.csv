@@ -1,0 +1,67 @@
+jp_text,en_text,id
+"[FF18]：ともに戦い
+ワシも楽しませてもらったぞ
+では、さらばじゃ[WAIT]","[FF18]: Fighting beside you
+was a fine diversion.
+Farewell, then.[WAIT]",4151
+"[FF18]：人間にここまで
+つきあったんだ、ありがたく思いな
+さらばだ[SP]また会おうぜ[WAIT]","[FF18]: Be grateful I stuck with
+a human this long.
+Later. See you around.[WAIT]",4152
+"[FF18]：ヒーホー！！
+[FF04][SP]これでお別れかーい
+じゃあ、げんきでね！[SP]バッハハーイ！[WAIT]","[FF18]: Hee-ho!!
+[FF04], is this goodbye-ho?
+Take care! Bye-bye-ho![WAIT]",4153
+"[FF18]：ミジカイ[SP]ツキアイ
+ダッタガ[SP]オマエノコトハ忘レヌ
+サラバダ！[WAIT]","[FF18]: Our time was short.
+But you I shall not forget.
+Farewell![WAIT]",4154
+"[FF18]：これで、あなたへの
+加護は終わりにしてよいのですか？
+では、失礼します[SP]さようなら[WAIT]","[FF18]: So my protection
+over you ends here?
+Then I take my leave. Farewell.[WAIT]",4155
+"[FF18]：忠誠を誓った
+貴殿ともお別れか[SP]再会を約して
+立ち去るとしよう[SP]さらばだ[WAIT]","[FF18]: So I part from you,
+to whom I swore loyalty. Until
+we meet again. Farewell.[WAIT]",4156
+"[FF18]：共に戦いし
+貴様のこと[SP]決して忘れぬぞ
+さらば・・・[WAIT]","[FF18]: Comrade in battle,
+I shall never forget you.
+Farewell...[WAIT]",4157
+"[FF18]：わらわもそなたのこと
+忘れぬゆえ、そなたもわらわのこと
+忘れずにおいてたもれ[SP]さらばじゃ[WAIT]","[FF18]: I shall not forget thee,
+so thou must not forget me
+either. Farewell.[WAIT]",4158
+"[FF18]：私、あなたのこと
+好きになっちゃったみたい
+また会いましょう・・・じゃあね★[WAIT]","[FF18]: I think I've fallen
+for you. Let's meet again...
+Bye now![WAIT]",4159
+"[FF18]：アタシ別れたくなーい！
+でもお別れだよね、やさしくしてくれて
+サンキュー[SP]バイバイ！[WAIT]","[FF18]: I don't wanna say bye!
+But I guess I have to. Thanks
+for being sweet. Bye-bye![WAIT]",4160
+"[FF18]：お前ともこれで
+おわがれなのがー[SP]ざよならなろれ
+ウォーーー！[WAIT]","[FF18]: Sho thish ish...
+goo-goodbye? Shee ya...
+Waaaaaah![WAIT]",4161
+"[FF18]：あなたと一緒で
+アタシ楽しかったよ、思い出ありがとう
+じゃあねー[SP]バイバーイ！[WAIT]","[FF18]: I had fun with you!
+Thanks for the memories.
+See ya! Bye-byeee![WAIT]",4162
+"仲魔がいっぱいだ
+誰か外すか？","You have too many allies.
+Dismiss one?",4163
+どの仲魔を外しますか？,Dismiss which ally?,4164
+この仲魔を外しますか？[FF72],Dismiss this ally?[FF72],4165
+仲魔にするのをあきらめますか？,Give up recruiting it?,4166

@@ -1,0 +1,536 @@
+jp_text,en_text,id
+ラ屈,,4
+ラ初屈,,5
+す：。っ・○,,28
+初転転初弥,,89
+屈ラ,,90
+ララ屈転初転弥,,91
+[FF04]は箱を開けた[WAIT],[FF04] opened the box.[WAIT],95
+"[PAGE][FF6F]は
+£[FF71]を手に入れた[WAIT]","[PAGE][FF6F] obtained
+£[FF71].[WAIT]",96
+"[PAGE][FF6F]は
+[FF71]ＭＡＧを手に入れた[WAIT]","[PAGE][FF6F] obtained
+[FF71] MAG.[WAIT]",97
+"[PAGE][FF6F]は
+”[FF1B]”を手に入れた[WAIT]","[PAGE][FF6F] obtained
+""[FF1B]"".[WAIT]",98
+しまった！[SP]トラップだ！！[WAIT],Oh no! It's a trap!![WAIT],99
+"[PAGE][FF6F]は
+ダメージを受けた[WAIT]","[PAGE][FF6F]
+took damage.[WAIT]",100
+"[PAGE][FF70]は
+毒を喰った[WAIT]","[PAGE][FF70]
+was poisoned.[WAIT]",101
+"[PAGE][FF70]は
+驚いてＣＯＭＰに戻った[WAIT]","[PAGE][FF70] was startled
+and fled back into the COMP.[WAIT]",102
+"[PAGE][FF6F]は
+”[FF1B]”を見つけた[WAIT][PAGE]…しかし、持ち物がイッパイで
+持ち切れなかった[WAIT]","[PAGE][FF6F] found
+""[FF1B]"".[WAIT][PAGE]...But the inventory was full,
+so there was no room to carry it.[WAIT]",103
+＞非常口から外に出ますか？,＞Go out through the emergency exit?,109
+"[PAGE]レイコ：まるで神殿みたい
+……ハザマ君らしいわ
+こんな物造るなんて…[WAIT]","[PAGE]Reiko: It's like a temple...
+How like Hazama, to build
+something like this...[WAIT]",111
+"[PAGE]ユミ：やっと学校から出た
+ここからホントの魔界ってわけね[WAIT]","[PAGE]Yumi: We're finally out of school.
+So this is the real Makai, huh?[WAIT]",112
+"[PAGE]チャーリー：さぁ、ガッコから魔界に出た
+いよいよ本番だ[FF04]
+戻るなら今のうちだぜ[WAIT]","[PAGE]Charlie: Well, we're outta school
+and in the Makai. Showtime, [FF04].
+Last chance to turn back.[WAIT]",113
+弥弥,,114
+屈初,,115
+ラ弥転ラ,,116
+[PAGE]次元が歪んでいる！！[WAIT],[PAGE]Space itself is warped!![WAIT],117
+"[PAGE]次元の裂け目が広がり
+先に進めない……[WAIT]","[PAGE]The dimensional rift has widened.
+There's no going any further...[WAIT]",118
+弥転ラ,,121
+転ラ,,126
+転弥,,140
+ラ初,,141
+屈ラ転,,142
+"八幡先生：[FF04]か
+よくそんなに落ち着いていられるな[WAIT][PAGE]僕はもう、どうしたらいいか
+わからんよ……[WAIT][PAGE]せっかくボーナスで
+新型ノートパソコン買ったばかり
+なのに…[WAIT][PAGE]いや、そんな事気にしてる時じゃない
+…あぁ、ぼくは教師シッカクだあ
+こんな時に何もできない……[WAIT][PAGE]どうすればいいんだ……[WAIT]","Mr. Yahata: Oh, [FF04].
+How can you stay so calm?[WAIT][PAGE]I just don't know what to do
+anymore...[WAIT][PAGE]And I'd just bought a new laptop
+with my bonus, too...[WAIT][PAGE]No, this is no time to worry
+about that... I'm a failure as a
+teacher. I can't do a thing...[WAIT][PAGE]What am I supposed to do...?[WAIT]",143
+"八幡先生：[FF04]か
+すまん、さっきは取り乱してしまって
+何か用かい？[WAIT][PAGE]……ええっ[SP]僕のノートパソコンを
+貸してほしい？[SP]…これは…ちょっと…
+勘弁してくれよ[WAIT][PAGE]","Mr. Yahata: Oh, [FF04].
+Sorry I lost my head back there.
+What can I do for you?[WAIT][PAGE]...What? You want to borrow
+my laptop? ...Well, that's...
+Come on, give me a break.[WAIT][PAGE]",144
+"レイコ：お願いします[SP]八幡先生
+貸してください[WAIT]","Reiko: Please, Mr. Yahata.
+Let us borrow it.[WAIT]",145
+"ユミ：ねえ、八幡センセ
+貸してよ[SP]オ・ネ・ガ・イ[WAIT]","Yumi: C'mon, Mr. Yahata,
+lend it to us. Pretty please?[WAIT]",146
+"チャーリー：八幡さんよぉ
+貸してくれよぉ[SP]いいじゃねえか
+どうせビビってじっとしてるだけだろ[WAIT]","Charlie: Yo, Yahata,
+hand it over. What's the big deal?
+You're just gonna sit there scared.[WAIT]",147
+アキラ：…先生…貸してくれよ……[WAIT],Akira: ...Teach... just lend it...[WAIT],148
+[PAGE]八幡先生：わかった,[PAGE]Mr. Yahata: All right. ,149
+"ノートパソコンは
+貸せないけど、もっといいものを
+貸してあげるよ[WAIT][PAGE]僕が自分で作った
+特製アーム・ターミナル型パソコンだ[WAIT][PAGE]実は、ハスキー犬連れてる
+男の子が、同じ様な物を持ってて
+いいなと思ったんだ[WAIT][PAGE]でも、作ったはいいけど
+自分じゃ使えなくって…
+僕の年じゃ恥ずかしくてね……[WAIT][PAGE]でも、君なら大丈夫
+性能的にもまったく問題ない
+これを貸してあげよう[WAIT][PAGE]いろいろな機能を付けたんで
+便利だよ[WAIT][PAGE]＞[FF04]は
+アーム・ターミナルを手に入れた[WAIT][PAGE]オートマッピング
+オートリカバー
+アナライズ機能が使用可能になった[WAIT]","I can't
+lend you my laptop, but I'll lend
+you something even better.[WAIT][PAGE]It's a custom arm-terminal computer
+I built myself.[WAIT][PAGE]Truth is, I saw a boy walking a husky
+who had one just like it, and
+I thought it looked neat.[WAIT][PAGE]But once I'd built it, I couldn't
+use it myself... At my age,
+I'd be too embarrassed...[WAIT][PAGE]But you'll look fine with it.
+Performance-wise, it's flawless.
+I'll lend it to you.[WAIT][PAGE]I gave it all sorts of features,
+so it's quite handy.[WAIT][PAGE]＞[FF04] obtained
+the Arm Terminal.[WAIT][PAGE]Auto-mapping, Auto-recover
+and Analyze are now available.[WAIT]",150
+"[PAGE]レイコ：それでプログラムを起動すれば
+悪魔を仲魔にしたり、呼び出したり
+できるんですね[WAIT]","[PAGE]Reiko: So if we run the program on
+that, we can make demons our allies
+and summon them?[WAIT]",151
+"ユミ：これで悪魔召喚プログラムが
+使えるの？[SP]メカは苦手だから
+よくわかんないけど[WAIT]","Yumi: So this lets us use the demon
+summoning program? I'm hopeless
+with machines, so I dunno...[WAIT]",152
+"チャーリー：それホントに使えるのかぁ？
+佐藤がくれた、怪しいディスクに
+八幡が作った、いんちきマシンだぜ[WAIT]","Charlie: Does that thing even work?
+A shady disk from Sato on some junk
+machine Yahata threw together?[WAIT]",153
+"アキラ：……パソコンが
+手に入ったな……[WAIT][PAGE]そろそろ、おっさん戻ってるだろう
+校務員室へ行こうぜ……[WAIT]","Akira: ...So we got
+ourselves a computer...[WAIT][PAGE]The old man oughta be back by now.
+Let's hit the janitor's room...[WAIT]",154
+"[PAGE]＞[FF04]は
+アームターミナルに
+召喚プログラムをインストールした[WAIT][PAGE]悪魔との会話、悪魔の召喚が
+可能になった[WAIT]","[PAGE]＞[FF04] installed the
+summoning program on
+the Arm Terminal.[WAIT][PAGE]Talking with and summoning demons
+is now possible.[WAIT]",155
+"八幡先生：特製アーム・ターミナルの
+使い心地はどうだい？[WAIT]","Mr. Yahata: How's my custom
+Arm Terminal working out?[WAIT]",156
+"八幡先生：あぁ、いつになったら
+助けが来るんだろう……[WAIT]","Mr. Yahata: Oh, when is help
+ever going to come...?[WAIT]",157
+"八幡先生：いやぁ[SP]僕の
+特製アーム・ターミナルはよかっただろう
+実を言うと、あれは自信作だったんだ[WAIT][PAGE]ユミ：……言うよ、八幡さん
+しょっちゅう調子悪かったよ……[WAIT][PAGE]八幡先生：さあ、今度はさらに改良した
+新型アーム・ターミナルを作るぞー！[WAIT][PAGE]ユミ：ねえ、[FF04]
+もう行こうよ……[WAIT]","Mr. Yahata: Well? My custom
+Arm Terminal was great, wasn't it?
+I'll admit, I was proud of that one.[WAIT][PAGE]Yumi: ...Listen to you, Mr. Yahata.
+That thing was always acting up...[WAIT][PAGE]Mr. Yahata: All right! Next I'll build
+an even better Arm Terminal![WAIT][PAGE]Yumi: Hey, [FF04],
+let's just go...[WAIT]",158
+"男子生徒：化学の大月って怪しいよな
+いつも実験室にこもって
+何かやってるんだぜ[WAIT][PAGE]そんな問題教師が風紀委員会の
+顧問だって、間違ってるよな[WAIT]","Male student: Otsuki the chem teacher
+is shady. He's always holed up in
+the lab doing who knows what.[WAIT][PAGE]And a creep like that advises the
+hall monitors? Something's wrong.[WAIT]",162
+"男子生徒：この非常時に
+先生達もいい加減だよな[WAIT][PAGE]大月はどっか行っちまうし
+八幡は使えねえし
+校長は何も考えてねえし[WAIT]","Male student: The teachers are
+useless, even in an emergency.[WAIT][PAGE]Otsuki took off somewhere, Yahata's
+worthless, and the principal
+doesn't have a thought in his head.[WAIT]",163
+"男子生徒：スゴいよ君達は
+オレは頭が上がらねえよ[WAIT]","Male student: You guys are amazing.
+I owe you big time.[WAIT]",164
+ＬＸＬｔＭしＯ,,166
+Ｉ／●／ブ．ヘ・,,168
+"女子生徒：ハザマ君を廊下で見たわ
+ボーっと光ってて、幽霊みたいだった[WAIT]","Female student: I saw Hazama in
+the hall. He was glowing faintly,
+like a ghost.[WAIT]",170
+"女子生徒：ああ、つかれた
+カッたるいなあ、もう[WAIT]","Female student: Ugh, I'm beat.
+What a drag...[WAIT]",171
+[PAGE]……あなた,"[PAGE]...Is that you, ",172
+……赤根沢さん？[WAIT][PAGE]少し,...Akanezawa?[WAIT][PAGE]You seem a little ,173
+……ユミちゃん？[WAIT][PAGE]どうしたの？,...Yumi?[WAIT][PAGE]What's up? You seem ,174
+……黒井君？[WAIT][PAGE]なんとなく,...Kuroi?[WAIT][PAGE]Somehow you seem ,175
+……み、宮本…君…？[WAIT][PAGE]少し,...M-Miyamoto...?[WAIT][PAGE]You seem a little ,176
+"感じ変わったわね
+何か後ろに憑いてるんじゃない？[WAIT]","different.
+Is something haunting you?[WAIT]",177
+[PAGE]レイコ：あなた、何か見えるんですか？[WAIT],[PAGE]Reiko: Can you see something?[WAIT],178
+[PAGE]ユミ：ふーん、そうかい[WAIT],[PAGE]Yumi: Huh. Is that right.[WAIT],179
+"[PAGE]チャーリー：何言ってんだよ
+おまえ、頭おかしいんじゃねぇの[WAIT]","[PAGE]Charlie: What're you talkin' about?
+Are you nuts or somethin'?[WAIT]",180
+[PAGE]アキラ：……うるさい女だ……[WAIT],[PAGE]Akira: ...Noisy woman...[WAIT],181
+"女子生徒：２人とも、もう後ろに
+何も憑いてないみたい
+元の感じに戻ったわ[WAIT]","Female student: Looks like nothing's
+haunting either of you anymore.
+You're back to your old selves.[WAIT]",182
+初ラ屈初,,186
+弥弥ラ,,188
+Ｇぉ１、○…バ（＞,,190
+"男子生徒：おめえ確か
+２−Ｄの[FF04]だな
+さすが落ち着いたもんだ[WAIT][PAGE]俺は黒井[SP]真二
+みんなチャーリーって呼ぶ
+よろしくな[WAIT][PAGE]おめえガッコから
+なんとか逃げ出そうってつもりか？[WAIT][PAGE]","Male student: You're [FF04]
+from 2-D, right? Cool as ever.[WAIT][PAGE]I'm Shinji Kuroi.
+Everybody calls me Charlie.
+Good to know ya.[WAIT][PAGE]You figurin' on bustin' out
+of school somehow?[WAIT][PAGE]",191
+チャーリー：,Charlie: ,192
+"俺は自力で
+ズラかってやるぜ[WAIT][PAGE]どいつもこいつもオロオロしやがってよ
+そうでないやつぁ[SP]ジッとしてりゃあ
+そのうち助けが来ると思ってやがる[WAIT][PAGE]おめえどっちでもねぇようだな
+だったら協力してやってもいいぜ
+どうする？[WAIT][PAGE]＞チャーリー","I'm gettin' outta
+here on my own.[WAIT][PAGE]Everybody's runnin' around in a panic,
+or else they figure if they sit tight,
+help'll show up sooner or later.[WAIT][PAGE]You don't seem like either type.
+So I wouldn't mind teamin' up.
+What do you say?[WAIT][PAGE]＞Charlie",193
+[PAGE]チャーリー,[PAGE]Charlie,195
+"[PAGE]チャーリー：よぅし[SP]決まりだ
+じゃあ一緒に行こうぜ[WAIT]","[PAGE]Charlie: All right, it's settled.
+Let's roll.[WAIT]",197
+"[PAGE]なんか訳のわからん
+バケモノが出るみたいだから
+武器になりそうなブツ取っといたぜ[WAIT]","[PAGE]Some freaky monsters are showin'
+up, so I grabbed some stuff we can
+use as weapons.[WAIT]",198
+"[PAGE][FF6F]は
+”[FF1B]”を２つ
+手に入れた[WAIT]","[PAGE][FF6F] obtained two
+""[FF1B]"".[WAIT]",200
+"[PAGE]…しかし、持ち物がイッパイで
+持ち切れなかった[WAIT]","[PAGE]...But the inventory was full,
+so there was no room to carry them.[WAIT]",201
+[PAGE]チャーリー：ブツ持ったら行くぜ[WAIT],[PAGE]Charlie: Grab the stuff and let's go.[WAIT],202
+"[PAGE]チャーリー：そうか…決心がついたら
+来いよ[SP]俺ももう少しここにいる[WAIT][PAGE]だがな、自分で動かなきゃ
+いつまでもガッコに閉じこめられた
+まんまだぜ[WAIT]","[PAGE]Charlie: I see... Come find me
+once you make up your mind.
+I'll hang here a while longer.[WAIT][PAGE]But if you don't make a move,
+you'll be stuck in this school
+forever.[WAIT]",203
+"チャーリー：このままガッコが
+無事だとは限らないからな[WAIT]","Charlie: No tellin' if the school's
+gonna stay in one piece.[WAIT]",204
+"女子生徒：体育館にオカルトっぽい
+儀式の跡があるよ
+誰がやったのかな[WAIT]","Female student: There are traces
+of some occult ritual in the gym.
+Who could've done it?[WAIT]",205
+"女子生徒：体育館が”邪教の館”に
+なっちゃったみたいなの
+知ってる？[WAIT][PAGE]仲魔を連れて来いとか言ってるけど
+どうやって悪魔を仲間にして
+連れてくの？[WAIT]","Female student: Did you know the gym
+turned into a ""Cathedral of Shadows""?[WAIT][PAGE]It says to bring demon allies, but
+how do you make a demon your ally
+and bring it along?[WAIT]",206
+"女子生徒：あの悪魔達は
+どこへ行ったの？[WAIT]","Female student: Where did those
+demons go?[WAIT]",207
+Ｃ／ＣＸＤｔＥしＧ,,208
+弥弥屈,,209
+ラ弥,,210
+ラ屈初屈転弥,,211
+ラ屈屈,,212
+[PAGE]ユミ：,[PAGE]Yumi: ,213
+"みんなパニクってて
+騒ぎ回ってるだけ、どうしようもない[WAIT][PAGE]そういえば、１−Ｂの赤根沢玲子が
+何かやろうとしてるみたいだけど
+あのお嬢様に何ができるのか[WAIT][PAGE]とにかく","Everyone's panicking
+and running around. It's hopeless.[WAIT][PAGE]Come to think of it, Reiko Akanezawa
+in 1-B seems to be up to something.
+As if that princess could do much.[WAIT][PAGE]Anyway, ",214
+"何とかしなきゃ
+このままじゃみんな助からない…
+そんな気がするのよ[WAIT][PAGE]お願い！あたしに手をかして！
+学校を…みんなを助けるために…[WAIT][PAGE][FF04]
+あたしと一緒に来て[WAIT][PAGE]＞ユミ","we have to do something.
+Otherwise nobody's getting out...
+That's the feeling I get.[WAIT][PAGE]Please! Lend me a hand! To save
+the school... to save everyone...[WAIT][PAGE][FF04],
+come with me.[WAIT][PAGE]＞Yumi",215
+"[PAGE]ユミ：何ぐずぐずしてんのよ！
+あんたそれでも","[PAGE]Yumi: What are you dawdling for?!
+And you call yourself a ",220
+男なの！[WAIT],man?![WAIT],221
+女なの！[WAIT],woman?![WAIT],222
+"[PAGE]こうしてる間にも戻れなくなってる
+かも知れないよ！[WAIT]","[PAGE]For all we know, we're losing our
+chance to get back right now![WAIT]",223
+"[PAGE]男子生徒：この校舎の１Ｆから３Ｆと
+体育館ぐらいしか行けないんだ[WAIT]","[PAGE]Male student: All we can reach is
+floors 1 through 3 and the gym.[WAIT]",224
+"ユミ：どうして学校が別次元に
+飛んだのか？[SP]誰かのせいなのか？
+その辺から調べないと[WAIT]","Yumi: Why did the school get thrown
+into another dimension? Is someone
+behind it? We gotta find out.[WAIT]",225
+"ユミ：さあ、早く学校から
+魔界へ行こ[WAIT]","Yumi: C'mon, let's get out of school
+and into the Makai.[WAIT]",226
+"ユミ：魔界ってどこまで
+続いてんのかな[WAIT]","Yumi: I wonder how far
+the Makai goes...[WAIT]",227
+"ユミ：異変はハザマのせいなのか
+あいつにそんなことが…
+信じらんないよ[WAIT]","Yumi: Is Hazama really behind all
+this? Could he even pull it off...?
+I can't believe it.[WAIT]",228
+"ユミ：ねえ[SP][FF04]
+実を言うと最初はどうなるかと
+思ったのよ[WAIT][PAGE]……だって、あの時の[FF04]
+ちょっと頼りなさそうだったから……
+ウフフッ[WAIT]","Yumi: Hey, [FF04]...
+To be honest, at first I wasn't sure
+how this would turn out.[WAIT][PAGE]...'Cause back then, [FF04],
+you seemed kinda unreliable...
+Tee-hee.[WAIT]",229
+０Ｘ０ｔ１し３,,231
+ラ転転初屈初,,233
+転屈,,234
+"男子生徒：誰か助けてくれ！
+みんな学校に閉じこめられた！[WAIT]","Male student: Somebody help!
+We're all trapped in the school![WAIT]",235
+"男子生徒：ハザマは２・３日前から
+姿を見せないんだ[WAIT]","Male student: Nobody's seen Hazama
+for two or three days.[WAIT]",236
+"[PAGE]男子生徒：ところで、うちのクラスの
+宮本[SP]明とは
+つき合わない方がいいよ[WAIT][PAGE]あいつにかかわると
+本当に苦しい思いするだけだよ
+つき合わない方がいいよ[WAIT]","[PAGE]Male student: By the way, stay away
+from Akira Miyamoto in our class.[WAIT][PAGE]Get mixed up with him and you'll
+only get hurt. Steer clear of him.[WAIT]",237
+[PAGE]アキラ：……もう１度言ってみろ……[WAIT],[PAGE]Akira: ...Say that again...[WAIT],238
+"[PAGE]男子生徒：…あ[SP]あっ[SP]み、宮本君！
+ご[SP]ご[SP]ごめんなさい！！[WAIT]","[PAGE]Male student: ...Ah! M-Miyamoto!
+I-I-I'm sorry!![WAIT]",239
+"男子生徒：ハザマのヤツ、魔神皇だか
+なんだか知らないけど、きっと
+俺達をなぶり殺す気だ[WAIT]","Male student: Hazama, Demon Emperor,
+whatever he calls himself... I bet he
+wants to torment us to death.[WAIT]",240
+"男子生徒：うちのクラスでは
+宮本[SP]明が行方不明なんだ
+あいつどこへ行ったんだろう？[WAIT]","Male student: Akira Miyamoto from
+our class is missing.
+Where'd he go?[WAIT]",241
+弥転,,242
+５Ｘ５ｔ６し８,,243
+弥屈初,,246
+屈ララ,,248
+"男子生徒：学校が助かったのは
+２人のおかげなんだって？
+そりゃスゴいや[WAIT]","Male student: I hear you two saved
+the school? That's amazing.[WAIT]",249
+男子生徒：そ、外はどうなってるんだ！[WAIT],"Male student: Wh-what's going on
+outside?![WAIT]",250
+"男子生徒：…[FF04]か
+だいじょうぶか？[WAIT][PAGE]なんで風紀委員が
+学校中通行止めにしてるんだ…[WAIT][PAGE]ヤツらまるで大月に
+マインド・コントロールされてる
+みたいだぜ[WAIT][PAGE]やつらがいなきゃ
+３Ｆの非常口から
+出られそうなんだけどな…[WAIT]","Male student: ...[FF04]?
+You okay?[WAIT][PAGE]Why are the hall monitors blocking
+off the whole school...?[WAIT][PAGE]It's like Otsuki's got them under
+mind control.[WAIT][PAGE]If they weren't there, we could
+probably get out through the
+3F emergency exit...[WAIT]",251
+"男子生徒：あっ[SP][FF04]ちゃん
+だいじょうぶだった？[WAIT][PAGE]ねえ聞いてよ、風紀委員のやつらが
+通せんぼしてるんだよ[SP]３Ｆの非常口
+から出られそうなんだけど…[WAIT]","Male student: Oh, [FF04]!
+Are you all right?[WAIT][PAGE]Listen, the hall monitors are
+blocking the way. We could get out
+by the 3F emergency exit, but...[WAIT]",252
+"男子生徒：大きなお世話かもしれんが
+あんまり出歩かないほうが
+いいんじゃないか[WAIT]","Male student: Maybe it's none of my
+business, but you'd better not
+wander around too much.[WAIT]",253
+"男子生徒：[FF04]ちゃん
+危ないから出歩かないで
+助けを待ったほうがいいよ[WAIT]","Male student: [FF04], it's
+dangerous out there. Stay put
+and wait for help.[WAIT]",254
+"男子生徒：…落ち着け…落ち着け…
+…落ち着いて考えるんだ…[WAIT]","Male student: ...Stay calm... calm...
+...Calm down and think...[WAIT]",257
+"男子生徒：フロッピーディスクが
+廊下に落ちてるんだけど
+気味悪がって誰も拾わないんだ[WAIT]","Male student: There's a floppy disk
+lying in the hall, but it's so creepy
+nobody will pick it up.[WAIT]",258
+"男子生徒：逃げ出したくっても
+学校から外に出たら、悪魔がウヨウヨ
+してるんだ[WAIT][PAGE]すぐに食われちまうよ[WAIT]","Male student: Even if we wanna run,
+it's crawling with demons outside
+the school.[WAIT][PAGE]They'd eat you up in no time.[WAIT]",259
+男子生徒：もう悪魔は出て来ない？[WAIT],"Male student: No more demons
+showing up?[WAIT]",260
+ぞＸぞ々たｔだしぢ,,265
+ぢ・ぢ△っ・つＪづぁて▲で：ぴＪふぁぶ▲ぷ：よＪらぁり▲る：ガＪキぁギ▲ク：ダＪチぁヂ▲ッ：ピＪフぁブ▲プ：ヨＪラ△リ・ル,,266
+加々加ｔ可”科し暇,,268
+暇、サＱザ×（£Ｘ□（〇…（、々：・ー。,,269
+ラ屈弥,,270
+Ｄぉ１、○”’／”…（ザ＞ゴ）★＞,,272
+"＞音楽室[WAIT][PAGE]女子生徒：た、体育館の方で
+アクマを見たのよ！コワかった！[WAIT]","＞Music Room[WAIT][PAGE]Female student: I-I saw a demon
+over by the gym! It was so scary![WAIT]",279
+"女子生徒：あなた２−Ｄの
+[FF04]","Female student: You're from 2-D...
+[FF04]",280
+"さんですね
+こんな所で何してるんですか？[WAIT][PAGE]あなたなかなか落ち着いてますね
+でも今はゆっくり様子を
+見てる場合じゃありません[WAIT][PAGE]私達はもう別世界にいます
+詳しい説明はしてられません
+私、急いでます[SP]ごめんなさい[WAIT]",", aren't you?
+What are you doing in here?[WAIT][PAGE]You're quite calm, aren't you?
+But this is no time to sit back
+and watch.[WAIT][PAGE]We're in another world now.
+I can't explain. I'm in a hurry.
+I'm sorry.[WAIT]",281
+"[PAGE]＞音楽室[WAIT][PAGE]女子生徒：さっきいた人？
+あぁ、赤根沢さんなら
+教室を出てったわよ[WAIT]","[PAGE]＞Music Room[WAIT][PAGE]Female student: The girl from before?
+Oh, Akanezawa left the
+classroom.[WAIT]",282
+"レイコ：あなたに話したいことが
+あります[SP]さっきの異変のことです
+私、赤根沢[SP]玲子です[SP]よろしく[WAIT][PAGE]この異変が誰のしわざか
+私、知っています[WAIT][PAGE]どうすればいいのか
+見当もついてます[WAIT][PAGE]あとは手助けしてくれる人だけ
+でも、みんな動揺していて
+助けてくれそうもありません[WAIT][PAGE]","Reiko: I need to talk to you
+about what just happened.
+I'm Reiko Akanezawa. Hello.[WAIT][PAGE]I know who's behind
+all this.[WAIT][PAGE]And I have an idea of
+what to do about it.[WAIT][PAGE]All I need is someone to help me.
+But everyone's so shaken, nobody
+seems willing.[WAIT][PAGE]",283
+レイコ：,Reiko: ,284
+"私を助けてくれそうなのは
+あなただけです[SP]だから、お願いします
+私に手を貸してください[WAIT][PAGE]＞レイコ","You're the only one
+who might help me. So please,
+lend me a hand.[WAIT][PAGE]＞Reiko",285
+[PAGE]レイコ,[PAGE]Reiko,287
+"[PAGE]レイコ：私の言うことを聞いてくれて
+ありがとうございます[WAIT][PAGE]実は……この異変は
+狭間[SP]偉出夫……ハザマ[SP]イデオ君の
+しわざなんです[WAIT][PAGE]彼は学校に悪魔を
+呼び出そうとしていました[WAIT][PAGE]でも、それがエスカレートして
+ついに学校を魔界へ
+引きずり込んでしまいました[WAIT][PAGE]そう、ここはもう魔界なんです[WAIT][PAGE]すぐに彼を探し出して
+こんなこと止めさせないと
+いけません[WAIT][PAGE]さあ、行きましょう[WAIT]","[PAGE]Reiko: Thank you for
+hearing me out.[WAIT][PAGE]The truth is... all of this is
+the doing of Ideo Hazama...
+Hazama, from our school.[WAIT][PAGE]He'd been trying to summon
+demons into the school.[WAIT][PAGE]But it escalated, and in the end
+he dragged the whole school
+into the Makai.[WAIT][PAGE]Yes, this is the Makai now.[WAIT][PAGE]We have to find him right away
+and make him stop this.[WAIT][PAGE]Now, let's go.[WAIT]",289
+"[PAGE]レイコ：あなたなら
+助けてくれると思ったのに……[WAIT]","[PAGE]Reiko: I thought you, of all people,
+would help me...[WAIT]",290
+"[PAGE]レイコ：どうしても彼を
+ハザマ君を止めないと
+手おくれになります……[WAIT]","[PAGE]Reiko: We have to stop him...
+stop Hazama, or it'll be
+too late...[WAIT]",291
+[PAGE]レイコ：[FF04],[PAGE]Reiko: [FF04],292
+君,...,293
+さん,...,294
+"？
+白川さんと一緒なんですね[WAIT][PAGE]白川さんあなたが学校全部を
+救おうなんて意外ですね
+でも、それは無理…[WAIT][PAGE]ユミ：ふん、お嬢様は
+教室で大人しくしてな[WAIT]","?
+You're with Shirakawa?[WAIT][PAGE]Shirakawa, I never thought you'd try
+to save the whole school.
+But it's impossible...[WAIT][PAGE]Yumi: Hmph. Little Miss Princess
+should stay put in the classroom.[WAIT]",295
+"[PAGE]レイコ：黒井君と一緒なんですね
+[FF04]","[PAGE]Reiko: You're with Kuroi,
+[FF04]",296
+"[WAIT][PAGE]チャーリー：俺が[FF04]と
+一緒じゃ悪いのかよ[WAIT][PAGE]レイコ：そんな事言ってません
+でもね、ただ逃げようとしても
+逃げ道は無いですよ[WAIT][PAGE]チャーリー：どうしておめえが
+そんなこと言えるんだよ
+メガネ女は引っ込んでな[WAIT]","?[WAIT][PAGE]Charlie: Got a problem with me
+hangin' with [FF04]?[WAIT][PAGE]Reiko: I didn't say that.
+But if you're just trying to run,
+there's no way out.[WAIT][PAGE]Charlie: What makes you so sure?
+Butt out, four-eyes.[WAIT]",297
+"[PAGE]＞音楽室[WAIT][PAGE]女子生徒：ハザマ君って実は
+すっごく頭イイのよ[WAIT][PAGE]クラいって言われてるけど
+カゲがあってニヒルな感じが
+一部の女子には人気あるのよ[WAIT]","[PAGE]＞Music Room[WAIT][PAGE]Female student: Hazama's actually
+super smart, you know.[WAIT][PAGE]People call him gloomy, but some
+girls love that dark, brooding,
+nihilistic vibe.[WAIT]",298
+"[PAGE]＞音楽室[WAIT][PAGE]女子生徒：魔界の支配者[SP]魔神皇って
+ハザマ君にはスッゴク
+似合ってるかもしんない[WAIT]","[PAGE]＞Music Room[WAIT][PAGE]Female student: Ruler of the Makai,
+the Demon Emperor... Y'know, that
+totally suits Hazama.[WAIT]",299
+"女子生徒：音楽室へようこそ！
+好きなＢＧＭを聞かせてあげるわ[WAIT]","Female student: Welcome to the Music
+Room! I'll play any BGM you like![WAIT]",300
+[PAGE]どのＢＧＭを聞く？,[PAGE]Which BGM will you listen to?,301
+[PAGE]女子生徒：また来てね！[WAIT],[PAGE]Female student: Come again![WAIT],302
+[PAGE]＞ただ今演奏中…………,[PAGE]＞Now playing..........,303
+"女子生徒：もう２度と戻れないかと
+思っちゃったわ、本当に２人のおかげよ[WAIT]","Female student: I thought we'd never
+get back. It's all thanks to you two.[WAIT]",304

@@ -1,0 +1,377 @@
+jp_text,en_text,id
+"電撃で敵全体を
+ＳＨＯＣＫ状態にし
+１ターンの間
+行動不能にする","Elec SHOCKs all
+foes: they cannot
+act for 1 turn",14403
+"氷結で敵全体を
+ＦＲＥＥＺＥ状態にし
+１ターンの間
+行動不能にする","Ice FREEZEs all
+foes: they cannot
+act for 1 turn",14404
+"火炎で敵全体に
+ダメージを与える","Fire damage to
+all foes",14405
+"衝撃で敵全体に
+ダメージを与える","Force damage to
+all foes",14406
+"敵全体に無属性の
+ダメージを与える","Almighty damage
+to all foes",14407
+"敵２体を
+呪いで攻撃する
+ボスとの戦闘時は
+効果なし","Curses 2 foes
+No effect in
+boss battles",14408
+"敵数体を
+聖なる力で攻撃
+ボスとの戦闘時は
+効果なし","Holy attack on
+several foes. No
+effect on bosses",14409
+"敵数体を
+呪いで攻撃する
+ボスとの戦闘時は
+効果なし","Curse attack on
+several foes. No
+effect on bosses",14410
+"敵全体に無属性の
+攻撃をする","Almighty attack
+on all foes",14411
+"敵数体を
+ＰＯＩＳＯＮ状態に
+する","Inflicts POISON
+on several foes",14412
+"味方１人のＨＰを
+少し回復する","Restores a little
+HP to 1 ally",14413
+"味方１人のＨＰを
+ＭＡＸまで回復する","Fully restores
+HP of 1 ally",14414
+"味方１人の
+ＳＴＯＮＥ状態を
+回復する","Cures STONE
+for 1 ally",14415
+"味方１人の
+ＰＡＬＹＺＥ状態を
+回復する","Cures PALYZE
+for 1 ally",14416
+"味方１人の
+ＰＯＩＳＯＮ状態を
+回復する","Cures POISON
+for 1 ally",14417
+"味方１人の
+ＣＨＡＲＭ状態を
+回復する","Cures CHARM
+for 1 ally",14418
+"味方１人の
+ＤＥＡＤ・ＤＹＩＮＧを
+回復する
+ＨＰはＭＡＸ値の
+１／４回復する","Revives 1 ally from
+DEAD or DYING with
+a quarter of max
+HP",14419
+"味方全員を
+エナジードレイン・
+破魔・呪殺から
+防ぐ","Protects party
+from Energy Drain,
+Expel and Curse",14420
+"ＣＯＭＰ・£を
+使わずに仲魔を
+１体召喚できる","Summons 1 ally
+without COMP
+or MAG",14421
+"自分よりレベルの
+低い敵の
+出現をおさえる","Keeps foes weaker
+than you from
+appearing",14422
+"パーティ周辺の
+マップを表示する","Shows the map
+around the party",14423
+"ＤＥＡＤ状態の
+仲魔を戦闘に
+参加させる","Lets a DEAD ally
+join the battle",14424
+"味方全員のＢＩＮＤ・
+ＳＬＥＥＰ・ＨＡＰＰＹ・
+ＣＬＯＳＥ・ＳＨＯＣＫ・
+ＰＡＮＩＣ・ＦＲＥＥＺＥ
+を回復する","Cures BIND, SLEEP,
+HAPPY, CLOSE,
+SHOCK, PANIC,
+FREEZE: party",14425
+"戦闘から
+脱出できる
+ボスとの戦闘時は
+効果なし","Escape from battle
+No effect in
+boss battles",14426
+"敵の魔法攻撃を
+１ターンの間
+はね返す","Reflects foes'
+magic for 1 turn",14427
+"敵の物理攻撃を
+１ターンの間
+はね返す","Reflects foes'
+physical attacks
+for 1 turn",14428
+"自分の攻撃レベル
+によって、敵に
+ダメージを与える","Damages foes
+based on your
+attack level",14429
+"味方１人の
+ＨＰ・ＭＰを
+少し回復する","Restores a little HP
+and MP to 1 ally",14430
+"味方１人のＨＰを
+ＭＡＸ値の１／４
+回復する","Restores a quarter
+of max HP to 1 ally",14431
+"味方１人のＨＰを
+回復・増強する","Restores and
+boosts 1 ally's HP",14432
+"味方１人のＨＰ・
+ＭＰ・状態異常を
+完全に回復する","Fully restores HP,
+MP and status of
+1 ally",14433
+"味方１人の
+ＤＥＡＤ・ＤＹＩＮＧを
+回復する
+ＨＰはＭＡＸ値の
+１／８回復する","Revives 1 ally from
+DEAD or DYING with
+an eighth of max
+HP",14434
+"味方１人の
+ＤＥＡＤ・ＤＹＩＮＧを
+回復する[SP]ＨＰは
+ＭＡＸまで回復する","Revives 1 ally from
+DEAD or DYING
+with full HP",14435
+"運のポイントを
+１上げ、ＨＰを
+ＭＡＸまで回復する","Raises Luck by 1,
+fully restores HP",14436
+"体力のポイントを
+１上げ、ＨＰを
+ＭＡＸまで回復する","Raises Vitality 1,
+fully restores HP",14437
+"知恵のポイントを
+１上げ、ＨＰを
+ＭＡＸまで回復する","Raises Intel. by 1,
+fully restores HP",14438
+"力のポイントを
+１上げ、ＨＰを
+ＭＡＸまで回復する","Raises Strength 1,
+fully restores HP",14439
+"速さのポイントを
+１上げ、ＨＰを
+ＭＡＸまで回復する","Raises Speed by 1,
+fully restores HP",14440
+"魔力のポイントを
+１上げ、ＨＰを
+ＭＡＸまで回復する","Raises Magic by 1,
+fully restores HP",14441
+"ＨＰが０になると
+身代わりになる","Takes your place
+when HP hits 0",14442
+"次の満月まで
+ダメージゾーンを
+無効化する","Nullifies damage
+zones until the
+next full moon",14443
+"今までに倒した
+悪魔１体を出現
+させる事ができる
+失敗することも・・・","Summons a demon
+you have defeated
+It may fail...",14444
+"今いる階の
+ダメージゾーンを
+無効化する
+他の階へ行くと
+効果がなくなる","Nullifies damage
+zones on this floor
+until you leave it",14445
+"味方１人のＭＰを
+少し回復する","Restores a little
+MP to 1 ally",14446
+"味方１人のＭＰを
+回復する","Restores MP to
+1 ally",14447
+"味方全員の攻撃力
+・防御力・命中率・
+魔法威力を上げる","Raises party's
+attack, defense,
+accuracy, magic",14448
+"コードブレイカーが
+プレイできる
+銀色のカード","A silver card for
+playing Code
+Breaker",14449
+アギ,Agi,14450
+アギラオ,Agilao,14451
+アギダイン,Agidyne,14452
+マハラギ,Maragi,14453
+マハラギオン,Maragion,14454
+マハラギダイン,Maragidyne,14455
+ブフ,Bufu,14456
+ブフーラ,Bufula,14457
+ブフダイン,Bufudyne,14458
+マハーブフ,Mabufu,14459
+マハブフーラ,Mabufula,14460
+マハブフダイン,Mabufudyne,14461
+ジオ,Zio,14462
+ジオンガ,Zionga,14463
+ジオダイン,Ziodyne,14464
+マハジオ,Mazio,14465
+マハジオンガ,Mazionga,14466
+マハジオダイン,Maziodyne,14467
+ザン,Zan,14468
+ザンマ,Zanma,14469
+ザンダイン,Zandyne,14470
+マハザン,Mazan,14471
+マハザンマ,Mazanma,14472
+マハザンダイン,Mazandyne,14473
+メギド,Megido,14474
+メギドラ,Megidola,14475
+メギドラオン,Megidolaon,14476
+ドルミナー,Dormina,14477
+シバブー,Shibaboo,14478
+プリンパ,Pulinpa,14479
+ハピルマ,Hapiruma,14480
+マリンカリン,Marin Karin,14481
+マカジャマ,Makajama,14482
+ムド,Mudo,14483
+ムドオン,Mudoon,14484
+マハムド,Mamudo,14485
+ハンマ,Hama,14486
+ハマオン,Hamaon,14487
+マハンマ,Mahama,14488
+タルンダ,Tarunda,14489
+ラクンダ,Rakunda,14490
+スクンダ,Sukunda,14491
+デカジャ,Dekaja,14492
+デクンダ,Dekunda,14493
+タルカジャ,Tarukaja,14494
+ラクカジャ,Rakukaja,14495
+スクカジャ,Sukukaja,14496
+マカカジャ,Makakaja,14497
+テトラジャ,Tetraja,14498
+マカラカーン,Makarakarn,14499
+テトラカーン,Tetrakarn,14500
+ディア,Dia,14501
+ディアラマ,Diarama,14502
+ディアラハン,Diarahan,14503
+メディア,Media,14504
+メディラマ,Mediarama,14505
+メディアラハン,Mediarahan,14506
+パトラ,Patra,14507
+ペンパトラ,Penpatra,14508
+ポズムディ,Posumudi,14509
+パララディ,Paraladi,14510
+ペトラディ,Petradi,14511
+カルムディ,Charmdi,14512
+リカーム,Recarm,14513
+サマリカーム,Samarecarm,14514
+リカームドラ,Recarmdra,14515
+マッパー,Mapper,14516
+トラフーリ,Trafuri,14517
+エストマ,Estoma,14518
+サバトマ,Sabbatma,14519
+ネクロマ,Necroma,14520
+リフトマ,Liftoma,14521
+パララアイ,Paral Eye,14522
+ペトラアイ,Petra Eye,14523
+ヘルズアイ,Hell's Eye,14524
+バエルの呪い,Bael's Curse,14525
+セクシーダンス,Sexy Dance,14526
+ハッピーダンス,Happy Dance,14527
+幸せの歌,Song of Joy,14528
+子守歌,Lullaby,14529
+パニックボイス,Panic Voice,14530
+バインドボイス,Bind Voice,14531
+吸血,Blood Drain,14532
+ファイアブレス,Fire Breath,14533
+アイスブレス,Ice Breath,14534
+毒ガスブレス,Poison Breath,14535
+電撃,Lightning,14536
+魔界の調べ,Makai Melody,14537
+ドロップボイス,Drop Voice,14538
+ランディヘイズ,Randy Haze,14539
+ソルスマッシュ,Sol Smash,14540
+悪魔のキス,Devil's Kiss,14541
+デビルスマイル,Devil Smile,14542
+フォッグブレス,Fog Breath,14543
+パワーブレス,Power Breath,14544
+ダークブレス,Dark Breath,14545
+水の壁,Water Wall,14546
+炎の壁,Fire Wall,14547
+天罰,Divine Wrath,14548
+デスタッチ,Death Touch,14549
+ランダマイザ,Randomizer,14551
+ワイヤーブレス,Wire Breath,14552
+ソルクラスター,Sol Cluster,14553
+噛みつき,Bite,14554
+毒噛みつき,Poison Bite,14555
+麻痺噛みつき,Paral Bite,14556
+石化噛みつき,Stone Bite,14557
+魅惑噛みつき,Charm Bite,14558
+引っかき,Scratch,14559
+毒引っかき,Toxic Scratch,14560
+麻痺引っかき,Paral Scratch,14561
+毒針,Toxic Sting,14562
+麻痺針,Paral Sting,14563
+巻きつき,Coil,14564
+風神撃,Fujin Strike,14565
+雷神撃,Raijin Strike,14566
+羽ばたき,Wing Flap,14567
+九十九針,99 Needles,14568
+体当たり,Tackle,14569
+暴れまくり,Rampage,14570
+押し潰し,Crush,14571
+なぎ払い,Sweep,14572
+消化液,Stomach Acid,14573
+ヘルズフィスト,Hell's Fist,14574
+バイナックル,Bi-Knuckle,14575
+鉄拳パンチ,Iron Fist,14576
+アカシャアーツ,Akasha Arts,14577
+ヒールドロップ,Heel Drop,14578
+イナズマキック,Inazuma Kick,14579
+飛び蹴り,Flying Kick,14580
+プラズマ,Plasma,14581
+プラズマボール[SP],Plasma Ball,14582
+プラズマッシャー,Plasmasher,14583
+だるま返し,Daruma Gaeshi,14584
+冥界破,Netherblast,14585
+回転斬り,Spin Slash,14586
+菩薩掌,Bosatsu Palm,14587
+ハンマーパンチ,Hammer Punch,14588
+雷雲蹴り,Storm Kick,14589
+バルカンキック,Vulcan Kick,14590
+ヒートウェイブ,Heat Wave,14591
+デスバウンド,Deathbound,14592
+ヘルファング,Hell Fang,14593
+メガストライク,Mega Strike,14594
+デストリングス,Death Strings,14595
+ニードルテイル,Needle Tail,14596
+メガトンプレス,Megaton Press,14597
+烈風波,Gale Wave,14598
+邪気の左手,Wicked Left,14599
+欲望の右手,Greedy Right,14600
+自爆,Self-Destruct,14601
+吸い付き,Leech,14602
+休む,Rest,14603
+大殺斬,Massacre,14604
+邪神の牙,Vile Fang,14605
+闇の雄叫び,Dark Howl,14606
+守る,Defend,14607
+仲間を呼ぶ,Call Allies,14609

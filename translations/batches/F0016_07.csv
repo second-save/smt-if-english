@@ -1,0 +1,716 @@
+jp_text,en_text,id
+"ＭＡＧディーラー：明るい悪魔計画を
+サポートする[SP]皆様のＭＡＧ屋で
+御座います[WAIT]","MAG Dealer: Supporting your happy
+demon planning, we're your friendly
+neighborhood MAG shop![WAIT]",2748
+[PAGE]いかが致しましょうか？,[PAGE]How may I help you?,2749
+[PAGE]いかほど交換いたしましょう？,[PAGE]How much shall I exchange?,2750
+"[PAGE]£１０００００を１００００ＭＡＧに
+","[PAGE]100,000 Macca for 10,000 MAG.
+",2751
+"致します
+よろしいですか？","I'll make the exchange.
+Is that all right?",2752
+"[PAGE]£１００００を１０００ＭＡＧに
+","[PAGE]10,000 Macca for 1,000 MAG.
+",2753
+"[PAGE]£１０００を１００ＭＡＧに
+","[PAGE]1,000 Macca for 100 MAG.
+",2754
+[PAGE]£が足りませんよ[WAIT],[PAGE]You haven't enough Macca.[WAIT],2755
+"[PAGE]皆様にＭＡＧをお分けするのが
+私の商いで御座います
+£とＭＡＧを交換致します[WAIT][PAGE]交換レートの方ですが
+１ＭＡＧあたり£１０となっております[WAIT][PAGE]交換のほうは、£１０００００コース・
+£１００００コース・£１０００コース
+３コースが御座います[WAIT]","[PAGE]My trade is sharing MAG with
+one and all. I exchange Macca
+for MAG.[WAIT][PAGE]As for the rate, it is
+10 Macca per 1 MAG.[WAIT][PAGE]We offer three courses: the
+100,000, 10,000 and
+1,000 Macca courses.[WAIT]",2756
+またのご利用お待ちしております[WAIT],We hope to serve you again.[WAIT],2757
+屈屈初,,2768
+風紀委員：,Hall monitor: ,2770
+"ここは通れない
+非常事態だ、我々風紀委員の命令に
+従ってもらう[WAIT]","No one passes.
+This is an emergency. You will obey
+the orders of the hall monitors.[WAIT]",2771
+"[PAGE]レイコ：どうして？[SP]なぜ風紀委員が
+そんな事言うんです？[WAIT]","[PAGE]Reiko: But why? Why would hall
+monitors say such a thing?[WAIT]",2772
+"[PAGE]ユミ：こいつらあやしいね
+目がイっちまってるよ[WAIT]","[PAGE]Yumi: These guys are fishy.
+Their eyes are totally gone.[WAIT]",2773
+"[PAGE]チャーリー：何だよ！[SP]こいつらに
+命令される覚えはねえよ！[SP]なぁ！[WAIT]","[PAGE]Charlie: What the heck! They've
+got no right to boss us around!
+Right?[WAIT]",2774
+"[PAGE]アキラ：こんなくだらねえ奴ら
+相手にしねえで、校務員室に行こうぜ[WAIT]","[PAGE]Akira: Forget these losers.
+Let's head to the janitor's room.[WAIT]",2775
+＞カギが閉められていて開かない[WAIT],＞It's locked. It won't open.[WAIT],2776
+＞アストラル体が現れた[WAIT],＞An Astral Body appeared.[WAIT],2780
+"[PAGE]アストラル体：私は狭間[SP]偉出夫
+だった者だ[SP]だが、もう君達のような
+ただの高校生じゃない[WAIT][PAGE]今や偉大なる魔界の支配者
+魔神皇だ！[WAIT][PAGE]ひ弱な高校生ハザマ[SP]イデオは
+もういない！[SP]代わって万能の力を持つ
+マジンノウが現れたのだ！[WAIT][PAGE]学校を魔界へと引きずり込んだのは
+私の大いなる力をほんの少し
+使ったせいだ[WAIT][PAGE]君達が私に逆らうのは
+不可能だ[WAIT][PAGE]君達は学校から脱出しようと
+しているらしいな……ムダな事を
+まあ、せっかくだからヒントをやろう[WAIT][PAGE]体育館に行ってみたまえ
+そこである物を手に入れれば
+魔界へ行けるだろう[WAIT][PAGE]まあ、魔界に入って
+生きていられるとは思えんがね
+せいぜい頑張ってくれたまえ[WAIT][PAGE]幸運を祈るよ……[WAIT]","[PAGE]Astral Body: I was once Ideo
+Hazama. But I am no longer a mere
+high schooler like you.[WAIT][PAGE]I am now the great ruler of the
+Makai: the Demon Emperor![WAIT][PAGE]The feeble student Ideo Hazama
+is gone! In his place stands
+the almighty Demon Emperor![WAIT][PAGE]Dragging the school into the Makai
+took only the tiniest fraction
+of my great power.[WAIT][PAGE]Defying me is impossible
+for the likes of you.[WAIT][PAGE]I hear you're trying to escape
+the school... How futile. Still,
+I'll give you a hint.[WAIT][PAGE]Go to the gymnasium. Obtain a
+certain thing there, and you
+should be able to enter the Makai.[WAIT][PAGE]Though I doubt you'll survive
+once you're inside.
+Do your best.[WAIT][PAGE]Good luck to you...[WAIT]",2781
+"[PAGE]＞ハザマのアストラル体は
+消えた……[WAIT]","[PAGE]＞Hazama's Astral Body
+vanished...[WAIT]",2782
+"[PAGE]レイコ：私の言った通りでしょう
+それにしてもハザマ…君
+魔神皇……だなんて[WAIT]","[PAGE]Reiko: It's just as I said.
+But Hazama... calling himself
+the Demon Emperor...[WAIT]",2783
+"[PAGE]ユミ：やっぱり、あたしの予感が
+当たったわ…ハザマ[SP]イデオ…
+あいつの悪い噂はよく聞くよ[WAIT]","[PAGE]Yumi: I knew it, my hunch was
+right... Ideo Hazama... I hear
+all kinds of bad stuff about him.[WAIT]",2784
+"[PAGE]チャーリー：へっ[SP]なにが魔神皇だ
+ハザマめ、トチ狂ったこと
+言いやがって[WAIT]","[PAGE]Charlie: Heh. ""Demon Emperor""
+my foot. Hazama's gone totally
+nuts, talking like that.[WAIT]",2785
+ＣｘＣぎＣ・ＤぎＥ,,2789
+転弥ラ屈弥屈,,2790
+転ラ屈,,2791
+不良少年：,Delinquent: ,2793
+アキラ：,Akira: ,2794
+"……くそっ…風紀委員が
+何様のつもりだ…[WAIT][PAGE]","...Damn... Who do those hall
+monitors think they are...?[WAIT][PAGE]",2795
+この先は行けないよ……[WAIT],Can't go any further...[WAIT],2798
+"どうすれば学校から
+出られるんだろう[WAIT]","How do we get out
+of the school?[WAIT]",2799
+ＥｘＥぎＥ・Ｆ：Ｇ,,2804
+弥屈ラ屈,,2806
+初弥ラ屈,,2808
+"……ムカつくぜ
+人の話を全然聞きゃしねえ[WAIT][PAGE]","...Pisses me off.
+They don't listen to a word.[WAIT][PAGE]",2812
+屈転転初弥転,,2818
+"＞廊下にフロッピー・ディスクが
+落ちている[WAIT][PAGE]ディスクを拾いますか？","＞There's a floppy disk lying
+in the hallway.[WAIT][PAGE]Pick up the disk?",2821
+フロッピー・ディスクを手に入れた[WAIT],Got the floppy disk.[WAIT],2822
+……ここもダメだ……[WAIT][PAGE],...No good here either...[WAIT][PAGE],2834
+６ｘ６ぎ６・７：８,,2843
+初ラ屈,,2847
+転ラ屈弥ラ,,2848
+"[PAGE]ところで２−Ｃの宮本[SP]明が
+どこにいるか知らないか？[WAIT][PAGE]ヤツは何か企んで
+校内をうろついてるんだ[WAIT]","[PAGE]By the way, you know where
+Akira Miyamoto from 2-C is?[WAIT][PAGE]He's up to something,
+prowling around the school.[WAIT]",2851
+初転弥初転,,2856
+"不良少年：…おい…てめえだ
+…２−Ｄの[FF04]か
+学校はどうなったんだ？[WAIT][PAGE]俺は２−Ｃの宮本[SP]明だ[WAIT]名前は聞いてんだろ？[WAIT][PAGE]……そうか、どこにも行けねえか……[WAIT][PAGE]","Delinquent: ...Hey... You.
+...[FF04] from 2-D, right?
+What happened to the school?[WAIT][PAGE]Akira Miyamoto, 2-C.[WAIT] Heard of me?[WAIT][PAGE]...Figures. No way out anywhere...[WAIT][PAGE]",2857
+"１つ抜け出せるアテがある…
+てめえも来るか？[WAIT][PAGE]＞アキラ","I know one way out...
+You coming?[WAIT][PAGE]＞Akira",2858
+[PAGE]アキラ,[PAGE]Akira,2860
+"[PAGE]アキラ：…校務員室のマンホールから
+外へ出る……[WAIT]","[PAGE]Akira: ...We get out through the
+manhole in the janitor's room...[WAIT]",2862
+"……ヤバそうだから
+外へ出る用意をしようぜ……[WAIT][PAGE]おっさん、校務員室に
+まだいないしな……[WAIT]","...Things look bad. Let's get
+ready to head outside...[WAIT][PAGE]The old guy isn't back in
+the janitor's room yet anyway...[WAIT]",2863
+"[PAGE]アキラ：……ビビってんなら
+置いてくぜ……[WAIT]","[PAGE]Akira: ...If you're scared,
+I'm leaving you behind...[WAIT]",2864
+"さっさと校務員室から
+ズラかるぜ……[WAIT]","Let's hurry up and split through
+the janitor's room...[WAIT]",2865
+ふ・ふ．ぶ・ぷ＞へ％べ？べ：ぺ・ほ．ぼ・ぽＸまＮみ,,2871
+もＸもＮゃ,,2872
+転ラ弥屈初,,2878
+"か[WAIT][PAGE]ぼくは佐藤[SP]勝彦
+軽高電算部の部長をやってる[WAIT][PAGE]…学校から出られなくなったんで
+通信…パソコン通信で情報を
+集めようとしたんだけど[WAIT][PAGE]怪しいネットにつながって
+変なプログラムが手に入ったんだ[WAIT][PAGE]試しにプログラムを動かしたら
+あの化け物…悪魔が出てきたんだ[WAIT][PAGE]プログラムをアップロードしたのは
+ＳＴＥＶＥＮって奴らしいよ[WAIT][PAGE]ハンドルネームだから本名じゃない
+とは思うけどね[WAIT][PAGE]これ、プログラムが入ってるディスク
+怖いから君にあげるよ[WAIT][PAGE]あの悪魔をやっつけられる君なら
+持っていても大丈夫[WAIT][PAGE]でも、パソコンがないと使えないな
+ここには持ち運びできるサイズは
+ないからなあ……[WAIT][PAGE]ところで行動の記録を
+取っておくかい？","?[WAIT][PAGE]I'm Katsuhiko Sato, president
+of the Karuko High computer club.[WAIT][PAGE]...We got stuck in the school, so
+I tried gathering info over the
+net... over a PC network.[WAIT][PAGE]But I hooked into some shady net
+and got hold of a weird program.[WAIT][PAGE]When I tried running it, out
+came that monster... a demon.[WAIT][PAGE]The one who uploaded it was
+someone called STEVEN.[WAIT][PAGE]It's a handle, so I doubt
+it's his real name, though.[WAIT][PAGE]Here's the disk with the program.
+It scares me, so you take it.[WAIT][PAGE]You beat that demon, so
+you'll be fine holding it.[WAIT][PAGE]But you can't use it without a PC,
+and there aren't any portable
+ones around here...[WAIT][PAGE]By the way, want to keep
+a record of your progress?",2894
+声：…た、助けてくれ！！[WAIT],Voice: ...H-help me!![WAIT],2910
+"[PAGE]男子生徒：助けてくれ！[SP]ば、化け物が
+出たーっ！！[SP]こ、殺されるーぅ！[WAIT]","[PAGE]Male student: Help! A m-monster!
+It's here!! It's gonna kill me!![WAIT]",2911
+"佐藤：た、助けてくれ！！
+あ、[FF04]","Sato: H-help me!!
+Oh, [FF04]",2913
+"助けてくれ！
+今度こそ殺されるーっ！[WAIT][PAGE]","! Help me!
+This time I'm dead for sure![WAIT][PAGE]",2914
+"[FF18]：誰だーっ！[SP]オレ様を
+薄っぺらなディスクの中に
+閉じこめた奴はーっ！！[WAIT]","[FF18]: Who was it?! Who
+locked me inside a flimsy
+little disk?!![WAIT]",2915
+[PAGE]小僧！,"[PAGE]You, boy!",2916
+[PAGE]小娘！,"[PAGE]You, girl!",2917
+"[SP]そこを退けい！！
+今オレ様の前に立つと
+ただでは済まんぞ！[SP]退けい！！[WAIT][PAGE]＞道を空けますか？"," Out of my way!!
+Stand before me now and you'll
+regret it! Move!![WAIT][PAGE]＞Step aside?",2918
+[PAGE][FF18]は去って行った……[WAIT],[PAGE][FF18] went away...[WAIT],2919
+"[PAGE]声：奴は物置の方へ
+行ったみたいだな……[WAIT]","[PAGE]Voice: Looks like he went
+toward the storeroom...[WAIT]",2920
+"[PAGE]佐藤：また助けてもらったね
+ありがとう[SP][FF04]","[PAGE]Sato: You saved me again.
+Thanks, [FF04]",2922
+"君
+","!
+",2923
+"さん
+","!
+",2924
+"あれが有名な[FF18]か…[WAIT][PAGE]あっ[SP]これ、預かってたディスク
+返すよ、でも中身は空だけどね[WAIT]","So that was the famous [FF18]...[WAIT][PAGE]Oh, here's the disk you left
+with me. It's empty now, though.[WAIT]",2925
+"[PAGE][FF18]：仲魔が一杯だな
+では、仲魔を減らして来い
+１Ｆの物置で待っている[WAIT]","[PAGE][FF18]: Your allies are full.
+Go cut down their numbers.
+I'll wait in the 1F storeroom.[WAIT]",2926
+校務員：,Janitor: ,2927
+"もう校舎は閉めちまうから
+早く帰んな[WAIT]","I'm lockin' up now.
+Get on home.[WAIT]",2928
+隅転,,2938
+Ｍパ。ぇ．。,,2940
+べベ,,2945
+"ハザマ：……まさか、こっちに来る
+奴がいようとはね
+驚かしてくれるじゃないか[WAIT][PAGE]そっちはアキラ君で、こっちは
+[FF04]君か
+まあ、誰だろうと同じだがね[WAIT][PAGE]逃げようと思って、ここへ来たのだろうが
+それはできない事だよ[WAIT][PAGE]誰一人ここから逃げ出しては
+いけないのだ
+なぜなら、私がそう決めたからね[WAIT][PAGE]アキラ：……ふざけるなよ、ハザマ
+てめえに命令されるような
+覚えは無ぇぜ[WAIT][PAGE]ハザマ：だったら、覚えておくんだね
+ここは君達が前にいた世界とは
+違うのだ[WAIT][PAGE]そう、ここは魔界……[FF7C]
+魔神皇であるこの私が支配する
+世界なのだよ[WAIT][PAGE]アキラ：チッ[SP]ジョーダンじゃねぇ！
+これ以上てめえのバカに
+つきあってられっか！[WAIT][PAGE]ハザマ：どうしても、私の言うことを
+理解して頂けないのかな？[WAIT][PAGE]だったら仕方がない
+こうやって解ってもらうしか
+ないようだ[FF7C][WAIT]","Hazama: ...Well, I never expected
+anyone to come over here.
+You've surprised me.[WAIT][PAGE]That's Akira, and this
+would be [FF04].
+Not that it matters who you are.[WAIT][PAGE]You came here hoping to escape,
+I suppose, but that's impossible.[WAIT][PAGE]No one is to escape from here.
+Why? Because I have decided so.[WAIT][PAGE]Akira: ...Cut the crap, Hazama.
+I don't take orders
+from the likes of you.[WAIT][PAGE]Hazama: Then remember this well.
+This is not the world
+you once lived in.[WAIT][PAGE]Yes, this is the Makai...[FF7C]
+the world ruled by me,
+the Demon Emperor.[WAIT][PAGE]Akira: Tch. Gimme a break!
+I'm done putting up
+with your crap![WAIT][PAGE]Hazama: So you simply refuse
+to understand me?[WAIT][PAGE]Then it can't be helped.
+It seems I'll have to make
+you understand like this.[FF7C][WAIT]",2946
+"[PAGE]……安心するがいい
+君達を消したりはしないよ[WAIT][PAGE]そんな楽なマネはさせやしない
+もっと苦しんでもらわないとね[WAIT][PAGE]そうとも……[FF7C]
+これから君達は出口のない魔宮を
+さ迷ってればいいわけだよ[WAIT][PAGE]はっはっは……[FF7C]
+はぁーっはっはっはっはっは！","[PAGE]...Rest easy.
+I won't erase you.[WAIT][PAGE]I won't let you off that easily.
+You must suffer far more.[WAIT][PAGE]Yes...[FF7C]
+from now on, you can wander
+this labyrinth with no exit.[WAIT][PAGE]Ha ha ha...[FF7C]
+Ha ha ha ha ha ha ha!",2947
+"[PAGE]＞[FF04]とアキラは
+意識を失った……","[PAGE]＞[FF04] and Akira
+lost consciousness...",2948
+"声：……我と同じ痛みを受けし者よ
+同じ叫びを上げし、魂よ
+我が声を聞きたまえ[WAIT]","Voice: ...You who suffer the same
+pain as I, soul who raises the
+same cry, hear my voice.[WAIT]",2949
+"悪魔の魂：我はアモン……[FF7C]
+かつて、ハザマによって召喚され
+姿現わす事となった魔である……[WAIT][PAGE][FF7C]アモン：奴は我を始めとする悪魔の
+力を使うと、この塔を自らの物とし
+そして、魔神皇となった[WAIT][PAGE]召喚された以上、奴の命に従う定めに
+ある我には奴が何を求めようと
+関する処ではなかった[WAIT][PAGE]だが、事が終わると
+奴は我が力を恐れたのであろう
+我を魂と肉体とに引き裂いた[WAIT][PAGE]そして、魂のみとなった我を
+ここに封じたのだ……[WAIT][PAGE][FF7C]だが、全ての力が失せたわけではない
+今一度、体を取り戻せば
+かつての様になれるであろう[WAIT][PAGE]そして、やつと戦い[SP]打ち破る事
+できるやも知れぬ……[WAIT][PAGE][FF7C]さあ、敵を同じくする者よ
+我をその体の内に受け入れ
+ここに再び立ち上がるのだ[WAIT]","Demon Soul: I am Amon...[FF7C]
+The demon Hazama summoned
+and gave form...[WAIT][PAGE][FF7C]Amon: With my power and that of
+other demons, he made this tower
+his own and became Demon Emperor.[WAIT][PAGE]Summoned, I was bound to obey.
+Whatever he sought was
+no concern of mine.[WAIT][PAGE]But once it was done, he must
+have feared my power. He tore me
+into soul and body.[WAIT][PAGE]Then he sealed my soul,
+all that remained, here...[WAIT][PAGE][FF7C]Yet not all my power is lost.
+Should I regain my body,
+I could be as I once was.[WAIT][PAGE]And then I might fight him,
+and defeat him...[WAIT][PAGE][FF7C]Come, you who share my foe.
+Accept me into your body,
+and rise here once more.[WAIT]",2950
+"[PAGE]＞アキラのアビリティが
+全て１上がった[WAIT]","[PAGE]＞All of Akira's abilities
+rose by 1.[WAIT]",2951
+"[PAGE]アキラ：うおおおお……[FF7C]
+頭の中が[SP][FF7C]燃える…………[FF7C][FF7C][WAIT][PAGE]…………………………[FF7C][FF7C]
+オレの名は……[SP][FF7C]アキラ……[FF7C]
+そして、アモン……[FF7C][WAIT][PAGE][FF7C]どうやら、夢でもないらしいな
+オレはもう…[SP]以前のアキラじゃ
+ないってわけか……[WAIT][PAGE][FF7C]……[FF04]見ていたのか？
+オレは、アモンという悪魔と１つになり
+この体になった……[WAIT][PAGE]いや、体だけじゃないぜ
+心の中…[SP]と言えばいいのか？
+そいつも１つになっちまってるんだ[WAIT][PAGE]おかげでアモンが知っていたことも
+オレは受け継いでる……[SP]その辺は
+話しといたほうが良さそうだな[WAIT]","[PAGE]Akira: Uoooohhh...[FF7C]
+My head's... [FF7C]burning...[FF7C][FF7C][WAIT][PAGE]..........[FF7C][FF7C]
+My name is...[FF7C] Akira...[FF7C]
+And Amon...[FF7C][WAIT][PAGE][FF7C]Guess this ain't a dream.
+I'm not... the Akira I used
+to be anymore, huh...[WAIT][PAGE][FF7C]...[FF04], you saw?
+I became one with a demon named
+Amon, and got this body...[WAIT][PAGE]And not just the body. My mind...
+or whatever you call it...
+that's become one, too.[WAIT][PAGE]So I've inherited what Amon
+knew... Guess I'd better
+fill you in on that.[WAIT]",2952
+"[PAGE]俺達が来てしまったここは
+”幽閉の塔”と呼ばれる魔界に立つ
+塔の地下にあたる場所なんだ[WAIT][PAGE]そして偶然ハザマに出合い
+倒されて……
+[FF7C]こんな風になった[WAIT][PAGE]なぜ、あいつがここにいて
+あんなに強かったか、わかるか？[WAIT][PAGE]あいつはあの人なみ外れた頭で
+人間の世界と魔界とを結ぶ方法を
+見つけやがったんだ[WAIT][PAGE]オレ達より先に魔界に来ると
+強大な力を手に入れた[WAIT][PAGE]悪魔の力を使いこの塔の支配者となり
+”魔神皇”と名乗るまでになった[WAIT][PAGE]そして……[SP]何が目的か知らねぇが
+学校を魔界に落としやがったのさ[WAIT][PAGE][FF7C]……どうだ？[SP]オレの話はわかったか？
+何だったら、もう１度話すぜ？","[PAGE]Where we've landed is the
+basement of a Makai tower called
+""the Tower of Confinement.""[WAIT][PAGE]By chance we ran into Hazama,
+got beaten...
+[FF7C]and ended up like this.[WAIT][PAGE]You know why he's here, and
+why he was so strong?[WAIT][PAGE]With that freakish brain of his,
+he found a way to link the
+human world and the Makai.[WAIT][PAGE]He came to the Makai before us
+and got hold of huge power.[WAIT][PAGE]He used demon power to take over
+this tower and even started
+calling himself ""Demon Emperor.""[WAIT][PAGE]Then... for reasons of his own,
+he dumped the school in the Makai.[WAIT][PAGE][FF7C]...Well? You get all that?
+If not, I'll tell you again.",2953
+"[PAGE][FF7C]魔神皇はこの塔を魔力で包んでいる
+あいつを倒さない限り
+ここから逃げ出すことは出来ないぜ[WAIT][PAGE]つまり、あいつと戦うよりほか
+オレ達に残された道は
+無いってわけだ[WAIT][PAGE]恐らく魔神皇は塔の１番上……
+支配者たる者の場所に居るはず[WAIT][PAGE][FF04]
+何としてでもそこまで行って
+魔神皇を倒さなきゃなんねぇぜ[WAIT]","[PAGE][FF7C]The Demon Emperor's magic
+encloses this tower. Unless we beat
+him, there's no escaping it.[WAIT][PAGE]In other words, fighting him is
+the only road we've got left.[WAIT][PAGE]The Demon Emperor's probably at
+the top of the tower... the seat
+of its ruler.[WAIT][PAGE][FF04],
+we've gotta get up there no
+matter what and beat him.[WAIT]",2954
+ぱ、ほ：−,,2960
+ぅぉ▼Ｐ’,,2961
+◎”、。、．．で．と？ど−−ん・パ,,2962
+ほん,,2963
+３々ほん,,2966
+／パ）ん”パ,,2968
+ほん”）ん×パ,,2969
+"[PAGE]セベク様ともあろうものが、まったく
+みっともねぇったらありゃしねぇ……[FF7C]
+なんだお前等は？[WAIT][PAGE]どうやら、人間……[FF7C]
+はっはーん[SP]さてはお前等、魔神皇の
+手下だな！[WAIT][PAGE]あの野郎を倒しに行く前に
+まずはお前等から
+血祭りに上げてやらぁ！[WAIT]","[PAGE]For the great Sobek to be in such
+a state... How pathetic...[FF7C]
+Who the hell are you?[WAIT][PAGE]Humans, it seems...[FF7C]
+Ah-ha! I get it, you're the
+Demon Emperor's flunkies![WAIT][PAGE]Before I go take that bastard
+down, I'll start by making
+an example of you![WAIT]",2972
+[PAGE]＞どうしますか？,[PAGE]＞What will you do?,2973
+"[FF18]：やっぱり敵か！
+よっしゃ、思い知らせちゃる！[WAIT]","[FF18]: So you are enemies!
+All right, I'll teach you![WAIT]",2974
+"：ここで敗れようとも・・・
+またいつか・・・[WAIT]",": Even if I fall here...
+someday, again...[WAIT]",2976
+"アキラ：ヤツとはオレが話すぜ
+まあ、任せときな
+……話し方は気をつけねぇとな[WAIT][PAGE]まあ、そうアツくなるな[FF18]
+だいたい、お前を出してやったのは
+私達なのだぞ[WAIT][PAGE][FF18]：何だ貴様は？
+随分と馴れ馴れしい口を
+利くじゃねぇか[WAIT][PAGE]アキラ：わからないか[FF18]？
+多少姿が変わってはいるが、お前の
+目の前にいるのは、アモンなのだ[WAIT][PAGE][FF18]：オレの目の前って……[FF7C]
+お前がか？[WAIT]","Akira: I'll do the talking.
+Leave it to me.
+...Gotta watch how I say it.[WAIT][PAGE]Now, now, don't get so heated,
+[FF18]. It was we who
+freed you, after all.[WAIT][PAGE][FF18]: Who the hell are you?
+You've got some nerve, talking
+all chummy with me.[WAIT][PAGE]Akira: You don't know me,
+[FF18]? My form has changed,
+but before you stands Amon.[WAIT][PAGE][FF18]: Before me...[FF7C]
+You?[WAIT]",2977
+"[PAGE]ふざけるな！
+アモンはそんな悪魔とも人間とも
+わからん姿をしちゃいねぇぜ！[WAIT][PAGE]アキラ：信じられないのも無理はない
+なにしろ本当に人間と悪魔が
+１つになった姿なのだからな[WAIT][PAGE]私がこのような姿になったのも
+魔神皇が…[SP]あいつが私の
+体を奪った為なのだ……[WAIT][PAGE]だが、アモンたる魂を失ったわけでは
+断じてないぞ
+今も奴を倒さんと燃えておる[WAIT][PAGE]お前もそうだろう[FF18]
+私達と共に魔神皇の奴を
+倒しに行こうではないか[WAIT][PAGE][FF7C][FF18]：……そう簡単に
+信じるわけにはいかんな[WAIT][PAGE]いくら姿が変わったとはいえ
+アモンであれば、オレなどよりも
+強いはず[WAIT][PAGE]オレと戦い、勝つことができぬ限り
+認めるわけにはいかんな[WAIT]","[PAGE]Don't screw with me!
+Amon doesn't look like some
+half-demon, half-human thing![WAIT][PAGE]Akira: Small wonder you doubt it.
+This truly is a human and a
+demon become one.[WAIT][PAGE]I came to look like this because
+the Demon Emperor... that wretch
+stole my body...[WAIT][PAGE]But I have by no means lost the
+soul of Amon. Even now it
+burns to destroy him.[WAIT][PAGE]As does yours, [FF18].
+Come, let us go together
+and defeat the Demon Emperor.[WAIT][PAGE][FF7C][FF18]: ...I can't believe
+that so easily.[WAIT][PAGE]Changed form or not, if you're
+Amon, you should be stronger
+than me.[WAIT][PAGE]Unless you fight me and win,
+I won't accept it.[WAIT]",2978
+"アキラ：そう言うなら、仕方ない
+どうしてもお前の力が必要だからな
+死体を引きずってでも連れて行くぜ[WAIT][PAGE][FF7C][FF18]：はぁーはっはっはっ！[FF7C]
+その自信に満ちた言いぐさ
+確かにお前はアモンのようだな[WAIT][PAGE]よおし、わかった！
+神獣[FF18]がここから付き合って
+やるぜ！","Akira: Then so be it. I need
+your strength, so I'll drag you
+along even if you're a corpse.[WAIT][PAGE][FF7C][FF18]: Hah ha ha ha![FF7C]
+That cocky way of talking...
+You really are Amon.[WAIT][PAGE]All right, I get it!
+From here on, the Avatar
+[FF18] is with you!",2979
+[PAGE]＞神獣[FF18]が仲魔になった[WAIT],[PAGE]＞Avatar [FF18] became your ally.[WAIT],2980
+"[PAGE][FF18]：……仲魔が一杯か
+だったら、いつか邪教の館ででも
+仲魔にしてくれ[WAIT]","[PAGE][FF18]: ...Your allies are full?
+Then take me on at the Cathedral
+of Shadows sometime.[WAIT]",2981
+"[FF18]：もう、ゴタクはいいから
+さっさと白黒ハッキリさせようぜ
+……それとも、ビビってんのか？[WAIT]","[FF18]: Enough yapping. Let's
+settle this here and now.
+...Or are you scared?[WAIT]",2982
+"[FF18]：どうもお前からは
+強さが感じられんからな
+戦ってみるしかなさそうだ","[FF18]: I sense no strength
+in you at all. Guess we'll have
+to fight to find out.",2983
+"[FF18]：いつまでグズってやがる！
+もういい！[SP]そっちが来こねぇなら
+こっちからいってやらぁ！","[FF18]: Quit stalling!
+Fine! If you won't come at me,
+I'll come at you!",2984
+"[FF18]：ボロを出しやがったな！
+アモンだったら、逃げたりするか！
+イカサマ野郎めここで消えな！[WAIT]","[FF18]: Now you've slipped up!
+Would Amon ever run away?!
+Vanish here, you fraud![WAIT]",2985
+"：どうやら・・・[SP]本当に、アモン・・・[FF7C]
+わからなかったとは・・・[SP][FF7C]
+だったら・・・[SP]オレもその共を・・・・・・[FF7C][FF7C][WAIT]",": So... you really are... Amon...[FF7C]
+To think I didn't know...[FF7C]
+Then... I'll go with you...[FF7C][FF7C][WAIT]",2986
+"[PAGE]コソコソ逃げようとした野郎が
+何を言いやがる！
+アモンなら、そんな真似はしないぜ[WAIT][PAGE]オレを騙すつもりだったのなら
+もう少しうまいやり方を
+考えておくんだったな[WAIT]","[PAGE]Big talk from a guy who tried
+to sneak away! Amon would
+never pull a stunt like that![WAIT][PAGE]If you meant to fool me, you
+should've come up with
+a better plan.[WAIT]",2987
+"[FF18]：逃がさんぞ！
+ここに入ってくるとは、お前等
+ただ者ではあるまい！[WAIT]","[FF18]: You won't escape!
+Anyone who gets in here
+must be no ordinary foe![WAIT]",2988
+。ぼあ,,2990
+＠．ぼ×☆・：、？．で・と：ど！！,,2991
+"[PAGE]アキラ：そうだ[FF18]
+人間の体と１つになってはいるが
+いかにも私はアモンだ[WAIT][PAGE][FF18]：ああ、やっぱり……
+では、私を助けに来てくれたのですね
+ありがとうございます[WAIT][PAGE]この玄室は月の光がさすたびに
+気がおかしくなるらしく、自分では
+どうしようもなかったのです……[WAIT][PAGE]さあ、参りましょう
+私もここから御一緒したいと思います[WAIT][PAGE]","[PAGE]Akira: That's right, [FF18].
+I'm one with a human body,
+but I am indeed Amon.[WAIT][PAGE][FF18]: Ah, I knew it...
+Then you've come to rescue me.
+Thank you.[WAIT][PAGE]Whenever moonlight shines into
+this chamber, I lose my mind.
+I couldn't help myself...[WAIT][PAGE]Come, let us go.
+I'd like to join you from here on.[WAIT][PAGE]",2994
+＞女神[FF18]が仲魔になった[WAIT],＞Megami [FF18] became your ally.[WAIT],2995
+"[PAGE][FF18]：それでは残念ですが
+今しばらく……
+いずれ邪教の館で……[WAIT]","[PAGE][FF18]: Then, regrettably,
+for a little while... Until we
+meet at the Cathedral of Shadows...[WAIT]",2996
+"[PAGE]アキラ：[FF04]
+どうやら、ここに幽閉されているのは
+[FF18]らしいが……[WAIT]","[PAGE]Akira: [FF04],
+looks like the one imprisoned
+here is [FF18]...[WAIT]",2998
+"[FF18]：あら、やるつもりだったの……[FF7C]
+いいわよ、おもしろそうじゃない","[FF18]: Oh, you mean to fight...[FF7C]
+Fine by me. Sounds like fun.",3000
+"アキラ：[FF18][SP]私だ、アモンだ
+少し姿が変わったとはいえ
+わからぬお前ではあるまい[WAIT][PAGE][FF18]：出て行ってって
+言ってるのがわからないの！
+早く出ておいき！[WAIT][PAGE]アキラ：どうした、[FF18]？[FF7C][FF7C]
+やはり様子がおかしい……[WAIT][PAGE][FF18]：そう……[FF7C]
+どうしても出ていかないのね……[FF7C][FF7C]
+だったら、こうしてやるから","Akira: [FF18], it is I, Amon.
+My form has changed a little, but
+surely you know me.[WAIT][PAGE][FF18]: Don't you understand?
+I told you to get out!
+Get out, now![WAIT][PAGE]Akira: What's wrong, [FF18]?[FF7C][FF7C]
+Something is not right...[WAIT][PAGE][FF18]: I see...[FF7C]
+You simply won't leave...[FF7C][FF7C]
+Then take this!",3001
+"：私は・・・[SP]何をして・・・[FF7C]
+あ、貴方はアモン・・・[FF7C][WAIT][PAGE]そう、[FF7C]私は閉じ込められて・・・[FF7C]
+ああ・・・[SP]私もまた何時か[FF7C]
+貴方達と[FF7C]一緒に・・・・・・[FF7C][FF7C][WAIT]",": What was I... doing...[FF7C]
+Y-you're Amon...[FF7C][WAIT][PAGE]Yes, [FF7C]I was imprisoned...[FF7C]
+Ah... someday I too[FF7C]
+will join you[FF7C]...[FF7C][FF7C][WAIT]",3003
+弥転弥転,,3005
+"[PAGE]アキラ：ちっ[SP]まいったな……
+こいつは[FF18]と言うんだが
+随分疑い深い奴でな[WAIT][PAGE]この姿で話してみても
+聞いてもらえるか……[WAIT]","[PAGE]Akira: Tch. This is a pain...
+This one's called [FF18],
+and he's a real suspicious type.[WAIT][PAGE]Even if I talk to him like this,
+not sure he'll listen...[WAIT]",3010
+"[FF18]：そうかい、わしを……
+しかし、やすやすと負けはせんぞ
+覚悟なされい","[FF18]: So, you would fight me...
+But I shall not fall so easily.
+Prepare yourselves.",3012
+"：いまいちど・・・[SP]アモンと・・・[FF7C]
+共に・・・・・・[FF7C][FF7C][WAIT]",": Once more... with Amon...[FF7C]
+together...[FF7C][FF7C][WAIT]",3014
+"アキラ：[FF18]よ、わからぬか
+私はアモンだ[WAIT][PAGE]我等が敵、魔神皇を倒すため
+再び立ち上がったのだ[WAIT][PAGE][FF18]：そんな姿のアモンなど
+わしは見たことがないわ[WAIT]","Akira: [FF18], do you not know me?
+I am Amon.[WAIT][PAGE]I have risen once more to defeat
+our foe, the Demon Emperor.[WAIT][PAGE][FF18]: I've never seen an Amon
+that looks like that.[WAIT]",3015
+"[PAGE][FF18]：トートよ
+わけあって人間の体となっているが
+ここに居るのは確かにアモンなのだ[WAIT][PAGE]トート：おお[SP][FF18]！
+なぜ、お前がこの者と一緒に……[WAIT]","[PAGE][FF18]: Thoth, for reasons
+of his own he wears a human body,
+but this truly is Amon.[WAIT][PAGE]Thoth: Oh, [FF18]!
+Why are you with this one...?[WAIT]",3016
+"[PAGE][FF18]：私達はアモンに
+助け出してもらったのよ、トート[WAIT][PAGE]トート：[FF18]！[SP]お前まで……[WAIT]","[PAGE][FF18]: Amon rescued us,
+Thoth.[WAIT][PAGE]Thoth: [FF18]! You too...?[WAIT]",3017
+"[PAGE][FF18]：姿は変わってしまったけど
+ここに居るのは確かにアモンなのよ
+トート[WAIT][PAGE]トート：[FF18]！[SP]なぜお前が…！[WAIT]","[PAGE][FF18]: His form has changed,
+but this truly is Amon,
+Thoth.[WAIT][PAGE]Thoth: [FF18]! Why are you...?![WAIT]",3018
+"[PAGE][FF7C]この二人を連れておるということは[FF7C]
+本当にアモンのようだな……[WAIT][PAGE]ならばわしもまたお主等と共に
+戦いましょうぞ","[PAGE][FF7C]If he travels with these two,[FF7C]
+he must truly be Amon...[WAIT][PAGE]Then I too shall fight
+alongside you.",3019
+[PAGE]＞魔神[FF18]が仲魔になった[WAIT],[PAGE]＞Deity [FF18] became your ally.[WAIT],3020
+"[PAGE][FF18]：仲魔が一杯であるなら
+この場は別れ、いずれ邪教の館で
+御一緒しましょうぞ……[WAIT]","[PAGE][FF18]: If your allies are full,
+let us part here, and join
+at the Cathedral of Shadows...[WAIT]",3021
+"[PAGE]セベクよ！
+お前はこいつに騙されているのだ！
+わしが今ここでそれを教えてやるわ！","[PAGE]Sobek!
+This one has deceived you!
+I'll show you the truth right now!",3022
+"[PAGE]……さては、たぶらかされたか！
+目を覚ませ！[SP]こいつはアモンではない！
+","[PAGE]...Have you been bewitched?!
+Wake up! This is not Amon!
+",3023
+"[PAGE]他の事なら、いざ知らず
+アモンの名を語る奴を
+野放しにしてはおけんな……","[PAGE]Anything else I might let pass,
+but one who takes Amon's name
+cannot be left to roam free...",3024
+"：確かに・・・[SP]この、強さは
+アモン・・・・・・[FF7C][FF7C][WAIT][PAGE]わしもまた・・・[SP]共に戦いたく・・・・・・[FF7C][FF7C][FF7C][WAIT]",": Indeed... this strength...
+is Amon's...[FF7C][FF7C][WAIT][PAGE]I too... would fight
+alongside you...[FF7C][FF7C][FF7C][WAIT]",3025
+転ラ屈屈,,3028
+ぅぉ▼Ｐ,,3036
+"しまった！[SP]トラップだ！
+[FF04]は
+金縛りになった！[WAIT]","Oh no! A trap!
+[FF04]
+is paralyzed![WAIT]",3038
+"しまった！[SP]トラップだ！
+アキラは金縛りになった！[WAIT]","Oh no! A trap!
+Akira is paralyzed![WAIT]",3039
+＞魔神皇の像が立っている[WAIT],"＞A statue of the Demon Emperor
+stands here.[WAIT]",3042
+"[PAGE]魔神皇の声：…ほう、醜い食欲に
+取り憑かれた哀れな男を
+お救いになられたのだな……[WAIT]","[PAGE]Demon Emperor's voice: ...So,
+you rescued that pitiful man
+in thrall to his ugly appetite...[WAIT]",3043
+"[PAGE]さて、次は怠惰ゆえに
+責め苦を受ける者達だ[WAIT][PAGE]けもの…とは、本来怠け者だ
+人間も所詮けもの…
+すぐに怠け始める[WAIT][PAGE]万物の霊長を名乗るにしては
+あまりに御粗末だとは
+思わんかね[WAIT][PAGE]彼らは自らの身に危機が
+迫っているにも関わらず
+何もせず、ただ学校に留まっていた[WAIT][PAGE]そのまま死を与えてもかまわぬ
+虫ケラ共だ[WAIT][PAGE]だが、慈悲深い私は
+彼らにチャンスを与えたのだ……[WAIT][PAGE]","[PAGE]Next are those who suffer
+torment for their sloth.[WAIT][PAGE]Beasts are lazy by nature.
+And humans are mere beasts...
+quick to start slacking.[WAIT][PAGE]Rather shabby for creatures
+who call themselves the lords of
+creation, wouldn't you say?[WAIT][PAGE]Though danger loomed over them,
+they did nothing. They simply
+stayed at the school.[WAIT][PAGE]Vermin I could have put to
+death as they were.[WAIT][PAGE]But in my mercy, I gave
+them a chance...[WAIT][PAGE]",3044
+点弥,,3055
+"番人：ここで働かされているのは
+魔神皇様に怠惰の罪を
+とがめられた者達だ[WAIT][PAGE]だが、慈悲深い魔神皇様は
+ある物を掘り出した者を自由にすると
+おっしゃられておる[WAIT]","Gatekeeper: Those put to work here
+were found guilty of sloth by
+the Demon Emperor.[WAIT][PAGE]But in his mercy, he has decreed
+that whoever digs up a certain
+thing shall go free.[WAIT]",3056
+ララ転,,3060
+"男子生徒：なんで、すもう部の
+俺が穴掘りしなきゃいかんのだ[WAIT]","Male student: Why's a sumo club
+guy like me gotta dig holes?[WAIT]",3062
+＞働かされていた人々はもういない[WAIT],＞The workers are gone now.[WAIT],3063
+"八幡先生：……助けてくれ…
+僕は体が弱いんだ……
+全然掘れないよ……ハァハァ[WAIT]","Mr. Yahata: ...Help me...
+I'm frail... I can't dig
+at all... Hah... hah...[WAIT]",3064
+"校務員：まだ廊下の掃除が
+残ってるんだ、やらないと
+また校長にイヤミを言われるからな[WAIT]","Janitor: Still gotta clean the
+halls. Or else the Principal'll
+be on my case again.[WAIT]",3115
+"校務員：ワシはここを抜け出すぞ
+アキラをチャンピオンにするんだ
+奴はどこへ行った？[WAIT]","Janitor: I'm gettin' outta here.
+Gonna make Akira a champion.
+Where'd he go?[WAIT]",3116
+"校務員：ここを抜け出して
+また飽食界のカジノへ
+行きたいもんだ……[WAIT]","Janitor: I wanna get outta here
+and hit the Gluttony World
+casino again...[WAIT]",3117
+＞働かされていた人々は、もういない[WAIT],＞The workers are gone now.[WAIT],3118
+"風紀委員：気がついたら
+ここにいたんだ
+大月先生はどこへ行ったんだ[WAIT]","Hall monitor: Next thing I knew,
+I was here. Where'd Mr. Otsuki
+go?[WAIT]",3158

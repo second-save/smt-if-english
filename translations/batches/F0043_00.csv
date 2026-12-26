@@ -1,0 +1,72 @@
+jp_text,en_text,id
+主：悪魔が集いし邪教の館にようこそ[WAIT],"Master: Welcome to the Cathedral
+of Shadows, where demons gather.[WAIT]",7869
+仲魔が増えたら、また来るがよい[WAIT],"Come back when you have
+more allies.[WAIT]",7870
+何の用じゃ？,What is it you seek?,7871
+先ずは１体めじゃ,"First, the first demon.",7872
+続いて２体めじゃ,"Next, the second.",7873
+最後に３体めじゃ,"Last, the third.",7874
+どの剣にするのじゃ,Which sword?,7875
+これでよいのじゃな？,Is this what you want?,7876
+それでは、合体させてしんぜよう,"Very well, I shall fuse them.",7877
+１本目はどれじゃ？,Which is the first sword?,7878
+２本目はどれじゃ？,And the second?,7879
+どの悪魔と合体させるのじゃ？,Fuse it with which demon?,7880
+合体させてよいか？,Shall I fuse them?,7881
+では、合体させるぞ,Then let the fusion begin!,7882
+残念だが…お前のレベルでは扱えん[WAIT],"Alas... this one is beyond
+your level.[WAIT]",7883
+属性が違うがよいか,Their alignments differ. Proceed?,7884
+同じ仲魔がおるようだな[WAIT],You already have that demon.[WAIT],7885
+しまった！[SP]事故が起こった！[WAIT],Blast! An accident![WAIT],7886
+すまない[SP]予定の悪魔が出来なかった[WAIT],"Forgive me. It did not yield
+the intended demon.[WAIT]",7887
+これが[FF1B]じゃ[WAIT]持って行くがよい…[WAIT],"Behold, [FF1B].[WAIT]Take it with you...[WAIT]",7888
+アイテムが一杯じゃ…[WAIT],Your hands are full...[WAIT],7889
+"仲魔が足りんようじゃ
+仲魔が増えたら、また来るがよい[WAIT]","You lack the allies for this.
+Come back when you have more.[WAIT]",7890
+この合体で使える剣が足りぬぞ[WAIT],"You lack the swords for this
+fusion.[WAIT]",7891
+私は[FF67][SP][FF18][SP]今後ともよろしく！[WAIT],"I am [FF67] [FF18].
+I'm yours from now on![WAIT]",7892
+"ワシは[FF67][SP][FF18]
+今後ともよろしく[WAIT]","I am [FF67] [FF18].
+I am at your service.[WAIT]",7893
+"俺は[FF67][SP][FF18]だ
+ま、今後ともよろしく頼む[WAIT]","I'm [FF67] [FF18].
+Well, let's get along.[WAIT]",7894
+"オイラ[FF67][SP][FF18]だホー！
+今後ともよろぴーー！[WAIT]","Me's [FF67] [FF18]-ho!
+Let's be pals, hee-hooo![WAIT]",7895
+"ワレハ[FF67][SP][FF18]
+コンゴトモ[SP]ヨロシク[WAIT]","I am [FF67] [FF18].
+I serve you. Henceforth.[WAIT]",7896
+"私は[FF67][SP][FF18]
+貴方に忠誠を誓い
+守護を担いましょう[WAIT]","I am [FF67] [FF18].
+I swear my loyalty to you
+and shall be your guardian.[WAIT]",7897
+"私は[FF67][SP][FF18]
+貴殿に忠誠を誓おう！[WAIT]","I am [FF67] [FF18].
+I swear my loyalty to you![WAIT]",7898
+"我は[FF18][SP][FF67]なり
+今後ともよろしく[WAIT]","I am [FF18], of the [FF67].
+Henceforth, I am with thee.[WAIT]",7899
+"わらわは[FF67][SP][FF18]
+今後ともよろしく頼むぞよ[WAIT]","I am [FF67] [FF18].
+I trust thou wilt treat me well.[WAIT]",7900
+"私は[FF67][SP][FF18]
+今後ともよろしく頼むわ[WAIT]","I'm [FF67] [FF18].
+I'm counting on you.[WAIT]",7901
+"あたし[FF67][SP][FF18]！
+優しくしてね[WAIT]","I'm [FF67] [FF18]!
+Be gentle with me![WAIT]",7902
+オッオレ……[FF67]…[FF18][WAIT]オッオレ…なかま[SP]よっよろひく……[WAIT],"M-me......[FF67]...[FF18][WAIT]M-me...ally. G-glad ta...
+meetcha......[WAIT]",7903
+悪魔Ｘ２合体,Demon x2 Fusion,7904
+悪魔Ｘ３合体,Demon x3 Fusion,7905
+剣Ｘ剣合体,Sword x Sword Fusion,7906
+剣Ｘ悪魔合体,Sword x Demon Fusion,7907
+剣Ｘ剣Ｘ悪魔合体,Sword x Sword x Demon Fusion,7908

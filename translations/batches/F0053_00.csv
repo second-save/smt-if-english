@@ -1,0 +1,12 @@
+jp_text,en_text,id
+"データに異常は発見されませんでした。
+このままセーブを行うとバージョンの
+アップデートが行われます。[WAIT]","No problems found in the data.
+Saving now will update it
+to the new version.[WAIT]",15743
+"壊れているデータの修復を行いました。
+このままセーブを行うとバージョンの
+アップデートが行われます。[WAIT]","The damaged data was repaired.
+Saving now will update it
+to the new version.[WAIT]",15744
+他のファイルもチェックしますか？[WAIT],Check the other files too?[WAIT],15745

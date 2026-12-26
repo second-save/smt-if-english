@@ -1,0 +1,369 @@
+jp_text,en_text,id
+"悪魔：具合の悪い奴はおらんか？
+わしが回復してやらんでもないぞ
+もっとも£は頂くがな[WAIT]","Demon: Anyone feeling poorly?
+I could heal you, I suppose.
+For some Macca, of course.[WAIT]",549
+"＞玄室の扉
+扉を開けて向こうに行きますか？","＞Burial chamber door
+Open it and go through?",554
+＞間欠泉出口[WAIT],＞Geyser exit[WAIT],594
+"校務員の声：おーい！
+","Janitor's voice: Hey!
+",838
+"魔界びと：堕天使ヴィネは
+魔神皇様に忠誠を誓い
+ここ傲慢界を任されている[WAIT][PAGE]忠誠の証しに[FF1B]を
+与えられたらしい[WAIT]","Makai native: The fallen angel Vine
+swore loyalty to the Demon Emperor
+and was given Pride World to rule.[WAIT][PAGE]They say he received [FF1B]
+as proof of that loyalty.[WAIT]",1264
+"魔界びと：ここは、幽閉の塔
+閉ざされし世界……[WAIT]","Makai native: This is the Tower of
+Confinement, a world sealed off...[WAIT]",1365
+"魔界びと：魔神皇様は元から
+この魔界にいたんじゃなくって
+人間の世界から降りてきたそうよ[WAIT][PAGE]あら、あなた達もなの？
+ふーん……[SP]なんか理由ありみたいね[WAIT]","Makai native: They say the Demon
+Emperor wasn't always in the Makai.
+He came down from the human world.[WAIT][PAGE]Oh, you too?
+Hmm... Sounds like quite a story.[WAIT]",1371
+"魔界びと：上の階にあるタペトの街は
+[FF18]のおかげで動いて
+ないぜ[WAIT][PAGE]どいつもこいつも眠っていやがって
+好きなカジノにも行けやしねぇ[WAIT]","Makai native: Tapet Town upstairs
+is shut down, thanks to
+[FF18].[WAIT][PAGE]Every last one of them is asleep.
+I can't even go to the casino.[WAIT]",1378
+"魔界びと：[FF18]が居なく
+なったから、またカジノで遊べるぜ
+ひと勝負してくっかな[WAIT]","Makai native: With [FF18]
+gone, the casino is open again.
+Think I'll try my luck.[WAIT]",1379
+"魔界びと：このエリアにある通路に
+妙な女が出てきて通ろうとする
+ヤツに声をかけてくるらしい[WAIT][PAGE]何でも、目を閉じろとか言うらしいが
+閉じるとどうなのか、わしは知らんよ[WAIT]","Makai native: They say a strange
+woman shows up in a passage here
+and calls out to anyone passing.[WAIT][PAGE]She tells you to close your eyes.
+What happens if you do? No idea.[WAIT]",1453
+"魔界びと：[FF18]が居なくなったら
+通路にいた変な女も消えたそうだ[WAIT]","Makai native: Once [FF18]
+was gone, that odd woman in the
+passage vanished too, I hear.[WAIT]",1454
+"魔界びと：もっと上に行きたいなら
+ネチェリの大門を開けないとな[WAIT][PAGE]中に[FF18]様がいるから
+お伺いを立ててみるんだね[WAIT]","Makai native: To go higher, you'll
+have to open the Netjeri Gate.[WAIT][PAGE]Lord [FF18] is inside,
+so go and pay your respects.[WAIT]",1455
+"魔界びと：[FF18]が居なくなって
+ネチェリの大門は開けっぱなしさ[WAIT]","Makai native: With [FF18]
+gone, the Netjeri Gate just
+stays wide open.[WAIT]",1456
+"魔界びと：お前さんら知ってるか？
+落とし穴も使いようでは結構
+役に立つんだぜ[WAIT]","Makai native: Did you folks know?
+Even a pitfall can come in handy
+if you use it right.[WAIT]",1471
+"魔界びと：世の中には武器とか
+防具だとかじゃなくって、ＭＡＧを
+売ってる変なやつが居るんだってよ[WAIT]","Makai native: I hear there's some
+weirdo out there who sells MAG
+instead of weapons or armor.[WAIT]",1476
+"魔界びと：魔神皇様が各ノモスの
+支配を任されたのは、邪悪な力を持つ
+悪魔達ばかりだと[WAIT][PAGE]これじゃオレ達、この先どうなるのか
+わかったもんじゃないよ……[WAIT]","Makai native: The Demon Emperor
+put every Nomos in the hands of
+demons with evil powers.[WAIT][PAGE]Who knows what's going to
+become of us now...[WAIT]",1479
+＞どうやら営業していないようだ…[WAIT],＞It doesn't seem to be open...[WAIT],1482
+カジノ店員：いらっしゃいませ[WAIT],Casino clerk: Welcome![WAIT],1483
+"＞リュウイチとアキコ
+２人の石像が立っている[WAIT]","＞Stone statues of Ryuichi
+and Akiko stand here.[WAIT]",1638
+"ガーディアンじじい：ガーディアンに
+ついて話してやろうか？","Guardian Geezer: Shall I tell
+you about Guardians?",1715
+"[PAGE]”この魔界”ではお前達
+向こうの世界から来た者に決して
+死は訪れない[WAIT][PAGE]本来なら死んでしまう時
+お前達の体に実体化していない
+悪魔の魂が入り込む[WAIT][PAGE]入り込んだ悪魔の魂は
+お前達の体を滅びから救い
+力を与えるのだ[WAIT][PAGE]お前達の守護天使にあたる者
+それすなわち、ガーディアンである[WAIT][PAGE]ただし、ガーディアンは
+その体が死に至るまでの
+行いによって決まる[WAIT][PAGE]命を粗末にし
+ろくでもない死に方をした者には
+ろくでもない悪魔しか憑かない[WAIT][PAGE]命を大事にし[SP]なお、死を恐れぬ者に
+真の力が与えられよう[WAIT][PAGE]わかったかな？","[PAGE]Here in the Makai, death never
+comes to you who arrived from
+the world beyond.[WAIT][PAGE]When you ought to die, the soul
+of a demon with no body of its
+own slips into yours.[WAIT][PAGE]That demon's soul saves your
+body from ruin and
+grants you power.[WAIT][PAGE]It is what a guardian angel would
+be to you. In short, a Guardian.[WAIT][PAGE]But your Guardian is decided
+by how you lived until
+the moment your body died.[WAIT][PAGE]Waste your life and die a
+worthless death, and only a
+worthless demon will possess you.[WAIT][PAGE]Cherish life, yet do not fear
+death, and true power is yours.[WAIT][PAGE]Do you understand?",1716
+"[PAGE]己のガーディアンに
+気をつけるのだな[WAIT]","[PAGE]Mind your Guardian, then.[WAIT]",1717
+"魔界びと：ここ第３ノモスは、かなり
+上へと登っていかなきゃならないから
+足コシ弱いと、ちょっとキツイかもな[WAIT]","Makai native: Nomos 3 here is a
+long climb up. Might be rough
+if your legs are weak.[WAIT]",1730
+"魔界びと：ここを支配するのは
+最近たくましくなったって
+噂の[FF18]様よ[WAIT][PAGE]何でも、魔神皇様に力を授けて
+もらったらしいわよ[WAIT]","Makai native: This place is ruled
+by [FF18], who's said
+to have grown mighty of late.[WAIT][PAGE]I hear the Demon Emperor
+granted that power.[WAIT]",1731
+"魔界びと：[FF18]もやられたんだって
+やっぱり借り物の力じゃ、そんなに
+強くはなれないわよね[WAIT]","Makai native: So [FF18]
+lost too? Guess borrowed power
+only makes you so strong.[WAIT]",1732
+魔界びと：ここよ、この上よ[WAIT],"Makai native: Here, right above us![WAIT]",1734
+"魔界びと：まだまだ
+ネチェリの大門はもっと上だぜ[WAIT]","Makai native: Not yet. The Netjeri
+Gate is still higher up.[WAIT]",1737
+"魔界びと：月の加護にて、まみゆる
+強き剣…[SP]そんな剣がこの塔の
+何処かにあると言われている……[WAIT]","Makai native: A mighty sword, seen
+only by the moon's grace... They
+say it's somewhere in this tower.[WAIT]",1743
+"[PAGE]”力なき者は[SP]地の下に
+[SP]光は[SP]強き者のためにあり”[WAIT]","[PAGE]""The weak belong under the earth.
+The light is for the strong.""[WAIT]",1745
+"＞部屋の中には砕けた石が
+散らばっている[WAIT]","＞Shattered stone lies scattered
+about the room.[WAIT]",1746
+"[PAGE]”我[SP]一人にて[SP]ことを成さん
+[SP]愚かなる者共の[SP]力は[SP]いらず”[WAIT]","[PAGE]""I shall do this alone. I have
+no need of the strength of fools.""[WAIT]",1748
+"[PAGE]”愚かな世界には[SP]決裂を
+[SP]今こそ[SP]魔の力を解き放ち
+[SP]世界を新たにせん”[WAIT]","[PAGE]""For a foolish world, a breaking.
+Now I unleash the power of demons
+and make the world anew.""[WAIT]",1751
+"[PAGE]”魔神皇たる我の[SP]力の前に
+[SP]全ては許される”[WAIT]","[PAGE]""Before my might as Demon
+Emperor, all is permitted.""[WAIT]",1754
+"店員：幸運の館、カジノへようこそ[WAIT][PAGE]中のキャッシャーで£をコインに換えて
+お楽しみ下さい[WAIT]","Clerk: Welcome to the casino,
+the House of Fortune.[WAIT][PAGE]Change your Macca for coins at
+the cashier inside, and enjoy.[WAIT]",1919
+"魔界びと：この辺で、ＭＡＧを
+売ってるって聞いたのに……
+どこにあるんだ？[WAIT]","Makai native: I heard someone
+around here sells MAG...
+So where are they?[WAIT]",1930
+"魔界びと：この先に魔神皇様の像が
+置かれていて、大勢礼拝に来る[WAIT]","Makai native: A statue of the Demon
+Emperor stands ahead. Crowds
+come to worship it.[WAIT]",2143
+"魔界びと：偉大なる魔界の支配者
+","Native: O great ruler of the Makai!
+",2144
+魔神皇様[SP]バンザイ[WAIT],Long live the Demon Emperor![WAIT],2145
+魔神皇様に光あれ[WAIT],Light upon the Demon Emperor![WAIT],2147
+"魔界びと：この辺は至る所に
+ダメージ・ゾーンがある[WAIT][PAGE]ＨＰを減らしたくなかったら
+コアシールドを使うことだな[WAIT]","Makai native: There are damage
+zones all over this area.[WAIT][PAGE]If you'd rather keep your HP,
+use a Core Shield.[WAIT]",2150
+"イデオ：……僕は、この世に１人
+……僕は、いつも１人だ……[WAIT][PAGE]……誰も僕を愛さない……
+……僕は誰も愛さない……[WAIT]","Ideo: ...I am alone in this world.
+...I am always alone...[WAIT][PAGE]...No one loves me...
+...and I love no one...[WAIT]",2195
+"魔界びと：人の心とは弱いものよ
+嫉妬の炎に身を焦がす[WAIT]","Makai native: The human heart is
+weak. It burns itself in the
+flames of envy.[WAIT]",2218
+"魔界びと：ここ、地のノモスにある
+玄室は全部で４つ
+何でもオレ達の力じゃ開かんらしい[WAIT]","Makai native: Earth Nomos here has
+four burial chambers in all. They
+say our kind can't open them.[WAIT]",2587
+"魔界びと：ここの岩盤はとてもカタい
+一歩掘るのに最低でも月が１周
+回るまでかかるぜ[WAIT]","Makai native: The bedrock here is
+awfully hard. Digging one step
+takes a full moon cycle at least.[WAIT]",2627
+"リュウイチ：アキコはどこへ
+連れてかれたんだ？[SP]くそっ
+変なバケモノはウヨウヨしてるし[WAIT][PAGE]１人で行くのはキツいぜ
+……でも、チャーリーが人の手助け
+するわけないよな……[WAIT]","Ryuichi: Where did they take
+Akiko? Damn it, the place is
+crawling with freaky monsters.[WAIT][PAGE]Going alone is rough...
+But it's not like Charlie would
+ever lend anyone a hand...[WAIT]",2635
+"魔界びと：ハッキリ言おう
+お前が宝物を取れば取るほど
+[FF18]は強くなるぞ[WAIT]","Makai native: I'll be blunt.
+The more treasure you take, the
+stronger [FF18] gets.[WAIT]",2645
+"魔界びと：お前が戦った
+[FF18]は強かったか？[WAIT]","Makai native: Was the
+[FF18] you fought strong?[WAIT]",2646
+＞学校,＞School,2713
+"声：今そっちはやってねぇんだ
+悪いが、こっちにまわってきてくれ[WAIT]","Voice: That side's closed for now.
+Sorry, come around this way.[WAIT]",2755
+"[PAGE][FF18]がやられるとは……
+まあ、奴もたいして強くは
+無かったという事か[WAIT][PAGE]しかし、君達はおもしろいよ
+ずいぶんとこの私を楽しませて
+くれるじゃないか[WAIT][PAGE]今度は……[SP]こっちが君達を
+楽しませてあげよう[WAIT]","[PAGE]So [FF18] was beaten...
+Well, I suppose that one was
+never very strong.[WAIT][PAGE]But you are amusing.
+You entertain me a great deal,
+don't you?[WAIT][PAGE]Next time... let me be the one
+to entertain you.[WAIT]",2839
+"[PAGE]魔神皇の声：…ここまで来る者が
+いるとは珍しい……[WAIT]","[PAGE]Demon Emperor's voice: ...How
+rare, for anyone to come this far...[WAIT]",2841
+"[PAGE]ようこそ、貪欲界へ……
+ここまで歩みを進めるには
+苦しみも多かったことであろう[WAIT][PAGE]あまたの戦いを
+勝ち抜いて来たからには
+勝利への飽くなき欲望と[WAIT][PAGE]それを目ざす手段としての
+限りなき物欲があったに違いない…
+だが、それが命取りになろう[WAIT][PAGE]ここ貪欲界では……[WAIT][PAGE]","[PAGE]Welcome to Greed World...
+You must have suffered much
+to make your way this far.[WAIT][PAGE]To have won through
+so many battles, you must have
+an endless hunger for victory...[WAIT][PAGE]...and, as the means to it, a
+boundless greed for things...
+But that will be your undoing.[WAIT][PAGE]Here in Greed World...[WAIT][PAGE]",2842
+＞何かの気配がする[WAIT],＞You sense a presence.[WAIT],3125
+"[PAGE]声：……また、さすらい人が
+やって来たようだな……[WAIT]","[PAGE]Voice: ...It seems more
+wanderers have arrived...[WAIT]",3128
+"[PAGE]ようこそ、傲慢界へ……[WAIT][PAGE]君達は自分の力で魔界から
+抜け出せると思ってここにいるのだね[WAIT][PAGE]自分に出来ないことはないと
+考えるのは、傲慢のきわみだ[WAIT][PAGE]自らの無力さを思い知るがいい……[WAIT][PAGE]","[PAGE]Welcome to Pride World...[WAIT][PAGE]You're here because you think
+your own strength can free you
+from the Makai.[WAIT][PAGE]To think nothing is beyond you
+is the height of pride.[WAIT][PAGE]Learn how powerless you are...[WAIT][PAGE]",3129
+"[PAGE]魔神皇の声：…前に立つ者は
+堕天使ヴィネに勝ったのだな……[WAIT]","[PAGE]Demon Emperor's voice: So you
+who stand here defeated the
+fallen angel Vine...[WAIT]",3131
+"[PAGE]よろしい、少しはホネがあるようだな
+ようこそ飽食界へ……[WAIT][PAGE]人間は欲が深い生き物だ
+飢えしのぐに足る食物を得ても
+なお物を食う[SP]その罪は許しがたい[WAIT][PAGE]君達の学校で最も許せない人間を
+ここには捕らえてある……[WAIT][PAGE]","[PAGE]Very well, you have some spine.
+Welcome to Gluttony World...[WAIT][PAGE]Humans are greedy. Fed enough
+to stave off hunger, they keep
+eating. An unforgivable sin.[WAIT][PAGE]The most unforgivable person in
+your school is held captive here...[WAIT][PAGE]",3132
+"[PAGE]魔神皇の声：…なかなか楽しませて
+くれているな…[WAIT]","[PAGE]Demon Emperor's voice: ...You
+are keeping me well entertained...[WAIT]",3139
+"[PAGE]２人仲良く助け合い
+進んで行く[SP]美しいことだ…[WAIT][PAGE]だが、そんな人間同士の結び付きが
+どれほどもろく、はかない物か…[WAIT][PAGE]君達に思い知らせてやろう……[WAIT][PAGE]","[PAGE]Two friends helping each other
+onward. How beautiful...[WAIT][PAGE]But how fragile and fleeting
+such human bonds are...[WAIT][PAGE]I'll teach you that firsthand...[WAIT][PAGE]",3140
+"男子生徒：くそっ[SP]オレ達に
+こんな事させる魔神皇って
+誰なんだ何様のつもりだ！[WAIT]","Male student: Damn it! Who is this
+Demon Emperor, making us do this?
+Who does he think he is?![WAIT]",3289
+"[FF18]：おい[SP]お前等！
+間欠泉を勝手に動かしていいと
+思っているのか！[WAIT]","[FF18]: Hey, you lot!
+You think you can just run
+the geyser as you please?![WAIT]",3722
+"魔界びと：ここはお得な宝物が
+いっぱいなのよ[SP]もう、取り放題で
+ウハウハよーん[WAIT]","Makai native: This place is packed
+with lovely treasure! All you can
+grab. Ka-ching![WAIT]",3734
+"魔界びと：宝物、取りまくったら
+ウハウハだったでしょー？
+強くなった、[FF18]がネ[WAIT]","Makai native: Grabbed it all?
+Ka-ching, right? And stronger for
+it... [FF18], that is![WAIT]",3735
+魔界びと：タペトの街へようこそ[WAIT],Native: Welcome to Tapet Town.[WAIT],3737
+"魔界びと：この先に村がある
+以前は封印の間の辺りにあったが
+魔神皇様が今の場所に移された[WAIT]","Makai native: A village lies ahead.
+It was by the Sealed Chamber once.
+The Demon Emperor moved it here.[WAIT]",3855
+"アストラル体：誰がやってくるかと
+思えば君達だったのか……[WAIT]","Astral Body: I wondered who
+would come... So it's you.[WAIT]",3856
+"[PAGE]マンモンの奴も君達を通して
+しまうなんてね……[SP]取り立てて
+やったのは、見込み違いだったようだ[WAIT][PAGE]せっかくここまで来たんだ
+私の所まで来れるんだったら
+会ってやらないでもないがね[WAIT][PAGE]もっともここには、大いなる邪龍
+[FF18]を、解き放っているから
+どうかとは思うが……","[PAGE]To think Mammon let you through...
+Promoting him was a misjudgment,
+it seems.[WAIT][PAGE]You've come all this way. If you
+can reach me, I might just
+grant you an audience.[WAIT][PAGE]Then again, I've set loose
+the great evil dragon [FF18]
+here, so I have my doubts...",3857
+"はぁーっはっはっは！
+奴の方も君達が来るのを
+心待ちにしているようじゃないか[WAIT][PAGE]せいぜい力を尽くしてはみるんだね
+私の所まで来ることを
+あてにはしないで待っているよ……[WAIT]","Haaa ha ha ha!
+It seems he too is eagerly
+awaiting your arrival![WAIT][PAGE]Do give it your best.
+I'll wait for you to reach me...
+though I won't count on it.[WAIT]",3858
+"魔界びと：恐るべき魔獣ケルベロスは
+小さなディスクに封印されたそうだ[WAIT]","Makai native: They say the dread
+beast Cerberus was sealed inside
+a little disc.[WAIT]",3999
+"アキラ：[FF04]……
+やっぱり上に近付くにつれて、オレの
+感じる妙な気は強くなる[WAIT][PAGE]しかし、この感じが何なのか……[FF7C]
+くそっ[SP]わからなくてイライラするぜ[WAIT]","Akira: [FF04]...
+The closer we get to the top, the
+stronger this weird feeling gets.[WAIT][PAGE]But what is this feeling...[FF7C]
+Damn it! Not knowing bugs me.[WAIT]",4000
+"魔界びと：魔力、魔力、魔力が全て
+”まりょく”を上げておかなけりゃ
+使う魔法は弱くて効かず[WAIT][PAGE]魔法に当たると、すぐ死ぬよ[WAIT]","Makai native: Magic, magic, magic
+is all! Don't raise your ""Magic""
+and your spells are weak duds.[WAIT][PAGE]And one spell hit kills you quick.[WAIT]",4001
+"[PAGE][FF18]：魔神皇様も手ぬるい
+このようなザコを
+泳がせておくとは…[WAIT][PAGE]魔神皇様に代わり
+この[FF18]が
+成敗してくれる！[WAIT]","[PAGE][FF18]: The Demon Emperor
+is too lenient, letting small fry
+like these swim free...[WAIT][PAGE]In the Demon Emperor's place,
+I, [FF18],
+shall strike you down![WAIT]",4002
+"[PAGE][FF18]：・・・魔神皇様の
+意に逆らい・・・出すぎた真似をした・・・
+その・・・報いか・・・[WAIT]","[PAGE][FF18]: ...I defied the Demon
+Emperor's will... I overstepped...
+Is this... my reward...?[WAIT]",4003
+"魔界びと：あらぁ、あなたも
+カジノにきたのぉ？[SP]１８才にならなきゃ
+ダメ…なぁんてヤボは言わないから[WAIT][PAGE]ゆっくり楽しんでくとイイわ[WAIT]","Makai native: Oh my, you came to
+the casino too? I won't be a bore
+and say you have to be 18.[WAIT][PAGE]Take your time and have fun.[WAIT]",4007
+"魔界びと：カジノで遊びすぎて
+すかんピンだ[SP]身ぐるみ剥がされて
+ホネだけにされちまった[WAIT]","Makai native: Played too much at
+the casino and I'm flat broke. They
+stripped me down to the bone.[WAIT]",4009

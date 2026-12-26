@@ -1,0 +1,191 @@
+jp_text,en_text,id
+学校,School,14817
+封印の間,Sealed Chamber,14818
+傲慢界,Pride World,14819
+傲慢界・街,Pride Town,14820
+飽食界,Gluttony World,14821
+飽食界・街,Gluttony Town,14822
+飽食界・カジノ,Gluttony Casino,14823
+オーカス体内,Inside Orcus,14824
+怠惰界,Sloth World,14825
+嫉妬界,Envy World,14826
+嫉妬界・街,Envy Town,14827
+貪欲界,Greed World,14828
+貪欲界・街,Greed Town,14829
+地のノモス,Earth Nomos,14830
+憤怒界,Wrath World,14831
+憤怒界・街,Wrath Town,14832
+貪欲界・カジノ,Greed Casino,14833
+精神世界,Inner World,14835
+第１ノモス,Nomos 1,14836
+第２ノモス,Nomos 2,14837
+第３ノモス,Nomos 3,14838
+第４ノモス,Nomos 4,14839
+天のノモス,Heaven Nomos,14840
+第１ノモス・カジノ,Nomos 1 Casino,14841
+−Ａ,-A,14843
+−Ｂ,-B,14844
+−Ｃ,-C,14845
+・玄関前, Entrance,14846
+おおっと！爆弾[WAIT],A bomb![WAIT],14847
+[FF70]は[FF71]ダメージを受けた[WAIT],[FF70] lost [FF71] HP[WAIT],14848
+おおっと！毒針[WAIT],Poison![WAIT],14849
+[FF70]は毒におかされた[WAIT],[FF70]: POISON[WAIT],14850
+おおっと！麻痺針[WAIT],Stunner![WAIT],14851
+[FF70]は麻痺した[WAIT],[FF70] numb[WAIT],14852
+エストマの効果が切れた[WAIT],Estoma off[WAIT],14853
+封魔の鈴の効果が切れた[WAIT],Bell off[WAIT],14854
+リフトマの効果が切れた[WAIT],Liftoma off[WAIT],14855
+コアシールドの効果が切れた[WAIT],Shield off[WAIT],14856
+マッパーの効果が切れた[WAIT],Mapper off[WAIT],14857
+見晴らしの玉の効果が切れた[WAIT],Vista Orb off[WAIT],14858
+[FF70]は身代わりの玉に守られた[WAIT],Orb saved [FF70].[WAIT],14860
+力[FF72],St[FF72],14861
+知[FF72],In[FF72],14862
+魔[FF72],Ma[FF72],14863
+体[FF72],Vi[FF72],14864
+速[FF72],Ag[FF72],14865
+運[FF72],Lu[FF72],14866
+攻撃[FF72],Atk[FF72],14867
+命中[FF72],Hit[FF72],14868
+防御[FF72],Def[FF72],14869
+回避[FF72],Eva[FF72],14870
+魔法威力[FF72],M.Pw[FF72],14871
+魔法効果[FF72],M.Eff[FF72],14872
+攻撃回数[FF72],Hits[FF72],14873
+追加効果[FF72],Extra[FF72],14874
+性別[FF72],Sex[FF72],14875
+相性[FF72],Aff.[FF72],14878
+ノーマル[FF72],Normal[FF72],14879
+対火炎[FF72],Fire[FF72],14880
+対氷結[FF72],Ice[FF72],14881
+対電撃[FF72],Elec[FF72],14882
+対衝撃[FF72],Force[FF72],14883
+対サイコ[FF72],Psy[FF72],14884
+対物理[FF72],Phys[FF72],14885
+対電／衝[FF72],E／F[FF72],14886
+対火／氷[FF72],F／I[FF72],14887
+反サイコ[FF72],RPsy[FF72],14888
+反物理[FF72],RPhy[FF72],14889
+吸火炎[FF72],AFir[FF72],14890
+吸電撃[FF72],AElc[FF72],14891
+魔性防具[FF72],Dark[FF72],14892
+神聖防具[FF72],Holy[FF72],14893
+全対応[FF72],All[FF72],14894
+？？？[FF72],???[FF72],14895
+合体剣[FF72],FSwd[FF72],14897
+合体銃[FF72],FGun[FF72],14898
+頭防具[FF72],Head[FF72],14899
+体防具[FF72],Body[FF72],14900
+腕防具[FF72],Arms[FF72],14901
+脚防具[FF72],Legs[FF72],14902
+ＣＯＭＰを使用します[FF72],Use the COMP.[FF72],14903
+魔法を使用します[FF72],Use magic.[FF72],14904
+アイテムを使用／整頓／並び替え／破棄します[FF72],"Use, tidy, sort or drop items.[FF72]",14905
+装備を変更します[FF72],Change equipment.[FF72],14906
+詳細ステータスを表示します[FF72],View detailed status.[FF72],14907
+隊列を変更します[FF72],Change the formation.[FF72],14908
+ＣＯＭＰ内の仲魔を召喚します[FF72],Summon an ally from the COMP.[FF72],14909
+仲魔をＣＯＭＰ内に戻します[FF72],Return an ally to the COMP.[FF72],14910
+仲魔をパーティから外します[FF72],Dismiss an ally from the party.[FF72],14911
+今まで行った場所のＭＡＰを表示します[FF72],Show maps of places visited.[FF72],14912
+パーティ全員の回復を自動的に行います[FF72],Heal the whole party automatically.[FF72],14913
+今まで倒した悪魔を解析します[FF72],Analyze demons you've defeated.[FF72],14914
+誰の魔法を使いますか？[FF72],Whose magic?[FF72],14915
+どの魔法を使いますか？[FF72],Which spell?[FF72],14916
+アイテムを使用します[FF72],Use an item.[FF72],14917
+アイテムを整頓します[FF72],Tidy up items.[FF72],14918
+アイテムを並び替えます[FF72],Sort items.[FF72],14919
+アイテムを破棄します[FF72],Drop an item.[FF72],14920
+どのアイテムを使いますか？[FF72],Use which item?[FF72],14921
+誰に使いますか？[FF72],Use on whom?[FF72],14922
+移動元のアイテムを選択してください[FF72],Choose an item to move.[FF72],14923
+移動先のアイテムを選択してください[FF72],Choose where to move it.[FF72],14924
+どのアイテムを捨てますか？[FF72],Drop which item?[FF72],14925
+誰のステータスを見ますか？[FF72],Whose status?[FF72],14926
+移動元のアイテムを選んで下さい[FF72],Choose an item to move.[FF72],14927
+移動先のアイテムを選んで下さい[FF72],Choose where to move it.[FF72],14928
+呼び出せる仲魔はいない[FF72],No allies to summon.[FF72],14929
+誰を召喚しますか？[FF72],Summon whom?[FF72],14930
+[FF18]を呼び出した[WAIT],Summoned [FF18].[WAIT],14931
+[FF18]をＣＯＭＰに戻した[WAIT],Returned [FF18] to the COMP.[WAIT],14932
+[FF04]達は回復した[WAIT],[FF04]'s party recovered.[WAIT],14933
+しかし効果は無かった[WAIT],But it had no effect.[WAIT],14934
+種族別に並べて表示します,Sort by race.,14935
+悪魔名の５０音順に並べて表示します,Sort by name.,14936
+レベル順に並べて表示します,Sort by level.,14937
+属性別に並べて表示します,Sort by alignment.,14938
+ＣＯＭＰを使える状態ではない[WAIT],The COMP can't be used now.[WAIT],14940
+ここではＣＯＭＰを使えない[WAIT],The COMP can't be used here.[WAIT],14941
+誰と換えて呼び出す？,Swap with whom?,14944
+換えられない,Can't swap.,14945
+お金が足りない,Not enough money.,14946
+ＮＯ[SP]ＤＡＴＡ,NO DATA,14948
+誰を戻す？,Recall whom?,14949
+戻せる仲魔はいない,No allies to recall.,14950
+誰を外す？,Dismiss whom?,14951
+[FF18]を外しますか？,Dismiss [FF18]?,14952
+位置換え,Swap,14953
+どのアイテムを見る？,View which item?,14954
+誰の魔法？,Whose magic?,14955
+どの魔法を使う？,Which spell?,14956
+誰に使う？,On whom?,14957
+誰の魔法を並べ替える？,Sort whose spells?,14958
+整頓中．．．,Tidying...,14961
+整頓終了,Done.,14962
+どのアイテムを捨てる？,Drop which item?,14963
+[FF1B]を捨てるのか？,Drop [FF1B]?,14964
+誰の装備？,Whose equipment?,14965
+誰のステータスを見る？,Whose status?,14966
+しばし待たれよ！[WAIT],Hold on a moment![WAIT],14967
+"[FF18]は
+渋々去って行った[WAIT]","[FF18]
+left reluctantly.[WAIT]",14968
+何処に転送しますか？,Transfer where?,14970
+アイテムが１種類しかありません[WAIT],You only have one kind of item.[WAIT],14971
+アイテムが一杯だ[WAIT],Your items are full.[WAIT],14972
+アイテムが無い[WAIT],No items.[WAIT],14973
+装備できるアイテムが無い[WAIT],No items to equip.[WAIT],14974
+何も装備していない[WAIT],Nothing equipped.[WAIT],14975
+"[FF70]は
+能力を回復した[WAIT]","[FF70]'s
+stats returned to normal.[WAIT]",14976
+階段を上りますか？,Go upstairs?,14977
+階段を下りますか？,Go downstairs?,14978
+使える魔法が無い[WAIT],No usable spells.[WAIT],14979
+ＣＯＭＰを持っていない[WAIT],You don't have a COMP.[WAIT],14980
+"仲魔が一杯だ
+誰か外すか？","You have too many allies.
+Dismiss one?",14981
+仲魔にするのを諦めた[WAIT],You gave up on recruiting it.[WAIT],14982
+話しが通じないようだ[WAIT],It doesn't understand you.[WAIT],14983
+だめだ話しにならない！[WAIT],"No good, it won't listen![WAIT]",14984
+いきなり襲ってきた！[WAIT],It attacked out of nowhere![WAIT],14985
+[FF04]は話せる状態ではない[WAIT],[FF04] can't talk right now.[WAIT],14986
+何をしますか？,What will you do?,14987
+この場で使えるアイテムが無い[WAIT],No items usable here.[WAIT],14989
+どの悪魔をアナライズしますか？,Analyze which demon?,14990
+アナライズできる悪魔がいない[WAIT],No demons to analyze.[WAIT],14991
+魔法が無い[WAIT],No magic.[WAIT],14992
+"[FF70]は魔法を
+[FF71]個覚えられるようになった[WAIT]","[FF70] can now hold
+[FF71] spells.[WAIT]",14993
+ここでは使用できない[WAIT],Can't be used here.[WAIT],14994
+オートリカバーしますか？,Auto-heal?,14995
+この仲魔は外せない[WAIT],This ally can't be dismissed.[WAIT],14997
+アイテムが一杯で外せない[WAIT],Your items are full.[WAIT],14998
+£が足りない[WAIT],Not enough Macca.[WAIT],14999
+"[FF18]の
+死体を捨てた[WAIT]","Discarded
+[FF18]'s corpse.[WAIT]",15000
+呪われているので外せない[WAIT],It's cursed. It won't come off.[WAIT],15001
+特になし,Nothing special,15002
+ＭＰが足りない[WAIT],Not enough MP.[WAIT],15003
+魔法を使える状態ではない[WAIT],Can't use magic right now.[WAIT],15004
+[FF1B]を捨てますか？,Drop [FF1B]?,15005
+装備する必要すらない,No need to equip it.,15007
+アイテムを使える状態ではない[WAIT],Can't use items right now.[WAIT],15008
+外せる仲魔はいない,No allies to dismiss.,15009
+ここで魔法は[SP]使えない[WAIT],Magic can't be used here.[WAIT],15010
+しかし[SP]効果がなかった[FF92],But it had no effect.[FF92],15013
+失敗して[SP]しまった！！[FF92],It failed!![FF92],15014

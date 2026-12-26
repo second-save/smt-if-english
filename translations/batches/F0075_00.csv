@@ -1,0 +1,548 @@
+jp_text,en_text,id
+[FF67][SP][FF18]が[FF71]体出た！[WAIT],[FF67] [FF18] x[FF71] appeared![WAIT],7910
+"[FF67][SP][FF18][FF71]体と
+[FF68][SP][FF19][FF76]体が出た！[WAIT]","[FF67] [FF18] x[FF71] and
+[FF68] [FF19] x[FF76] appeared![WAIT]",7911
+[FF18]が[FF71]体,[FF18] x[FF71],7912
+[FF19]が[FF76]体,[FF19] x[FF76],7913
+どうしますか？,What will you do?,7914
+[FF70]はどうしますか？,What will [FF70] do?,7915
+どの攻撃をしますか？,Which attack?,7916
+どの魔法を使いますか？,Which spell?,7917
+"[FF6F]は逃げ出した
+…[FF7C]…[FF7C]…[FF7C]逃げのびた[FF92]","[FF6F] ran for it
+...[FF7C]...[FF7C]...[FF7C]and got away![FF92]",7918
+"[FF6F]は逃げ出した
+…[FF7C]…[FF7C]…[FF7C]こけた[FF92]","[FF6F] ran for it
+...[FF7C]...[FF7C]...[FF7C]and tripped![FF92]",7919
+"しまった！！
+後ろが壁で逃げられない[FF92]","Oh no!!
+Backed against a wall! No escape![FF92]",7920
+[FF6F]は話しかけた[FF92],[FF6F] tried talking.[FF92],7921
+みんな一生懸命闘っている,Everyone is fighting hard.,7922
+一生懸命闘っている,Fighting hard.,7923
+どちらに攻撃しますか？,Attack which one?,7924
+これでよろしいですか？,Is this OK?,7925
+[FF70]の銃が火を吹いた[FF92],[FF70]'s gun fired![FF92],7926
+[FF70]は斬り掛かった[FF92],[FF70] slashed![FF92],7927
+[FF70]の攻撃[FF92],[FF70] attacks![FF92],7928
+必殺の一撃！！[FF92],A deadly blow!![FF92],7929
+会心の一撃！！[FF92],Critical hit!![FF92],7930
+しまった！かわされた[FF92],Oh no! It dodged![FF92],7931
+[FF70]はかわした[FF92],[FF70] dodged![FF92],7932
+"[FF70]は
+[FF71]のダメージを受けた[FF92]","[FF70] took
+[FF71] damage![FF92]",7933
+"[FF70]に
+[FF71]のダメージを与えた[FF92]","Hit [FF70] for
+[FF71] damage![FF92]",7934
+"[FF70]は[FF18]を唱えた[FF92]
+しかし魔法は封じ込まれていた[FF92]","[FF70] cast [FF18]![FF92]
+But the magic was sealed.[FF92]",7935
+おっと、攻撃を失敗した[FF92],"Oops, the attack missed.[FF92]",7936
+やった[SP]悪魔は攻撃を失敗した[FF92],Yes! The demon missed.[FF92],7937
+全然効いていない[FF92],No effect at all.[FF92],7938
+[FF70]には効かない[FF92],[FF70] is unaffected.[FF92],7939
+[FF70]は力尽きた[FF92],[FF70] fell.[FF92],7940
+[FF18][FF71]体をしとめた[FF92],[FF18] x[FF71] slain![FF92],7941
+[FF67][SP][FF18]を倒した[FF92],Defeated [FF67] [FF18]![FF92],7942
+悪魔を倒した[FF92],Defeated the demons![FF92],7943
+[FF70]は[FF71]ＥＸＰを得た[FF92],[FF70] gained [FF71] EXP.[FF92],7944
+£[FF71]を手に入れた[FF92],Got [FF71] Macca.[FF92],7945
+[FF71]ＭＡＧを得た[FF92],Got [FF71] MAG.[FF92],7946
+”[FF1B]”を[FF71]個拾った[FF92],"Picked up ""[FF1B]"" x[FF71].[FF92]",7947
+”[FF1B]”を拾った[FF92],"Picked up ""[FF1B]"".[FF92]",7948
+"[FF70]の
+レベルが上がった！[WAIT]","[FF70]
+leveled up![WAIT]",7949
+[FF70]は[FF7B]の魔法を憶えた[WAIT],[FF70] learned [FF7B]![WAIT],7950
+戦闘状態でそれどころではない[WAIT],No time for that in battle![WAIT],7951
+話せる状態ではない[WAIT],Can't talk right now.[WAIT],7952
+装備していません[WAIT],Nothing equipped.[WAIT],7953
+銃が装備されていません[WAIT],No gun equipped.[WAIT],7954
+弾が装備されていません[WAIT],No ammo loaded.[WAIT],7955
+攻撃はとどかない[WAIT],The attack can't reach.[WAIT],7956
+ＣＯＭＰは使えません[WAIT],The COMP can't be used.[WAIT],7957
+[FF70]は特技を持っていない[WAIT],[FF70] has no skills.[WAIT],7958
+"[FF6F]は
+悪魔の不意を突いた！[WAIT]","[FF6F] caught
+the demons off guard![WAIT]",7959
+悪魔が突然襲いかかってきた！[WAIT],Demons attacked out of nowhere![WAIT],7960
+悪魔が後ろに現れた！[WAIT],Demons appeared from behind![WAIT],7961
+[FF70]は仲魔を呼んだ[FF92],[FF70] summoned an ally.[FF92],7962
+[FF70]は仲魔を戻した[WAIT],[FF70] recalled an ally.[WAIT],7963
+[FF70]はＣＯＭＰに戻った[FF92],[FF70] returned to the COMP.[FF92],7964
+[FF70]ははね返した[FF92],[FF70] repelled it![FF92],7965
+しまった！[SP]はね返された[FF92],Oh no! It was repelled![FF92],7966
+"しかし[FF70]には
+効かなかった[FF92]","But it had no
+effect on [FF70].[FF92]",7967
+[FF70]は攻撃を吸収した[FF92],[FF70] absorbed the attack![FF92],7968
+しまった！[SP]攻撃を吸収された[FF92],Oh no! The attack was absorbed![FF92],7969
+[FF70]は幸せだ[FF92],[FF70] is happy.[FF92],7970
+[FF70]は身を守っている[FF92],[FF70] is guarding.[FF92],7971
+使えるアイテムは持っていない[WAIT],No usable items.[WAIT],7972
+装備できるアイテムは持っていない[WAIT],No items to equip.[WAIT],7973
+ここで魔法は使えない[WAIT],Magic can't be used here.[WAIT],7974
+今使える魔法は覚えていない[WAIT],No spells usable right now.[WAIT],7975
+[FF70]は封じられている[WAIT],[FF70] is sealed.[WAIT],7976
+"[FF70]は
+[FF1B]を使った[FF92]","[FF70] used
+[FF1B].[FF92]",7977
+[FF1B]を使った[FF92],Used [FF1B].[FF92],7978
+しかし効果がなかった[FF92],But it had no effect.[FF92],7979
+"[FF70]は
+[FF7B]を唱えた[FF92]","[FF70] cast
+[FF7B]![FF92]",7980
+誰も悪くない[WAIT],No one needs it.[WAIT],7981
+使っても意味がない[WAIT],It would be pointless.[WAIT],7982
+呼び出せる仲魔がいない[WAIT],No allies to summon.[WAIT],7983
+アンデッド召喚できる仲魔がいない[WAIT],No undead allies to summon.[WAIT],7984
+[FF70]は回復した[FF92],[FF70] recovered.[FF92],7985
+失敗してしまった！！[FF92],It failed!![FF92],7986
+すでに効いている[FF92],It's already in effect.[FF92],7987
+ＭＰが足りない[FF92],Not enough MP.[FF92],7988
+しまった！[SP]ＭＰが無い[FF92],Oh no! Out of MP![FF92],7989
+ＨＰが足りない[FF92],Not enough HP.[FF92],7990
+しまった！[SP]ＨＰが無い[FF92],Oh no! Out of HP![FF92],7991
+誰に使いますか？,Use on whom?,7992
+マグネタイトが無くなった[WAIT],Out of Magnetite.[WAIT],7993
+[FF70]は力尽きた[WAIT],[FF70] fell[WAIT],7994
+[FF70]は弾を装備した[FF92],[FF70] loaded ammo.[FF92],7995
+しまった！[SP]弾が切れた[FF92],Oh no! Out of ammo![FF92],7996
+装備できる弾が無い[FF92],No ammo to load.[FF92],7997
+攻撃はとどかなかった[FF92],The attack didn't reach.[FF92],7998
+しまった！[SP]とどかない[FF92],Oh no! Out of reach![FF92],7999
+仲魔を呼び出すことが出来なかった[FF92],Couldn't summon an ally.[FF92],8000
+[FF6F]は逃げのびた[FF92],[FF6F] got away.[FF92],8001
+[FF70]は成仏した[FF92],[FF70] passed on in peace.[FF92],8002
+結界の効果が無くなった[FF92],The ward wore off.[FF92],8003
+現在位置にマーキングします,Mark your current position.,8004
+すでにセットされています[WAIT],Already set.[WAIT],8005
+マーカーの空きエリアがありません[WAIT],No free marker slots.[WAIT],8006
+マーカーセットします,Set a marker.,8007
+このマーカーを消します,Erase this marker.,8008
+[SP][SP][SP][SP][FF71]Ｆ,[SP][SP][SP][SP][FF71]F,8009
+[SP][SP]Ｂ[FF71]Ｆ,[SP][SP]B[FF71]F,8010
+[FF70]は倒された[FF92],[FF70] was defeated.[FF92],8011
+[FF70]を倒した[FF92],Defeated [FF70]![FF92],8012
+[FF70]はアンデッドにされた[FF92],[FF70] became undead![FF92],8013
+[FF70]は石にされた[FF92],[FF70] was turned to stone![FF92],8014
+[FF70]を石にした[FF92],Turned [FF70] to stone![FF92],8015
+[FF70]は体が麻痺した[FF92],[FF70] is paralyzed![FF92],8016
+[FF70]を麻痺させた[FF92],Paralyzed [FF70]![FF92],8017
+[FF70]はハエにされた[FF92],[FF70] was turned into a fly![FF92],8018
+[FF70]はこうもりになった[FF92],[FF70] turned into a bat![FF92],8019
+[FF70]は魅了された[FF92],[FF70] was charmed![FF92],8020
+[FF70]を魅了した[FF92],Charmed [FF70]![FF92],8021
+[FF70]は凍りついた[FF92],[FF70] froze solid![FF92],8022
+[FF70]を凍りつかせた[FF92],Froze [FF70] solid![FF92],8023
+[FF70]は感電した[FF92],[FF70] was shocked![FF92],8024
+[FF70]を感電させた[FF92],Shocked [FF70]![FF92],8025
+[FF70]は眠ってしまった[FF92],[FF70] fell asleep![FF92],8026
+[FF70]を眠らせた[FF92],Put [FF70] to sleep![FF92],8027
+[FF70]は金縛りになった[FF92],[FF70] is bound![FF92],8028
+[FF70]を金縛りにした[FF92],Bound [FF70]![FF92],8029
+[FF70]はおかしくなった[FF92],[FF70] went mad![FF92],8030
+[FF70]を狂わせた[FF92],Drove [FF70] mad![FF92],8031
+[FF70]は幸せに包まれた[FF92],[FF70] is wrapped in bliss![FF92],8032
+[FF70]を幸せにしてあげた[FF92],Filled [FF70] with bliss![FF92],8033
+[FF70]は毒におかされた[FF92],[FF70] was poisoned![FF92],8034
+[FF70]を毒で弱らせた[FF92],Poisoned [FF70]![FF92],8035
+[FF70]は魔法を封じられた[FF92],[FF70]'s magic was sealed![FF92],8036
+[FF70]の魔法を封じた[FF92],Sealed [FF70]'s magic![FF92],8037
+"[FF70]は
+力が抜けていった[FF92]","[FF70]'s strength
+drained away.[FF92]",8038
+"[FF6F]は
+[FF18]の前より
+立ち去った[FF92]","[FF6F] walked away
+from [FF18].[FF92]",8039
+[FF18]は去っていった[FF92],[FF18] left.[FF92],8040
+[FF18]は逃げていった[FF92],[FF18] fled.[FF92],8041
+[FF18]は仲魔を呼んだ[FF92],[FF18] called for help![FF92],8042
+しかし、誰も来なかった[FF92],But no one came.[FF92],8043
+[FF18]は仲魔になった[FF92],[FF18] joined you![FF92],8044
+[FF18]は[FF6F]に従った[FF92],[FF18] obeyed [FF6F].[FF92],8045
+[FF18]に不意を突かれた！[FF92],[FF18] caught you off guard![FF92],8046
+"[FF6F]は
+悪魔の不意を突いた！[FF92]","[FF6F] caught
+the demons off guard![FF92]",8047
+[FF18]はやる気だ[FF92],[FF18] wants a fight![FF92],8048
+"悪魔達の
+攻撃力が下がった[FF92]","The demons'
+attack dropped![FF92]",8049
+"[FF6F]の
+攻撃力が下がった[FF92]","[FF6F]'s
+attack dropped![FF92]",8050
+"悪魔達の
+防御力が下がった[FF92]","The demons'
+defense dropped![FF92]",8051
+"[FF6F]の
+防御力が下がった[FF92]","[FF6F]'s
+defense dropped![FF92]",8052
+"悪魔達の
+命中率が下がった[FF92]","The demons'
+accuracy dropped![FF92]",8053
+"[FF6F]の
+命中率が下がった[FF92]","[FF6F]'s
+accuracy dropped![FF92]",8054
+"悪魔達の
+能力を消した[FF92]","Cancelled the
+demons' boosts![FF92]",8055
+"[FF6F]の
+能力が消された[FF92]","[FF6F]'s
+boosts were cancelled![FF92]",8056
+"[FF6F]は
+能力を回復した[FF92]","[FF6F]'s
+stats returned to normal.[FF92]",8057
+"悪魔達は
+能力を回復した[FF92]","The demons' stats
+returned to normal.[FF92]",8058
+"[FF6F]の
+攻撃力が上がった[FF92]","[FF6F]'s
+attack rose![FF92]",8059
+"悪魔達の
+攻撃力が上がった[FF92]","The demons'
+attack rose![FF92]",8060
+"[FF6F]の
+防御力が上がった[FF92]","[FF6F]'s
+defense rose![FF92]",8061
+"悪魔達の
+防御力が上がった[FF92]","The demons'
+defense rose![FF92]",8062
+"[FF6F]の
+命中率が上がった[FF92]","[FF6F]'s
+accuracy rose![FF92]",8063
+"悪魔達の
+命中率が上がった[FF92]","The demons'
+accuracy rose![FF92]",8064
+"[FF6F]の
+魔法威力が上がった[FF92]","[FF6F]'s
+magic power rose![FF92]",8065
+"悪魔達の
+魔法威力が上がった[FF92]","The demons'
+magic power rose![FF92]",8066
+"[FF6F]に
+結界を張った[FF92]","A ward now protects
+[FF6F]![FF92]",8067
+"[FF6F]に
+魔法壁を張った[FF92]","A magic wall now shields
+[FF6F]![FF92]",8068
+"悪魔達は
+魔法壁を張った[FF92]","The demons put up
+a magic wall![FF92]",8069
+"[FF6F]に
+バリアを張った[FF92]","A barrier now shields
+[FF6F]![FF92]",8070
+"悪魔達は
+バリアを張った[FF92]","The demons put up
+a barrier![FF92]",8071
+"[FF70]は
+回復した[FF92]","[FF70]
+recovered.[FF92]",8072
+"[FF6F]は
+回復した[FF92]","[FF6F]
+recovered.[FF92]",8073
+"[FF70]達は
+回復した[FF92]","[FF70]'s group
+recovered.[FF92]",8074
+"[FF70]は
+我に返った[FF92]","[FF70]
+came to.[FF92]",8075
+"[FF6F]は
+我に返った[FF92]","[FF6F]
+came to.[FF92]",8076
+"[FF70]達は
+我に返った[FF92]","[FF70]'s group
+came to.[FF92]",8077
+"[FF70]から
+毒が消えた[FF92]","[FF70] is
+no longer poisoned.[FF92]",8078
+"[FF70]の
+麻痺が治った[FF92]","[FF70] is
+no longer paralyzed.[FF92]",8079
+"[FF70]の
+石化が解けた[FF92]","[FF70] is
+no longer stone.[FF92]",8080
+"[FF70]は
+正気になった[FF92]","[FF70]
+came back to their senses.[FF92]",8081
+"[FF70]は
+生き返った[FF92]","[FF70]
+came back to life![FF92]",8082
+"[FF70]は
+復活した[FF92]","[FF70]
+was revived![FF92]",8083
+"[FF70]は
+その場に倒れた[FF92]","[FF70]
+collapsed on the spot.[FF92]",8084
+"[FF70]を
+召喚した[FF92]","Summoned
+[FF70]![FF92]",8085
+"[FF70]は
+よみがえった[FF92]","[FF70]
+rose again![FF92]",8086
+"[FF6F]の体は
+シールドに守られた[FF92]","[FF6F] is guarded
+by a shield.[FF92]",8087
+"[FF70]は
+怯んだ[FF92]","[FF70]
+flinched![FF92]",8088
+"[FF70]は
+呪いをかけた[FF92]","[FF70]
+cast a curse![FF92]",8089
+"[FF70]は
+踊りだした[FF92]","[FF70]
+began to dance![FF92]",8090
+"[FF70]は
+ステップを踏んだ[FF92]","[FF70]
+showed off some footwork![FF92]",8091
+"[FF70]は
+幸福の歌を歌った[FF92]","[FF70] sang
+a song of joy![FF92]",8092
+"[FF70]は
+子守歌を歌った[FF92]","[FF70] sang
+a lullaby![FF92]",8093
+"[FF70]は
+叫んだ[FF92]","[FF70]
+shrieked![FF92]",8094
+"[FF70]は
+噛み付いた[FF92]","[FF70]
+bit down![FF92]",8095
+"[FF70]は
+炎を吐いた[FF92]","[FF70]
+breathed fire![FF92]",8096
+"[FF70]は
+凍える息を吐いた[FF92]","[FF70] breathed
+freezing air![FF92]",8097
+"[FF70]は
+毒ガスを吐いた[FF92]","[FF70] breathed
+poison gas![FF92]",8098
+"[FF70]は
+電撃を放った[FF92]","[FF70] unleashed
+an electric shock![FF92]",8099
+"[FF70]は
+声を張り上げた[FF92]","[FF70]
+raised its voice![FF92]",8100
+"[FF70]は
+霧を集めた[FF92]","[FF70]
+gathered the mist![FF92]",8101
+"[FF70]は
+白く輝き始めた[FF92]","[FF70] began
+to glow white![FF92]",8102
+"[FF70]は
+くちづけをした[FF92]","[FF70]
+blew a kiss![FF92]",8103
+"[FF70]は
+微笑んだ[FF92]","[FF70]
+smiled![FF92]",8104
+"[FF70]は
+息を吐いた[FF92]","[FF70]
+exhaled![FF92]",8105
+"[FF70]は
+水の壁を張った[FF92]","[FF70] raised
+a wall of water![FF92]",8106
+"[FF70]は
+炎の壁を張った[FF92]","[FF70] raised
+a wall of fire![FF92]",8107
+"[FF70]は
+祈り始めた[FF92]","[FF70]
+began to pray![FF92]",8108
+"[FF70]は
+体を触った[FF92]","[FF70]
+laid on hands![FF92]",8109
+"[FF70]は
+両手を合わせた[FF92]","[FF70] put its
+hands together![FF92]",8110
+"[FF70]は
+口から糸を吐いた[FF92]","[FF70] spat
+thread![FF92]",8111
+"[FF70]は
+辺りの光を集めた[FF92]","[FF70] gathered
+the light around it![FF92]",8112
+"[FF70]は牙で
+襲い掛かった[FF92]","[FF70] attacked
+with its fangs![FF92]",8113
+"[FF70]は爪で
+襲い掛かった[FF92]","[FF70] attacked
+with its claws![FF92]",8114
+"[FF70]は
+針を飛ばした[FF92]","[FF70]
+shot needles![FF92]",8115
+"[FF70]は
+巻きつき、締め上げた[FF92]","[FF70] coiled
+and squeezed![FF92]",8116
+"[FF70]は
+内なる力を放出した[FF92]","[FF70] released
+its inner power![FF92]",8117
+"[FF70]は
+羽根を羽ばたかせた[FF92]","[FF70]
+flapped its wings![FF92]",8118
+"[FF70]は
+無数の針を飛ばした[FF92]","[FF70] shot
+countless needles![FF92]",8119
+"[FF70]は
+体当たりをかけた[FF92]","[FF70]
+slammed into you![FF92]",8120
+"[FF70]は
+ムチャクチャ暴れまくった[FF92]","[FF70]
+went completely berserk![FF92]",8121
+"[FF70]は
+飛び乗った[FF92]","[FF70]
+jumped on top![FF92]",8122
+"[FF70]は
+なぎ払った[FF92]","[FF70]
+mowed everyone down![FF92]",8123
+"[FF70]は
+熱い液体を吐いた[FF92]","[FF70] spat
+scalding liquid![FF92]",8124
+"[FF70]は
+必殺の拳を繰り出した[FF92]","[FF70] threw
+a killer punch![FF92]",8125
+"[FF70]は
+衝撃波を撃った[FF92]","[FF70] fired
+a shock wave![FF92]",8126
+"[FF70]は
+必殺の蹴りを繰り出した[FF92]","[FF70] threw
+a killer kick![FF92]",8127
+"[FF70]は
+プラズマを放った[FF92]","[FF70] fired
+plasma![FF92]",8128
+"[FF70]の剣が
+必殺の気を放った[FF92]","[FF70]'s sword
+released a deadly aura![FF92]",8129
+"[FF70]は
+飛び掛かった[FF92]","[FF70]
+pounced![FF92]",8130
+"[FF70]は
+無数の糸を飛ばした[FF92]","[FF70] shot
+countless threads![FF92]",8131
+"[FF70]は
+毒針を刺した[FF92]","[FF70] struck with
+a poison stinger![FF92]",8132
+"[FF70]は
+飛び乗ってきた[FF92]","[FF70]
+leapt onto you![FF92]",8133
+"[FF70]は
+拳を振り上げた[FF92]","[FF70] raised
+its fist![FF92]",8134
+"[FF70]は
+マグネタイトを取った[FF92]","[FF70] took
+some Magnetite![FF92]",8135
+"[FF70]は
+マッカを取った[FF92]","[FF70] took
+some Macca![FF92]",8136
+"[FF70]は
+爆発した[FF92]","[FF70]
+exploded![FF92]",8137
+"[FF70]は
+吸い付いた[FF92]","[FF70]
+latched on![FF92]",8138
+"[FF70]は
+ちょっと休んだ[FF92]","[FF70]
+took a short rest.[FF92]",8139
+"[FF70]は
+腕を振りかざした[FF92]","[FF70] raised
+its arm high![FF92]",8140
+"[FF70]の牙が
+襲ってきた[FF92]","[FF70]'s fangs
+lunged![FF92]",8141
+"[FF70]の声が
+響き渡った[FF92]","[FF70]'s voice
+echoed![FF92]",8142
+"[FF70]は
+身構えた[FF92]","[FF70]
+braced itself.[FF92]",8143
+"[FF70]は
+逃げ出した[FF92]","[FF70]
+ran away![FF92]",8144
+"[FF70]は
+仲間を呼んだ[FF92]","[FF70]
+called its friends![FF92]",8145
+"[FF70]の
+ＨＰとＭＰは回復した[FF92]","[FF70]'s
+HP and MP recovered![FF92]",8146
+"[FF70]は
+元気が出てきた[FF92]","[FF70]
+feels energized![FF92]",8147
+"[FF70]は
+全快した[FF92]","[FF70]
+fully recovered![FF92]",8148
+"[FF70]の
+運が上がった[FF92]","[FF70]'s
+Luck rose![FF92]",8149
+"[FF70]の
+体力が上がった[FF92]","[FF70]'s
+Vitality rose![FF92]",8150
+"[FF70]の
+知恵が上がった[FF92]","[FF70]'s
+Intelligence rose![FF92]",8151
+"[FF70]の
+力が上がった[FF92]","[FF70]'s
+Strength rose![FF92]",8152
+"[FF70]の
+速さが上がった[FF92]","[FF70]'s
+Agility rose![FF92]",8153
+"[FF70]の
+魔力が上がった[FF92]","[FF70]'s
+Magic rose![FF92]",8154
+"身代わりの玉に
+守られている[FF92]","The Proxy Orb
+protected you.[FF92]",8155
+"[FF1B]が
+シールドを張った[FF92]","[FF1B]
+put up a shield![FF92]",8156
+"箱から
+[FF18]が出た[FF92]","[FF18] came
+out of the box![FF92]",8157
+"[FF70]は
+ＭＰを回復した[FF92]","[FF70]
+recovered MP![FF92]",8158
+"[FF6F]は
+パワーアップした[FF92]","[FF6F]
+powered up![FF92]",8159
+"[FF1B]は
+ボロボロになった[FF92]","[FF1B]
+fell apart![FF92]",8160
+"[FF6F]は
+攻撃力が下がった
+防御力が下がった
+命中率が下がった
+","[FF6F]'s attack,
+defense and accuracy
+dropped!",8161
+戦闘を開始します,Start fighting.,8162
+悪魔と会話します,Talk to the demons.,8163
+戦闘から逃げ出します,Run from the battle.,8164
+オートバトルを開始します,Start auto battle.,8165
+仲魔を１体召喚します,Summon one ally.,8166
+戦闘設定を行います,Change battle settings.,8167
+攻撃エフェクトの設定を行います,Set attack effects.,8168
+攻撃エフェクトを表示します,Show attack effects.,8169
+攻撃エフェクトの表示をＯＦＦにします,Turn attack effects OFF.,8170
+戦闘メッセージのスピードを設定します,Set battle message speed.,8171
+通常の速度でメッセージを表示します,Show messages at normal speed.,8172
+文字ウェイトなしでメッセージを表示します,Show messages instantly.,8173
+オートバトルの設定を行います,Set up auto battle.,8174
+剣と通常攻撃のみを行います,Sword and normal attacks only.,8175
+剣・銃・通常攻撃のみ[SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP][SP]前回の行動を繰り返します,"Repeat sword, gun or attack only.",8176
+前回の行動を繰り返します[SP][SP][SP][SP][SP][SP][SP][SP][SP][SP]アイテムやＭＰがなくなると防御します,Repeat. Guard when out of MP.,8177
+前回の行動を繰り返します[SP][SP][SP][SP][SP][SP][SP][SP][SP][SP]アイテムやＭＰがなくなると通常攻撃をします,Repeat. Attack when out of MP.,8178
+剣で攻撃します,Attack with your sword.,8179
+銃で攻撃します,Attack with your gun.,8180
+防御します,Defend.,8181
+通常攻撃をします,Normal attack.,8182
+特殊攻撃をします,Special attack.,8183
+魔法を使用します,Use magic.,8184
+仲魔がＣＯＭＰ内に戻ります,Return an ally to the COMP.,8185
+アイテムを使用します,Use an item.,8186
+今までに倒した悪魔を解析します,Analyze demons you've defeated.,8187
+ＣＯＭＰ作動,COMP activated,8188
+£が足りない,Not enough Macca,8189
+属性が違いすぎる悪魔がいる,Their alignments clash too much,8190
+どのアイテムを使う？,Use which item?,8191
+誰を呼び出す？,Summon whom?,8192
+どこに呼び出す？,Summon where?,8193
+どの弾を装備しますか？,Load which ammo?,8194
+どちらをアナライズしますか？,Analyze which one?,8195

@@ -1,0 +1,278 @@
+jp_text,en_text,id
+ＮＯ[SP]ＤＡＴＡ[FF72],NO DATA[FF72],15047
+ＥＲＲＯＲ[SP]ＤＡＴＡ[FF72],ERROR DATA[FF72],15048
+クリアデータ[FF72],Clear data[FF72],15049
+"ロードするメモリーカードの差込口を
+選択して下さい[FF72]","Select the memory card slot
+to load from.[FF72]",15050
+"セーブするメモリーカードの差込口を
+選択して下さい[FF72]","Select the memory card slot
+to save to.[FF72]",15051
+"メモリーカードチェック中です
+メモリーカードとコントローラを
+抜き差ししないで下さい[FF72]","Checking the memory card.
+Do not remove the memory card
+or the controller.[FF72]",15052
+"メモリーカードが差されていません
+差込口[FF71]に正しく接続してください[FF72]","No memory card inserted.
+Insert one in slot [FF71] properly.[FF72]",15053
+"メモリーカードが正常に認識されません
+差込口にメモリーカードが
+正しく差し込まれているかご確認下さい[FF72]","The memory card was not recognized.
+Check that it is inserted
+in the slot properly.[FF72]",15054
+メモリーカードがフォーマットされていません[FF72],The memory card is not formatted.[FF72],15055
+セーブされたデータがありません[FF72],No save data found.[FF72],15056
+中断セーブされたデータがありません[FF72],No quick save data found.[FF72],15057
+"ＦＩＬＥ[FF71]のデータをロードします
+よろしいですか？[FF72]","Load the data in FILE [FF71].
+Is that OK?[FF72]",15058
+"ロード中です[SP]メモリーカードと
+コントローラを抜き差ししないで下さい[FF72]","Loading. Do not remove the
+memory card or the controller.[FF72]",15059
+ロードに失敗しました[FF72],Load failed.[FF72],15060
+"このデータはクリアデータです
+ゲームの再開はできません[FF72]","This is clear data.
+The game cannot be resumed.[FF72]",15061
+ここではクリアデータ以外ロードできません[FF72],"Only clear data can be
+loaded here.[FF72]",15062
+"メモリーカードがフォーマットされていません
+フォーマットしますか？[FF72]","The memory card is not formatted.
+Format it?[FF72]",15063
+"フォーマット中です[SP]メモリーカードと
+コントローラを抜き差ししないで下さい[FF72]","Formatting. Do not remove the
+memory card or the controller.[FF72]",15064
+フォーマットに失敗しました[FF72],Format failed.[FF72],15065
+"メモリーカードの空きブロックが足りないため
+セーブできません。空きブロックがある
+メモリーカードに差し直すか、メモリーカード
+管理画面で不要なデータを消して下さい[FF72]","Not enough free blocks to save.
+Use a card with free blocks, or
+delete data in the card manager.[FF72]",15066
+"選択された箇所にはすでにセーブされた
+データがあります
+ここを選択すると以前のデータは消えて
+しまいますがよろしいですか？[FF72]","There is already data here.
+Saving will erase the old data.
+Is that OK?[FF72]",15067
+"セーブ中です[SP]メモリーカードと
+コントローラを抜き差ししないで下さい[FF72]","Saving. Do not remove the
+memory card or the controller.[FF72]",15068
+セーブに失敗しました[FF72],Save failed.[FF72],15069
+セーブが終了しました[FF72],Save complete.[FF72],15070
+"メモリーカードを未初期化状態にします
+よろしいですか？[FF72]","Unformat the memory card.
+Is that OK?[FF72]",15071
+メモリーカードを未初期化状態にしました[FF72],The memory card was unformatted.[FF72],15072
+メモリーカード未初期化に失敗しました[FF72],Failed to unformat the card.[FF72],15073
+データが壊れています[FF72],The data is corrupted.[FF72],15074
+"差込口[FF71]のメモリーカードが
+抜き差しされたためロードに失敗しました[FF72]","The memory card in slot [FF71]
+was removed. Load failed.[FF72]",15075
+"差込口[FF71]のメモリーカードが
+抜き差しされたためセーブに失敗しました[FF72]","The memory card in slot [FF71]
+was removed. Save failed.[FF72]",15076
+"差込口[FF71]のメモリーカードが
+抜き差しされたためフォーマットに失敗しました[FF72]","The memory card in slot [FF71]
+was removed. Format failed.[FF72]",15077
+フォーマットが終了しました[FF72],Format complete.[FF72],15079
+メモリーカードが抜き差しされました[FF72],A memory card was removed.[FF72],15080
+差込口１[FF72],Slot 1[FF72],15081
+差込口２[FF72],Slot 2[FF72],15082
+ロードするファイルを選択してください[FF72],Select a file to load.[FF72],15083
+"中断データでゲームを再開します
+キャンセルする場合はＸボタンを押してください[FF72]","Resume from quick save data.
+Press the X button to cancel.[FF72]",15084
+セーブするファイルを選択してください[FF72],Select a file to save to.[FF72],15085
+"再開すると中断データは消去されます
+よろしいですか？[FF72]","Resuming erases the quick save
+data. Is that OK?[FF72]",15086
+"中断セーブを行います
+キャンセルする場合はＸボタンを押してください[FF72]","Make a quick save.
+Press the X button to cancel.[FF72]",15087
+"既に中断データがあります
+上書きすると以前の中断データは
+消えてしまいます
+よろしいですか？[FF72]","Quick save data already exists.
+Overwriting will erase it.
+Is that OK?[FF72]",15088
+"メモリーカードの空きブロックが
+不足しています
+セーブを行うには最低１ブロック以上の
+空きブロックが必要です
+このままゲームを進めてよろしいですか？[FF72]","Not enough free blocks. Saving
+needs at least 1 free block.
+Continue anyway?[FF72]",15089
+"メモリーカードに何らかの不具合があります
+差込口にメモリーカードが正しく差し込まれているか
+ご確認下さい
+セーブを行うには最低１ブロック以上の
+空き容ブロックが必要です
+このままゲームを進めてよろしいですか？[FF72]","Memory card error. Check the card
+and make sure it has 1 free
+block to save. Continue anyway?[FF72]",15091
+"真・女神転生ｉｆ．．．のクリアデータがある場合
+ゲーム内容が変わる場合があります
+クリアデータをロードしますか？[FF72]","Clear data from Shin Megami
+Tensei if... may change the game.
+Load clear data?[FF72]",15092
+"真・女神転生ｉｆ．．．のクリアデータがある場合
+次回のプレイ時にゲーム内容が
+変わる場合があります
+クリアデータのセーブを行ったファイルでは
+ゲームの再開が出来なくなるので注意してください
+クリアデータをセーブしますか？[FF72]","Clear data may change your next
+game, but its file can't be
+resumed. Save clear data?[FF72]",15093
+"メモリーカードが差込口１または差込口２に
+差し込まれていません[FF72]",No memory card in slot 1 or 2.[FF72],15094
+"差込口[FF71]のメモリーカードチェック中です
+メモリーカードとコントローラを
+抜き差ししないで下さい[FF72]","Checking the card in slot [FF71].
+Do not remove the memory card
+or the controller.[FF72]",15095
+"クリアセーブが行われていません
+このままタイトルへ戻ってよろしいですか？[FF72]","Clear data has not been saved.
+Return to the title anyway?[FF72]",15096
+火炎に強い,Resists Fire,15098
+氷結に強い,Resists Ice,15099
+電撃に強い,Resists Elec,15100
+衝撃に強い,Resists Force,15101
+精神攻撃・呪いにやや強い,"Slightly resists Mind, Curse",15102
+物理攻撃にやや強い,Slightly resists Physical,15103
+物理攻撃・電撃にやや強い,"Slightly resists Phys, Elec",15104
+火炎・氷結にやや強い,"Slightly resists Fire, Ice",15105
+精神攻撃をはね返す,Reflects Mind,15106
+物理攻撃をはね返す,Reflects Physical,15107
+火炎を吸収・氷結に弱い,"Absorbs Fire, weak to Ice",15108
+電撃を吸収,Absorbs Elec,15109
+火炎・氷結をはね返す,"Reflects Fire, Ice",15110
+破魔・呪いなどをはね返す,"Reflects Expel, Curse, etc.",15111
+どの攻撃にもやや強い,Slightly resists all,15112
+ガン以外の物理攻撃に強い,Resists Phys except Gun,15113
+火炎・氷結に弱い,"Weak to Fire, Ice",15114
+電撃吸収・衝撃をはね返す,"Absorbs Elec, reflects Force",15115
+火炎・氷結・電撃に強い,"Resists Fire, Ice, Elec",15116
+破魔・火炎に弱い,"Weak to Expel, Fire",15117
+"ガンが効かないが
+破魔に弱い","Gun-proof,
+weak: Expel",15118
+剣・火炎・衝撃のみ効く,"Only Sword, Fire, Force work",15119
+物理攻撃に強い,Resists Physical,15120
+"火炎をはね返すが
+氷結に弱い","Reflects Fire but
+weak to Ice",15122
+"氷結をはね返すが
+火炎に弱い","Reflects Ice but
+weak to Fire",15124
+"電撃をはね返すが
+氷結に弱い","Reflects Elec but
+weak to Ice",15125
+"魔法にはやや強いが
+呪いに弱い","Resists magic,
+weak: Curse",15126
+"火炎・破魔以外の魔法は
+効きにくい","Magic fails
+but Fire, Expel",15127
+"剣攻撃は効かないが
+呪いに弱い","Sword-proof,
+weak: Curse",15128
+電撃に弱い,Weak to Elec,15129
+魔法に強い,Resists magic,15131
+魔法を吸収,Absorbs magic,15132
+技を返される,Counters skills,15133
+"悪魔の攻撃に強く
+破魔をはね返す","Resists demons,
+refl. Expel",15134
+魔法をはね返す,Reflects magic,15135
+呪いが一切効かない,Immune to Curse,15136
+"物理攻撃がほとんど
+効かない","Physical attacks
+barely work",15137
+攻撃魔法に弱い,Weak to attack magic,15138
+氷結吸収・火炎に弱い,"Absorbs Ice, weak to Fire",15139
+火炎吸収で、毒などに強い,"Drains Fire,
+resists Poison",15140
+"呪いをはね返し
+毒などに強い","Reflects Curse,
+resists Poison",15141
+破魔・呪いをはね返す,"Reflects Expel, Curse",15142
+"精神に強く
+火炎をはね返す","Resists Mind,
+reflects Fire",15143
+氷結・呪いなどをはね返す,"Reflects Ice, Curse, etc.",15144
+氷結のみ効く,Only Ice works,15145
+"ガン・火炎に弱く
+氷結をはね返す","Weak to Gun, Fire,
+reflects Ice",15146
+"温度差・衝撃・呪いを
+はね返す","Reflects Fire, Ice,
+Force, Curse",15147
+剣をはね返す,Reflects Sword,15148
+ガンをはね返す,Reflects Gun,15149
+衝撃・火炎をはね返す,"Reflects Force, Fire",15150
+剣・火炎・衝撃は効く,"Sword, Fire, Force work",15151
+解析不能,Unknown,15152
+メッセージを通常の速さで表示します,Show messages at normal speed.,15167
+メッセージを通常より速い速度で表示します,Show messages faster.,15168
+戦闘時のメッセージを通常の速度で表示します,Show battle messages at normal speed.,15169
+"戦闘時のメッセージを
+通常より速い速度で表示します","Show battle messages
+faster.",15170
+攻撃エフェクトを非表示にします,Hide attack effects.,15172
+剣・銃・通常攻撃を繰り返す,"Repeat sword, gun or attack.",15173
+前回行動を繰り返す[SP]アイテム・ＭＰ切れで攻撃,"Repeat last move. No items or
+MP: attack.",15174
+前回行動を繰り返す[SP]アイテム・ＭＰ切れで防御,"Repeat last move. No items or
+MP: guard.",15175
+オートマップの向き固定,Fixed auto-map direction.,15176
+オートマップの向きを自分の向きに合わせる,Auto-map turns with you.,15177
+３Ｄマップを通常の速さで移動します,Move in 3D at normal speed.,15178
+３Ｄマップを通常より速い速度で移動します,Move in 3D faster.,15179
+アイテムを使用して自動回復します,Auto-heal with items.,15180
+魔法のみを使用して自動回復します,Auto-heal with magic only.,15181
+サウンドをモノラルで再生します,Play sound in mono.,15182
+サウンドをステレオで再生します,Play sound in stereo.,15183
+エフェクト設定を行います,Set attack effects.,15188
+メッセージスピード設定を行います,Set message speed.,15189
+オートバトル設定を行います,Set up auto battle.,15190
+中断セーブを行います,Make a quick save.,15191
+セーブデータをロードします,Load saved data.,15192
+設定メニューを起動します,Open the settings menu.,15193
+[FF05]：死んだと思ったでしょ？[WAIT],[FF05]: Surprised?[WAIT],15194
+[FF05]：死ぬかと思ったわ[WAIT],[FF05]: Phew...[WAIT],15195
+[FF05]：オレは不死身だぜ！[WAIT],[FF05]: Undying![WAIT],15196
+[FF05]：死ぬかと思ったぜ！[WAIT],[FF05]: Yikes![WAIT],15197
+カロン：,Charon:,15198
+"この川を[SP]わたってはならん
+御身の上には[SP]未だ光があり
+汝を護らんとしておる","Do not cross.
+A light yet
+guards thee.",15199
+"汝の力と[SP]ならんがため
+この岸に[SP]姿を現す
+見るが[SP]よい……","It comes to
+aid thee.
+Behold…",15200
+"さあ[SP]陸へ戻られい
+再び立ち上がった時[SP]汝は光の力もて
+生まれ変わるのだ……","Return.
+Rise again,
+reborn in light…",15201
+"カロン：戦いに倒れる者よ[SP]案ずるな
+[SP][SP][SP][SP]また新たな光が[SP]汝を護らんがため
+[SP][SP][SP][SP]やって来る……","Charon: Fear not.
+A new light
+comes to guard thee…",15202
+通常の用途に使用します,General use,15203
+イベント発生ポイントなど[FF73]に使用します,Event spots[FF73] etc.,15204
+宝箱の設置ポイントなど[FF73]に使用します,Chest spots[FF73] etc.,15205
+ボス部屋などに使用しま[FF73]す,Bosses[FF73] etc.,15206
+その他の状況に応じて[FF73]使用します,Anything[FF73] else,15207
+マーカーリスト,Markers,15208
+マーカーをセットします,Set marker,15209
+マーカーの種類を選択してください,Pick marker type,15210
+このマーカーを消しますか？,Erase marker?,15211
+このマーカーを移動しますか？,Move marker?,15212
+その場所にはマーカーをセットできません,Can't mark there.,15213
+地のノモスＢ１０Ｆ,NomosB10F,15214

@@ -1,0 +1,553 @@
+jp_text,en_text,id
+隅屈,,1421
+隅屈初,,1422
+＞壺がある[WAIT][PAGE]中を調べますか？,＞There's a pot.[WAIT][PAGE]Look inside?,1423
+中には何もなかった[WAIT],There was nothing inside.[WAIT],1425
+すぉ▼ぼ．,,1428
+屈ラ屈初,,1429
+"魔界びと：このカベの向こうから
+変な音がよく聞こえて来るんだ[WAIT]","Makai native: I keep hearing weird
+noises from the other side
+of this wall.[WAIT]",1430
+"……今は、聞こえて来ないみたい
+だけどね[WAIT]","...Can't hear 'em right now,
+though.[WAIT]",1431
+"ほら…[SP]今もなんか音がしている
+みたいだよ[WAIT]","Listen... Sounds like something's
+making noise right now.[WAIT]",1432
+"魔界びと：カベの向こうから
+聞こえていた音は、もう聞こえなく
+なったよ[WAIT]","Makai native: The noises from the
+other side of the wall
+have stopped.[WAIT]",1433
+Ｄ、ゃ。んイ％,,1434
+っぉ▼わ〇,,1435
+"タペトの長老：聞けば、あなた方が
+[FF18]を倒したとか
+ありがとうございました[WAIT]","Elder of Tapet: I hear that you
+defeated [FF18].
+You have our thanks.[WAIT]",1438
+"[PAGE]おかげでこの街も昔の様に…[FF7C]
+おや？[SP]お一人は向こうの世界の方の
+様ですが、そちらの方はもしや…[WAIT][PAGE][FF7C]……そうでございますか[FF7C]
+あなた方にとって、魔神皇様は
+倒さねばならぬ敵のようですな……[WAIT][PAGE]力なき我らには魔神皇様に立ち向かう
+ことなどできませぬが、あなた方で
+あれば……[FF7C][WAIT]","[PAGE]Thanks to you, our town may be as
+it once was...[FF7C] Oh? One of you is
+from the other world. And you...?[WAIT][PAGE][FF7C]...I see.[FF7C]
+So the Demon Emperor is an enemy
+you must defeat...[WAIT][PAGE]We are powerless to stand against
+the Demon Emperor, but you
+might just...[FF7C][WAIT]",1439
+"[PAGE][FF7C]こちらをお持ちくだされ
+ムダにはならないと思いますぞ[WAIT]","[PAGE][FF7C]Please, take this.
+I believe it will serve you well.[WAIT]",1440
+"[PAGE]＞長老から[SP][FF1B]を
+貰った[WAIT]","[PAGE]＞Received [FF1B]
+from the Elder.[WAIT]",1441
+"[PAGE]＞長老から[SP][FF1B]と
+","[PAGE]＞Received [FF1B] and
+",1442
+[FF1B]９９発を貰った[WAIT],"[FF1B], 99 rounds,
+from the Elder.[WAIT]",1443
+[PAGE]＞長老から[SP]£１００００貰った[WAIT],"[PAGE]＞Received 10000 Macca
+from the Elder.[WAIT]",1444
+"タペトの長老：この塔は魔界の中とは
+いうものの、いくらか人間の世界に近い
+所に位置しておる[WAIT][PAGE]これは、この塔を支配する魔神皇様の
+力によるもの
+魔神皇様自らが動かされたのだ[WAIT][PAGE]何故、かかることをなしたかは我らに
+知る由もないが、人間の世界に捨て
+置けぬ事があるのであろう……[WAIT]","Elder of Tapet: Though this tower
+lies in the Makai, it sits rather
+close to the human world.[WAIT][PAGE]That is the doing of the Demon
+Emperor, who rules this tower.
+He moved it himself.[WAIT][PAGE]Why he did so, we cannot know.
+But there must be something in the
+human world he cannot let be...[WAIT]",1445
+すぉ▼や．,,1448
+魔界びと：まだ、眠いよ……[WAIT],Makai native: I'm still sleepy...[WAIT],1449
+"魔界びと：聞くところじゃ、魔神皇様は
+この塔だけじゃなく、もう一つ別の
+世界を支配しているらしい[WAIT][PAGE]……しかし、行ったことのある奴が
+誰も居ないので本当の所は
+どうなのか、わからないのさ[WAIT]","Makai native: Word is, the Demon
+Emperor rules not just this tower,
+but another world too.[WAIT][PAGE]...But nobody's ever been there,
+so nobody knows if
+it's true.[WAIT]",1450
+じぉ▼,,1453
+転転,,1454
+７まで４,"4 digits, 1 to 7",1464
+ラ転初,,1482
+ち：ち,,1484
+ＢぉＥ、○、ひ・。？？．：,,1487
+"ヒーホーくん：がっこうは[SP]たのしいなー
+オイラ、がっこうだいすきさ
+ヒーホー…あれっ？[WAIT][PAGE]オイラしってるよ
+ただしいこーこーせーは、やたらに
+ヒーホーいっちゃいけないんだろ[WAIT][PAGE]がっこうは[SP]たのしいなー
+ヒーホー…あれっ？[SP]おかしいな？
+ヒーホー[SP]ヒーホー[SP]ヒホ？[WAIT]","Hee-ho: School is so fun!
+Me really loves school!
+Hee-ho... Huh?[WAIT][PAGE]Me knows! Good high schoolers
+aren't supposed to go
+hee-ho all the time![WAIT][PAGE]School is so fun...
+Hee-ho... Huh? That's weird.
+Hee-ho, hee-ho, hee-hm?[WAIT]",1492
+"[PAGE]ねえねえ、どこいくの？
+オイラもつれてってくれよ[WAIT][PAGE]＞ヒーホーくんを連れていきますか？","[PAGE]Hey, hey, where ya goin'?
+Take me with you![WAIT][PAGE]＞Take Hee-ho along?",1493
+"[PAGE]ヒーホーくん：ワーイ！[SP]ワーイ！
+うれしいな[SP]ヒーホー！[WAIT]","[PAGE]Hee-ho: Yay! Yay!
+Me's so happy! Hee-ho![WAIT]",1494
+"[PAGE]ヒーホーくん：…だめ？[SP]なーんだ
+つまんないの[SP]ヒーホー[SP]ヒーホー[WAIT]","[PAGE]Hee-ho: ...No? Aww,
+no fun. Hee-ho, hee-ho...[WAIT]",1495
+"アリス：わたし、アリス
+ねえねえ、","Alice: I'm Alice.
+Hey, hey, ",1496
+"お兄ちゃんたち
+","big brothers,
+",1497
+"お姉ちゃんたち
+","big sisters,
+",1498
+"お兄ちゃん
+","big brother,
+",1499
+"お姉ちゃん
+","big sister,
+",1500
+どこから来たの？[WAIT][PAGE],where did you come from?[WAIT][PAGE],1501
+"アリス：わたし、お友達がほしいの
+ねえねえ、お兄ちゃん
+わたしと一緒に遊ぼ！[WAIT][PAGE]","Alice: I want a friend.
+Hey, hey, big brother,
+play with me![WAIT][PAGE]",1502
+"アリス：わたし、お友達がほしいの
+ねえねえ、お姉ちゃん
+わたしと一緒に遊ぼ！[WAIT][PAGE]","Alice: I want a friend.
+Hey, hey, big sister,
+play with me![WAIT][PAGE]",1503
+ねっ！[SP]いいでしょ！！,Okay? Pleeease!!,1504
+"アリス：ねえねえ
+お兄ちゃんとお姉ちゃん
+どっちが遊んでくれるの？[WAIT]","Alice: Hey, hey,
+who'll play with me? Big brother
+or big sister?[WAIT]",1505
+"アリス：ねえねえ
+どっちのお兄ちゃんが遊んでくれるの？[WAIT]","Alice: Hey, hey,
+which big brother
+will play with me?[WAIT]",1506
+"アリス：ねえねえ
+どっちのお姉ちゃんが遊んでくれるの？[WAIT]","Alice: Hey, hey,
+which big sister
+will play with me?[WAIT]",1507
+"アリス：ねえねえ
+お姉ちゃんとお兄ちゃん
+どっちが遊んでくれるの？[WAIT]","Alice: Hey, hey,
+who'll play with me? Big sister
+or big brother?[WAIT]",1508
+[PAGE]誰が遊ぶ？,[PAGE]Who will play?,1509
+"アリス：やったー！[SP]わーい！
+それじゃあ・・・[WAIT][PAGE]死んでくれる？","Alice: Yay! Hooray!
+So then...[WAIT][PAGE]will you die for me?",1510
+[FF04]の意識が薄れてゆく・・・[WAIT],[FF04]'s mind is fading...[WAIT],1511
+[PAGE]アリス：わーい！[SP]遊ぼー！[WAIT],[PAGE]Alice: Yay! Let's play![WAIT],1512
+[FF05]の意識が薄れてゆく・・・[WAIT],[FF05]'s mind is fading...[WAIT],1514
+アリス：つまんなーい。[WAIT],Alice: Boooring.[WAIT],1516
+屈転初,,1519
+"＞部屋の中には石でできた台があり
+そこに、１本の剣が突き刺さっている[WAIT][PAGE]剣を抜きますか？","＞In the room is a stone pedestal,
+with a single sword stuck in it.[WAIT][PAGE]Pull out the sword?",1521
+"[FF04]は剣に手を掛けると
+力一杯引いた[FF7C]・[FF7C]・[FF7C]・[FF7C][WAIT]","[FF04] grabbed the sword and
+pulled with all their might[FF7C].[FF7C].[FF7C].[FF7C][WAIT]",1522
+[PAGE][FF04]は剣を抜いた！[WAIT],[PAGE][FF04] drew the sword![WAIT],1523
+"[PAGE][FF04]には
+剣が抜けなかった[WAIT][PAGE]アキラは剣に手を掛けると
+力一杯引いた[FF7C]・[FF7C]・[FF7C]・[FF7C][WAIT]","[PAGE][FF04] couldn't
+pull out the sword.[WAIT][PAGE]Akira grabbed the sword and
+pulled with all his might[FF7C].[FF7C].[FF7C].[FF7C][WAIT]",1524
+[PAGE]アキラは剣を抜いた！[WAIT],[PAGE]Akira drew the sword![WAIT],1525
+"[PAGE]アキラにも
+剣は抜けなかった[WAIT]","[PAGE]Akira couldn't pull it
+out either.[WAIT]",1526
+[PAGE][FF1B]を手に入れた[WAIT],[PAGE]Obtained [FF1B].[WAIT],1527
+"[PAGE]しかし、アイテムが一杯だったので
+[FF04]達は、[FF1B]を
+石台にもどした","[PAGE]But the inventory was full, so
+[FF04] and the others put
+the [FF1B] back on the pedestal.",1528
+＞すでに[FF1B]は手に入れた[WAIT],＞You already have the [FF1B].[WAIT],1529
+ララ[FF00]ヨ,,1531
+。．プ・：ィ・：ん・：、,,1532
+ラララ[FF00]ヨ転,,1533
+アイテムが一杯です[WAIT],You can't carry any more items.[WAIT],1535
+"[FF04]達は
+[FF1B]を手に入れた[WAIT]","[FF04] and the others
+obtained [FF1B].[WAIT]",1536
+[FF04]達は箱を諦めた[WAIT],"[FF04] and the others gave up
+on the box.[WAIT]",1537
+＞箱はからっぽだった[WAIT],＞The box was empty.[WAIT],1538
+。．プ・：シ・：ゴ・：、,,1541
+、け。＿．ダＭォろぎム。Ｄ、○・・、。ぐぐ。,,1550
+"[FF18]：ノコノコ来オッタカ！
+魔神皇様ニ[SP]敵ナサントスル
+身ノホド知ラズノ[SP]愚カ者メラガ！[WAIT]","[FF18]: So, you crawl here!
+Fools who oppose Demon Emperor.
+You do not know your place![WAIT]",1551
+"[PAGE]オマエラノヨウナ[SP]下郎ドモニ
+ココヲ[SP]通ラセルワケニハ[SP]イカン！
+カクゴスルガイイ！！[WAIT]","[PAGE]Lowly wretches like you
+shall not pass here!
+Prepare yourselves!![WAIT]",1552
+"：魔神皇サマ・・・[FF7C][SP][FF7C]
+コノ者タチニ[SP]ワザワイヲ・・・・・・",":Demon Emperor...[FF7C] [FF7C]
+Bring ruin... upon these ones......",1554
+。．プ・：に・：と・：、,,1558
+。．プ・：み・：ぼ・：、,,1569
+☆、ゅゆＬ▲,,1577
+〇。な〇．な〇・〇：な,,1582
+ラララ[FF00]ヨ弥,,1583
+"[FF04]達は
+[FF1B]を１０発
+手に入れた[WAIT]","[FF04] and the others
+obtained 10 rounds
+of [FF1B].[WAIT]",1587
+。．プ・：う・：ぇ・：、,,1595
+パす▽？、Ａ,,1603
+＞穴の奥に何かがいた……[WAIT],＞Something was deep in the hole...[WAIT],1604
+"[PAGE][FF18]：ワシの眠りを覚ましたヤツは
+誰だ！！[SP]許さんぞ！！[WAIT]","[PAGE][FF18]: Who dares wake me
+from my sleep!? You'll pay!![WAIT]",1605
+〇ｔ〇し／,,1606
+屈初屈,,1607
+"チャーリー：よぉ[SP][FF04]
+赤根沢さんも一緒か[WAIT][PAGE]ユミ：魔神皇だかなんだか
+知らないけど、ハザマの奴
+酷い事しやがって[WAIT][PAGE]早くみんなを助けないと[WAIT]","Charlie: Yo, [FF04].
+Reiko's with you, huh?[WAIT][PAGE]Yumi: Demon Emperor, whatever.
+What Hazama did is just
+plain rotten.[WAIT][PAGE]We gotta save everyone, fast.[WAIT]",1613
+"チャーリー：よぉ[SP][FF04]
+ユミも無事か[SP]俺達も
+やっとここまでたどり着いたぜ[WAIT][PAGE]レイコ：イデオは何の為に
+こんな事をさせるんでしょう……[WAIT]","Charlie: Yo, [FF04].
+Yumi's okay too, huh? We finally
+made it this far ourselves.[WAIT][PAGE]Reiko: Why would Ideo make
+all this happen...?[WAIT]",1614
+"レイコ：……[FF04]さん
+黒井君と一緒だったんですね
+無事で何よりです[WAIT][PAGE]ユミ：こっちはお嬢様のお守で
+大変だよ[WAIT][PAGE]それにしても酷い事しやがって
+ハザマの奴許せねぇ[WAIT]","Reiko: ...[FF04].
+So you were with Charlie.
+I'm so glad you're safe.[WAIT][PAGE]Yumi: Babysitting the princess
+here is hard work.[WAIT][PAGE]Still, what a rotten thing to do.
+I'm never forgiving Hazama.[WAIT]",1615
+ダークおやじ：そこの,"Dark Old Man: You there, ",1616
+少年,boy,1617
+少女,girl,1618
+"よ
+友好的な悪魔ばかり出現して
+退屈か？[SP]そうだろう[SP]そうだろう[WAIT][PAGE]怠惰界に出現する悪魔を
+ＤＡＲＫの悪魔に変えてあげよう
+いや、礼にはおよばんよ[WAIT]","!
+Only friendly demons around,
+and you're bored? Sure you are.[WAIT][PAGE]I'll turn the demons in Sloth World
+into DARK demons for you.
+No, no, don't thank me.[WAIT]",1619
+"ダークおやじ：ＤＡＲＫ悪魔に
+飽きたのか？[SP]そうか[SP]そうか
+では、出現する悪魔を元に戻してやろう[WAIT]","Dark Old Man: Tired of DARK
+demons? I see, I see.
+Then I'll put the demons back.[WAIT]",1620
+＞宝箱がある[WAIT],＞There's a treasure chest.[WAIT],1624
+[PAGE]開けますか？,[PAGE]Open it?,1625
+＞箱の中身はからっぽだ[WAIT],＞The chest is empty.[WAIT],1627
+ラ初初,,1670
+ラ屈ラ,,1675
+"[PAGE]男子生徒：……ここから先……
+カタくて…掘れない……[WAIT]","[PAGE]Male student: ...Past here...
+it's too hard... can't dig...[WAIT]",1676
+"[PAGE]魔神皇の声：……せっかく皆に
+チャンスを与えたのに……[WAIT][PAGE]君達が取ってしまっては
+話にならんな[WAIT][PAGE]人間界に戻してやる話は
+取り消しだ、残念だったな……
+皆、学校へ戻るがよい[WAIT]","[PAGE]Demon Emperor's voice: ...And
+I gave them all a chance...[WAIT][PAGE]If you take it, that ruins
+the whole thing.[WAIT][PAGE]The deal to send them back to the
+human world is off. Too bad...
+Everyone, return to the school.[WAIT]",1679
+＞[FF1B]を掘り出したあとがある…[WAIT],"＞Someone has already dug
+the [FF1B] out of here...[WAIT]",1680
+"魔界びと：魔神皇さまがここを支配
+するようになってから、ノモスをつなぐ
+ゲートは閉ざされてしまった[WAIT][PAGE]ゲートはそのノモスを支配する
+悪魔の魔力で開けられないから
+もし、開けたいのなら……[WAIT]","Makai native: Since the Demon
+Emperor took over, the gates
+between the Nomos are shut.[WAIT][PAGE]The demon ruling each Nomos seals
+its gate with its magic, so
+if you want to open one...[WAIT]",1683
+（、や．−ソ,,1684
+ざぉ６ソ,,1685
+"声：ブンブンブン[FF7C][SP]ブンブンブン[FF7C]
+こいつは[SP]誰だ？[FF7C]
+[WAIT]","Voice: Buzz buzz buzz[FF7C] buzz buzz[FF7C]
+Who is this?[FF7C]
+[WAIT]",1688
+"[PAGE]別の声達：こいつは[SP]敵だ[FF7C][FF7C][FF7C][PAGE]もとの声：ならば[SP]おさらば
+ブンブンブン[FF7C][FF7C][WAIT]","[PAGE]Other voices: An enemy[FF7C][FF7C][FF7C][PAGE]First voice: Then farewell
+Buzz buzz buzz[FF7C][FF7C][WAIT]",1689
+"[PAGE]別の声達：こいつは[SP]仲間[FF7C][FF7C][FF7C][PAGE]もとの声：ならば[SP]いっしょに
+ブンブンブン[FF7C][FF7C][WAIT][PAGE]","[PAGE]Other voices: A friend[FF7C][FF7C][FF7C][PAGE]First voice: Then come along
+Buzz buzz buzz[FF7C][FF7C][WAIT][PAGE]",1690
+"ご主人様に[SP]会いたいならば[FF7C]
+闇に入って[SP]そのまま１つ[FF7C]
+右に１つで[SP]左に２つ[FF7C][FF7C][PAGE]左に２つに[SP]左に１つ[FF7C]
+身なり整え[SP]お目通り[FF7C][FF7C][PAGE]ご主人様は[SP]火が嫌い[FF7C]
+そそうをせぬよう[SP]気をつけて[FF7C]
+ブンブンブン[SP]ブンブンブン……[FF7C][FF7C][WAIT]","To meet the master, you must[FF7C]
+go in the dark, then one ahead[FF7C]
+one to the right, two to the left[FF7C][FF7C][PAGE]Two to the left, one to the left[FF7C]
+then tidy up and bow your head[FF7C][FF7C][PAGE]The master hates fire[FF7C]
+so mind your manners there[FF7C]
+Buzz buzz buzz, buzz buzz buzz...[FF7C][FF7C][WAIT]",1691
+すぉ▼,,1697
+"魔界びと：”ネチェリ”ってのは[SP]”神”
+っていう意味だから、ネチェリの大門は
+”神の大門”って意味なわけさ[WAIT][PAGE]きっと、門を開けて上に行くと
+エラいのとかスゴいのとかが
+いっぱい居るんだと思うぜ[WAIT]","Makai native: ""Netjeri"" means
+""god,"" so the Netjeri Gate
+means ""Gate of the Gods.""[WAIT][PAGE]I bet if you open it and go up,
+there's a whole bunch of big,
+amazing types up there.[WAIT]",1698
+せぉ▼,,1700
+訳[FF00]電,,1705
+初吐,,1707
+ざぁ６、○）,,1719
+屈[FF00]店[FF00]野,,1735
+す×７□６すＬ７Ｍ,,1808
+Ｆぉ▼Ａヨ,,1809
+けけｓ,,1810
+悪魔：行動を記録するのか？[WAIT],Demon: Record your progress?[WAIT],1811
+"悪魔：具合の悪い奴はおらんか？
+わしが回復してやらんでもないぞ
+もっとも£はいただくがな[WAIT]","Demon: Anybody feeling poorly?
+I might just heal you.
+For a fee in Macca, of course.[WAIT]",1813
+[PAGE]せいぜい、がんばってくれや[WAIT],"[PAGE]Well, try not to die out there.[WAIT]",1814
+"＞玄室の扉
+扉を開けて、向こうに行きますか？[WAIT]","＞Burial chamber door
+Open it and go through?[WAIT]",1815
+＞壺がある[WAIT][PAGE]中を調べますか？[WAIT],＞There's a pot.[WAIT][PAGE]Look inside?[WAIT],1816
+"[FF18]：ぷっはぁー！[SP]やっと出れた！
+魔神皇の野郎、オレをツボなんかに
+閉じ込めやがって！[WAIT]","[FF18]: Pwah! Finally out!
+That bastard Demon Emperor
+locked me up in a pot![WAIT]",1817
+"[FF18]：誰なの？
+ここはあたしの部屋よ
+出てってちょうだい[WAIT]","[FF18]: Who are you?
+This is my room.
+Please leave.[WAIT]",1818
+"[FF18]：貴方達はいったい……[FF7C]
+もしやそちらの貴方、姿は変わって
+いるけどアモンではありませんか？[WAIT]","[FF18]: Who might you be...[FF7C]
+You there, your form has changed,
+but are you not Amon?[WAIT]",1819
+"[FF18]：どなたか知らぬが
+わしに用などなかろう
+早々に立ち去られい……[WAIT]","[FF18]: I know not who you are,
+but you can have no business
+with me. Begone at once...[WAIT]",1820
+[PAGE]＞[FF1B]を取りますか？[WAIT],[PAGE]＞Take the [FF1B]?[WAIT],1821
+[FF1B]で門を開けますか？[WAIT],Open the gate with the [FF1B]?[WAIT],1823
+"＞ゲート
+向こうへ行きますか？[WAIT]","＞Gate
+Go through?[WAIT]",1825
+"＞ハザマの石像
+石像の台に何か書いてある[WAIT]","＞Statue of Hazama
+Something is written on its base.[WAIT]",1826
+"タペトの長老：聞けばあなた方が
+[FF18]を倒したとか
+ありがとうございました[WAIT]","Elder of Tapet: I hear that you
+defeated [FF18].
+You have our thanks.[WAIT]",1828
+"ナゾの美女：目を閉じなさい！
+あなた達を向こうへ導きます！[WAIT]","Mysterious Beauty:
+Close your eyes! I will guide
+you to the other side![WAIT]",1829
+"声：ブンブンブン[FF7C][SP]ブンブンブン[FF7C]
+こいつは誰だ？[FF7C]
+[WAIT]","Voice: Buzz buzz buzz[FF7C] buzz buzz[FF7C]
+Who is this?[FF7C]
+[WAIT]",1830
+"＞部屋の中には、石でできた台があり
+そこに、１本の剣が突き刺さっている[WAIT][PAGE]剣を抜きますか？[WAIT]","＞In the room is a stone pedestal,
+with a single sword stuck in it.[WAIT][PAGE]Pull out the sword?[WAIT]",1837
+"アストラル体：誰がやってくるかと
+思えば、君達だったのか……[WAIT]","Astral Body: I wondered who
+would come... So it's you.[WAIT]",1838
+"アストラル体：天のノモスへようこそ
+[FF04]君、アキラ君[WAIT]","Astral Body: Welcome to Heaven
+Nomos, [FF04], Akira.[WAIT]",1840
+"ハザマ：随分と待ちかねたよ
+アキラ君、[FF04]君[WAIT][PAGE]まずは君達がこの私に会えたことに
+おめでとうとでも言っておこうか？[WAIT][PAGE]かないもしない望みをたずさえ
+死の階段を駆け足で登って来た
+君達の果かない運命にね……[WAIT][PAGE][FF7C]アキラ：魔の力を手に入れてるのは
+てめぇだけじゃねぇんだぜ、ハザマ
+思い上がるなよ[WAIT][PAGE]てめぇに受けた恨みは、ここで
+倍にして返してやるぜ
+アキラとして…[SP]そしてアモンとしてな[WAIT][PAGE][FF7C]ハザマ：まだ、わかってないようだね
+私を倒すのは不可能だって事が[WAIT][PAGE]魔界をさ迷い苦しむだけなら
+多少放っておいてもと思っていたが
+たてつくのなら、そうもいかないな[WAIT][PAGE]私に逆らう奴に
+恐怖と絶望以外の物を、許す気は
+無いからね[WAIT][PAGE]自ら手を下すのは少々気が引けるが
+まあ、しかたがないだろう……[WAIT][PAGE][FF7C]では、見せてやろう
+魔神皇という名が何を意味するか…[FF7C]
+いかに強い者だけに許された名かを！[WAIT]","Hazama: I've been waiting a long
+time, Akira, [FF04].[WAIT][PAGE]First, shall I congratulate you
+on making it here to me?[WAIT][PAGE]On your fleeting fate: running up
+the stairs of death, clutching
+hopes that will never come true.[WAIT][PAGE][FF7C]Akira: You ain't the only one
+with demon power, Hazama.
+Don't get cocky.[WAIT][PAGE]I'm paying you back double for
+what you did to me, right here.
+As Akira... and as Amon![WAIT][PAGE][FF7C]Hazama: You still don't get it.
+Defeating me is impossible.[WAIT][PAGE]If you'd only wandered the Makai
+in misery, I might have let you
+be. But if you defy me...[WAIT][PAGE]Those who defy me are allowed
+nothing but terror
+and despair.[WAIT][PAGE]I'd rather not dirty my own hands,
+but it can't be helped...[WAIT][PAGE][FF7C]Now, I'll show you what the
+name Demon Emperor means...[FF7C]
+a name only the mightiest may bear![WAIT]",1848
+"ハザマ：この私が負ける・・・・・・？[FF7C][FF7C]
+そんな事があり得るのか？[FF7C]
+しかも、こんな奴等に・・・・・・[FF7C][WAIT][PAGE]・・・まあ、どっちでもいいさ
+もうこの塔も、用無しだったのだ
+こいつ等にくれてやればいい[FF7C][FF7C][WAIT][PAGE]結局この私を・・・[FF7C]
+魔神皇を倒し得る者など
+どこにも居なかったのだ・・・[FF7C][WAIT][PAGE]そうさ・・・[FF7C]
+誰にも・・・[SP][FF7C]
+負けるものか・・・・・・","Hazama: I... lose......?[FF7C][FF7C]
+How can that be?[FF7C]
+And to the likes of them......[FF7C][WAIT][PAGE]...Well, it hardly matters.
+I had no more use for this tower.
+They can have it.[FF7C][FF7C][WAIT][PAGE]In the end, no one...[FF7C]
+no one anywhere could defeat me,
+the Demon Emperor...[FF7C][WAIT][PAGE]That's right...[FF7C]
+I won't...[FF7C]
+lose to anyone......",1849
+"アキラ：長い、戦いだったな……[WAIT][PAGE]ここまで魔神皇を……[FF7C]
+ハザマを倒すことばかり考えて
+進んできたが……","Akira: It's been a long fight...[WAIT][PAGE]All the way here, all I thought
+of was beating the Demon Emperor...[FF7C]
+of beating Hazama...",1850
+"[PAGE]塔が動いている……[FF7C]
+ハザマが居なくなったせいで、元の
+魔界へ戻り始めたらしい[WAIT][PAGE][FF7C]全ては終わりに向かい動いている[FF7C]
+つまり……[FF7C][FF7C]
+お前とも別れる時が来たってわけだ[FF7C][WAIT][PAGE]人間には人間の、悪魔には悪魔の
+帰る場所がある
+その辺はわかってんだろう？","[PAGE]The tower's moving...[FF7C]
+With Hazama gone, it must be going
+back to the Makai where it was.[WAIT][PAGE][FF7C]It's all heading for the end.[FF7C]
+Which means...[FF7C][FF7C]
+it's time you and I split up.[FF7C][WAIT][PAGE]Humans have a home to go back to,
+and demons have theirs.
+You get that, right?",1851
+"[PAGE]……ずいぶん強くなったんだな
+ダテに戦いの中を通り抜けては
+いないってことか……[WAIT]","[PAGE]...You really got strong.
+Guess all that fighting
+wasn't for nothing...[WAIT]",1852
+"[PAGE][FF7C]それじゃ、お前を人間の世界に
+送り返すぜ…[FF7C][SP]いいな？","[PAGE][FF7C]Alright, I'm sending you back
+to the human world...[FF7C] Ready?",1853
+"[PAGE][FF7C]じゃあな、[FF04]
+元の世界でも強く生きろよ……[FF7C][FF7C][FF7C]","[PAGE][FF7C]See ya, [FF04].
+Stay strong back home...[FF7C][FF7C][FF7C]",1854
+"[PAGE][FF7C]今さら何言ってる[FF04]
+お前がここに残る事を望んでいる
+奴なんか、一人も居ないんだ[WAIT][PAGE]悪いが、力ずくでも元の世界に
+戻ってもらうぜ[WAIT][PAGE]それじゃあな、[FF04][FF7C][FF7C][FF7C]","[PAGE][FF7C]What're you saying, [FF04]?
+There's not one person
+who wants you to stay here.[WAIT][PAGE]Sorry, but you're going back,
+even if I have to force you.[WAIT][PAGE]So long, [FF04].[FF7C][FF7C][FF7C]",1855
+"[PAGE][FF7C]……少しは強くなってんのかと思えば
+まだまだ、おめぇもアマいところが
+あったんだな[WAIT][PAGE]だいたい悪魔の体を貰ったオレが
+元の世界で生きていけるとでも
+思ってんのか？[WAIT][PAGE]もっと現実がどういう物かを
+しっかり考えるんだな
+そうでなきゃこの先やってけないぜ[WAIT]","[PAGE][FF7C]...Thought you'd toughened up,
+but you're still pretty soft,
+huh?[WAIT][PAGE]You think a guy with a demon's
+body could live in your world?[WAIT][PAGE]Think hard about how the real
+world works. Otherwise,
+you won't make it out there.[WAIT]",1856
+"じゃあな、[FF04]
+もう、こんなとこに来るんじゃねぇぞ[FF7C][FF7C][FF7C]","See ya, [FF04].
+Don't ever come back to
+a place like this.[FF7C][FF7C][FF7C]",1857
+"……イヤだと言っても戻ってもらうぜ
+もう、おまえといる理由なんか
+無いんだからな[WAIT][PAGE][FF7C]じゃあな、[FF04]
+ここで起こった事なんか、サッサと
+忘れるこったな……[FF7C][FF7C][FF7C]","...You're going back, even if you
+say no. I've got no reason
+to stick with you anymore.[WAIT][PAGE][FF7C]See ya, [FF04].
+Forget everything that happened
+here. And fast...[FF7C][FF7C][FF7C]",1858
+"＞軽子坂高校[SP]正門前
+校舎は無くなっている……[FF7C][WAIT][PAGE]","＞Karukozaka High School, front gate
+The school building is gone...[FF7C][WAIT][PAGE]",1859
+"[PAGE]声：……[FF04]……？
+[FF7C]おい！[SP][FF04]君か！[FF7C][WAIT]","[PAGE]Voice: ...[FF04]...?
+[FF7C]Hey! [FF04], is that you?[FF7C][WAIT]",1860
+"[PAGE]男子生徒：よかった、無事だったんだね！
+心配してたんだよ
+学校がこんなことになっちゃって……[WAIT][PAGE]僕が帰ってすぐ爆発が起きたって
+聞いたから、てっきり君も巻き込まれたと
+思ってたんだよ[WAIT][PAGE]学校の爆発のこと？[FF7C]
+いろいろ調べてるみたいなんだけど
+詳しい事はわからないんだってさ[WAIT][PAGE]まだ、行方不明の人もたくさん
+いるらしいんだけど……[FF7C]
+君が無事なだけでも、よかったよ[WAIT][PAGE][FF7C]ほんとよかった……[FF7C]","[PAGE]Male student: You're safe!
+I was so worried about you.
+With the school like this...[WAIT][PAGE]I heard there was an explosion
+right after I went home, so I
+was sure you got caught in it.[WAIT][PAGE]The explosion at school?[FF7C]
+They're looking into it, but they
+don't know the details yet.[WAIT][PAGE]Lots of people are still missing,
+I hear...[FF7C]
+But at least you're safe.[WAIT][PAGE][FF7C]I'm so glad...[FF7C]",1861
+"[PAGE]声：……[FF04]……？
+[FF7C]うそ！[SP][FF04]なの！？[FF7C][WAIT]","[PAGE]Voice: ...[FF04]...?
+[FF7C]No way! [FF04], is it you!?[FF7C][WAIT]",1862
+"[PAGE]女子生徒：よかった、無事だったのね！
+心配してたのよ
+学校がこんなことになっちゃって……[WAIT][PAGE]わたしが帰ってすぐ爆発があったって
+聞いたから、あなたも巻き込まれたと
+思ってたのよ[WAIT][PAGE]学校の爆発のこと？[FF7C]
+いろいろ調べてるみたいなんだけど
+詳しい事はわからないんだって[WAIT][PAGE]まだ、行方不明の人もたくさん
+いるらしいんだけど……[FF7C]
+あなたが無事なだけでも、よかったわ[WAIT][PAGE][FF7C]ほんとよかった……","[PAGE]Female student: You're safe!
+I was so worried about you.
+With the school like this...[WAIT][PAGE]I heard there was an explosion
+right after I went home, so I
+thought you'd been caught in it.[WAIT][PAGE]The explosion at school?[FF7C]
+They're looking into it, but they
+don't know the details yet.[WAIT][PAGE]Lots of people are still missing,
+I hear...[FF7C]
+But at least you're safe.[WAIT][PAGE][FF7C]I'm so glad...",1863

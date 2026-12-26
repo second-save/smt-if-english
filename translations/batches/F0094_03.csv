@@ -1,0 +1,422 @@
+jp_text,en_text,id
+敵１体を火炎で焼く,"Fire attack, 1 foe",14610
+アギの強化版,Stronger Agi,14611
+アギラオの強化版,Stronger Agilao,14612
+敵全体にアギの効果,Agi on all foes,14613
+マハラギの強化版,Stronger Maragi,14614
+"マハラギオンの
+強化版","Stronger
+Maragion",14615
+"敵１体を凍結させて
+ＦＲＥＥＺＥ状態にする","Freezes 1 foe:
+inflicts FREEZE",14616
+ブフの強化版,Stronger Bufu,14617
+ブフーラの強化版,Stronger Bufula,14618
+敵全体にブフの効果,Bufu on all foes,14619
+マハーブフの強化版,Stronger Mabufu,14620
+"マハブフーラの
+強化版","Stronger
+Mabufula",14621
+"雷を落として敵１体を
+ＳＨＯＣＫ状態にする","Lightning strikes
+1 foe: SHOCK",14622
+ジオの強化版,Stronger Zio,14623
+ジオンガの強化版,Stronger Zionga,14624
+敵全体にジオの効果,Zio on all foes,14625
+マハジオの強化版,Stronger Mazio,14626
+"マハジオンガの
+強化版","Stronger
+Mazionga",14627
+"敵１体に衝撃波を
+ぶつける","Hits 1 foe with
+a shock wave",14628
+ザンの強化版,Stronger Zan,14629
+ザンマの強化版,Stronger Zanma,14630
+敵全体にザンの効果,Zan on all foes,14631
+マハザンの強化版,Stronger Mazan,14632
+マハザンマの強化版,Stronger Mazanma,14633
+メギドの強化版,Stronger Megido,14635
+メギドラの強化版,Stronger Megidola,14636
+"敵数体を
+ＳＬＥＥＰ状態にする","Inflicts SLEEP on
+several foes",14637
+"敵数体を
+ＢＩＮＤ状態にする","Inflicts BIND on
+several foes",14638
+"敵数体を
+ＰＡＮＩＣ状態にする","Inflicts PANIC on
+several foes",14639
+"敵数体を
+ＨＡＰＰＹ状態にする","Inflicts HAPPY on
+several foes",14640
+"敵１体を
+ＣＨＡＲＭ状態にする","Inflicts CHARM on
+1 foe",14641
+"敵数体を
+ＣＬＯＳＥ状態にする","Inflicts CLOSE on
+several foes",14642
+敵２体を呪い殺す,"Curses 2 foes
+to death",14643
+敵数体を呪い殺す,"Curses several
+foes to death",14644
+敵全体を呪い殺す,"Curses all foes
+to death",14645
+"敵２体を破魔の力で
+昇天させる","Banishes 2 foes
+with holy power",14646
+"敵数体を破魔の力で
+昇天させる","Banishes several
+foes with holy power",14647
+"敵全体に
+ハンマの効果","Hama on
+all foes",14648
+敵の攻撃力を下げる,Lowers foe attack,14649
+敵の防御力を下げる,Lowers foe defense,14650
+敵の命中率を下げる,Lowers foe accuracy,14651
+"全てのカジャ系の
+効果を失わせる","Cancels all -kaja
+effects",14652
+"戦闘中に下げられた
+能力を回復する","Restores stats
+lowered in battle",14653
+"味方全員の
+攻撃力を上げる","Raises party's
+attack",14654
+"味方全員の
+防御力を上げる","Raises party's
+defense",14655
+"味方全員の
+命中率を上げる","Raises party's
+accuracy",14656
+"味方全員の
+魔法威力を上げる","Raises party's
+magic power",14657
+"味方全員を
+エナジードレイン・破魔
+・呪殺から防ぐ","Protects party
+from Energy Drain,
+Expel and Curse",14658
+味方１人のＨＰを回復,Heals 1 ally's HP,14662
+"味方全員のＨＰを
+少し回復する","Restores a little
+HP to party",14664
+味方全員のＨＰを回復,Heals party's HP,14665
+"味方全員のＨＰを
+ＭＡＸまで回復する","Fully restores
+party's HP",14666
+"味方１人の軽い
+ステータス異常を
+回復する","Cures 1 ally's
+minor status
+ailments",14667
+"味方全員の軽い
+ステータス異常を
+回復する","Cures party's
+minor status
+ailments",14668
+"味方１人の
+ＤＥＡＤ・ＤＹＩＮＧを
+回復する","Revives 1 ally from
+DEAD or DYING",14673
+"味方全員のＨＰを
+ＭＡＸまで回復するが
+使用者は死亡する","Fully restores
+party HP, but the
+caster dies",14675
+戦闘から脱出できる,Escape from battle,14677
+"£を使わずに
+ＣＯＭＰの仲魔を
+１体召喚できる","Summons a COMP ally
+without MAG",14679
+"ダメージゾーンで
+ダメージを受けない","No damage from
+damage zones",14681
+"敵１体を
+ＰＡＬＹＺＥ状態にする","Inflicts PALYZE on
+1 foe",14682
+"敵１体を
+ＳＴＯＮＥ状態にする","Inflicts STONE on
+1 foe",14683
+"敵１体を
+ＤＥＡＤ状態にする","Inflicts DEAD on
+1 foe",14684
+"敵１体を
+ＦＬＹ状態にする","Inflicts FLY on
+1 foe",14685
+"敵全体を
+ＣＨＡＲＭ状態にする","Inflicts CHARM on
+all foes",14686
+"敵全体を
+ＨＡＰＰＹ状態にする","Inflicts HAPPY on
+all foes",14687
+"敵全体を
+ＳＬＥＥＰ状態にする","Inflicts SLEEP on
+all foes",14689
+"敵全体を
+ＰＡＮＩＣ状態にする","Inflicts PANIC on
+all foes",14690
+"敵全体を
+ＢＩＮＤ状態にする","Inflicts BIND on
+all foes",14691
+"敵１体を
+ＢＡＴ状態にする","Inflicts BAT on
+1 foe",14692
+敵数体に火炎系攻撃,Fire on several foes,14693
+敵数体に氷結系攻撃,Ice on several foes,14694
+"敵数体を攻撃し
+ＰＯＩＳＯＮ状態にする","Hits several foes,
+inflicts POISON",14695
+"敵数体に
+電撃系攻撃","Elec on
+several foes",14696
+敵全体をＣＬＯＳＥ状態にする,CLOSE on all foes,14697
+敵全体をＳＬＥＥＰ状態にする,SLEEP on all foes,14698
+敵全体をＣＨＡＲＭ状態にする,CHARM on all foes,14699
+敵全体に無属性のダメージを与える,"Almighty, all foes",14700
+エナジードレイン攻撃[SP]女のレベルを１下げる,"Energy Drain: lowers
+a woman's level by 1",14701
+エナジードレイン攻撃[SP]人間のレベルを１下げる,"Energy Drain: lowers
+a human's level by 1",14702
+"敵全体の命中率を
+１／２に下げる","Halves all foes
+accuracy",14703
+"味方全体の
+攻撃力と命中率を
+上昇させる","Raises party's
+attack and
+accuracy",14704
+"味方全体の
+防御力と魔法威力を
+上昇させる","Raises party's
+defense and
+magic power",14705
+"火炎系魔法を
+無効にする
+シールドを張る","Puts up a shield
+that nullifies
+Fire magic",14706
+"氷結系魔法を
+無効にする
+シールドを張る","Puts up a shield
+that nullifies
+Ice magic",14707
+"術者と違う属性の
+敵に現ＨＰの１／８の
+ダメージを与える","Foes of another
+alignment lose an
+eighth of their HP",14708
+"敵のＨＰを吸収して
+自分のＨＰにする","Drains a foe's HP
+to heal your own",14709
+エナジードレイン攻撃[SP]男のレベルを１下げる,"Energy Drain: lowers
+a man's level by 1",14710
+タルンダ＋ラクンダ＋スクンダの効果,"Tarunda, Rakunda
+and Sukunda in one",14711
+速さが低いキャラをＰＡＬＹＺＥにする,"Inflicts PALYZE on
+those with low Speed",14712
+魔力が低いキャラをＤＥＡＤにする,"Inflicts DEAD on
+those with low Magic",14713
+敵１体に噛みつく,Bites 1 foe,14714
+"敵１体に噛みつき
+ＰＯＩＳＯＮ状態にする","Bites 1 foe and
+inflicts POISON",14715
+"敵１体に噛みつき
+ＰＡＬＹＺＥ状態にする","Bites 1 foe and
+inflicts PALYZE",14716
+"敵１体に噛みつき
+ＳＴＯＮＥ状態にする","Bites 1 foe and
+inflicts STONE",14717
+"敵１体に噛みつき
+ＣＨＡＲＭ状態にする","Bites 1 foe and
+inflicts CHARM",14718
+敵２体を引っかく,Scratches 2 foes,14719
+"敵２体を引っかき
+ＰＯＩＳＯＮ状態にする","Scratches 2 foes,
+inflicts POISON",14720
+"敵２体を引っかき
+ＰＡＬＹＺＥ状態にする","Scratches 2 foes,
+inflicts PALYZE",14721
+"敵１体に毒針を放って
+ＰＯＩＳＯＮ状態にする","Stings 1 foe,
+inflicts POISON",14722
+"敵数体に
+麻痺針を放って
+ＰＡＬＹＺＥ状態にする","Fires paralyzing
+needles at several
+foes: PALYZE",14723
+"敵１体に巻きつき
+ＢＩＮＤ状態にする","Coils around 1 foe,
+inflicts BIND",14724
+"敵全体を攻撃し
+ＦＲＥＥＺＥ状態にする","Hits all foes,
+inflicts FREEZE",14725
+"敵全体を攻撃し
+ＳＨＯＣＫの状態にする","Hits all foes,
+inflicts SHOCK",14726
+"敵全体に
+ダメージを与える","Damages
+all foes",14727
+"敵数体に
+ダメージを与える","Damages
+several foes",14728
+"敵に突進して
+ダメージを与える","Charges a foe
+for damage",14729
+敵１体を押しつぶす,Crushes 1 foe,14731
+"敵１体を攻撃し
+ＰＯＩＳＯＮ状態にする","Hits 1 foe,
+inflicts POISON",14733
+"敵１体を殴り
+ダメージを与える","Punches 1 foe
+for damage",14734
+"敵１体を殴り
+ダメージを与える
+殴るの強化版","Punches 1 foe
+for damage
+Stronger punch",14735
+"敵数体を殴り
+ダメージを与える","Punches several
+foes for damage",14736
+"敵全体を
+拳で攻撃する","Fist attack on
+all foes",14737
+"敵１体を蹴り
+ダメージを与える","Kicks 1 foe
+for damage",14738
+"敵１体を蹴り
+ダメージを与える
+蹴りの強化版","Kicks 1 foe
+for damage
+Stronger kick",14739
+"敵数体を蹴り
+ダメージを与える","Kicks several
+foes for damage",14740
+"敵１体を
+銃で攻撃する","Shoots
+1 foe",14741
+"敵数体を
+銃で攻撃する","Shoots
+several foes",14742
+"敵全体を
+銃で攻撃する","Shoots
+all foes",14743
+"敵１体の
+足下をすくう様に
+斬りつける","Slashes 1 foe
+low, sweeping
+the legs",14744
+"敵数体を空間と
+共に切り裂く","Rends several foes
+along with space",14745
+"敵数体を
+回転しながら
+斬りつけなぎ払う","Spins and slashes
+through several
+foes",14746
+"敵１体を両手で
+挟むように殴りつける","Punches 1 foe from
+both sides at once",14747
+"敵数体に拳を
+振り下ろすように
+殴りつけて攻撃","Hammers several
+foes with downward
+fist blows",14748
+"敵２体を
+稲妻のごとく
+直上より蹴りつける","Kicks 2 foes from
+directly above,
+like lightning",14749
+"敵数体を
+水平方向より
+回転しながら
+蹴りぬく攻撃","Spinning kicks
+that sweep across
+several foes",14750
+"敵数体を
+剣技で攻撃する","Sword attack on
+several foes",14751
+"敵数体を
+剣圧の衝撃波に
+より攻撃する","Hits several foes
+with a sword
+shockwave",14752
+"敵１体を攻撃
+その剣圧で剣が
+獣の如く轟き叫ぶ","Strikes 1 foe as
+the blade roars
+like a beast",14753
+"敵１体の
+急所一点を貫く
+剣技最強攻撃","Pierces 1 foe's
+vital point: the
+ultimate sword art",14754
+敵全体を攻撃しＢＩＮＤ状態にする,"Hits all foes and
+inflicts BIND",14755
+敵全体を攻撃しＰＯＩＳＯＮ状態にする,"Hits all foes and
+inflicts POISON",14756
+敵数体を押しつぶす,Crushes several foes,14757
+突風でダメージを与えＰＡＬＹＺＥにする,"A damaging gust
+that inflicts PALYZE",14758
+ダミー,Dummy,14759
+術者ＬＯＳＴで戦闘を強制的に終了させる,"The caster is LOST
+and the battle ends",14761
+"敵に与えた
+ダメージの１／２の
+ＨＰが回復する","Heals HP equal to
+half the damage
+dealt",14762
+術者のＨＰが使用ＨＰの３倍回復する,"Caster heals 3 times
+the HP spent",14763
+体力が低いキャラをＤＥＡＤにする,"Inflicts DEAD on
+those with low
+Vitality",14764
+敵にダメージを与えＭＰも減らす,"Damages foes and
+drains their MP",14765
+戦闘参加中の仲魔全体をＰＡＮＩＣにする,"Inflicts PANIC on
+all allies in battle",14766
+神霊,Godly,14770
+大天使,Herald,14771
+天津神,Amatsu,14772
+霊鳥,Avian,14773
+女神,Megami,14774
+魔神,Deity,14775
+神獣,Avatar,14776
+聖獣,Holy,14777
+精霊,Element,14778
+破壊神,Fury,14779
+龍神,Dragon,14780
+地母神,Lady,14781
+国津神,Kunitsu,14782
+天使,Divine,14783
+妖鳥,Raptor,14784
+メシアン,Messian,14785
+龍王,Snake,14786
+妖魔,Yoma,14787
+魔獣,Beast,14788
+夜魔,Night,14789
+地霊,Jirae,14790
+妖精,Fairy,14791
+デモノイド,Demonoid,14792
+堕天使,Fallen,14793
+妖鬼,Brute,14794
+鬼女,Femme,14795
+ガイアーズ,Gaean,14796
+邪神,Vile,14797
+凶鳥,Omen,14798
+マシン,Machine,14799
+ワクチン,Vaccine,14800
+邪鬼,Jaki,14801
+妖獣,Wilder,14802
+妖樹,Tree,14803
+屍鬼,Undead,14804
+魔王,Tyrant,14805
+邪龍,Drake,14806
+幽鬼,Haunt,14807
+悪霊,Spirit,14808
+外道,Foul,14809
+ウィルス,Virus,14810
+教師,Teacher,14811
+改造教師,Cyborg,14812
+魔人,Fiend,14813
+犬,Dog,14814
+妖虫,Insect,14815

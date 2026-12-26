@@ -51,11 +51,21 @@ font (`en_font.py`, `build_font.py`), insertion and disc rebuild (`insert_script
 captions (`movie_captions.py`, `str_video.py`) and checks (`check_translation.py`, `verify_build.py`).
 `smt_if_ps1.tbl` is the game's character table.
 
-They expect the original disc in `Shin Megami Tensei If... (Japan) (v1.1)/` and its files extracted to
-`extracted/`. The translation files are not in this repository, because they are keyed by the original
-Japanese lines; the scripts are published as a reference for how the game stores its text and how the
-patch is made.
+`translations/` holds the translation itself (CSV files: Japanese line, English line), the glossary and
+style guide (`GLOSSARY.md`).
+
+To rebuild the patched disc, put the original disc in `Shin Megami Tensei If... (Japan) (v1.1)/` and its
+files in `extracted/` (`SLPM_871.53`, `FILEPOS.DAT` and the `D/` folder), then:
+
+```
+mkdir -p extracted_text build
+python3 tools/extract_script.py
+python3 tools/insert_script.py translations "build/SMT if (full).bin"
+python3 tools/verify_build.py "build/SMT if (full).bin"
+```
+
+Python 3 with NumPy and Pillow, and `ffmpeg` for the movie captions (which take several minutes the first time).
 
 ## Disclaimer
 
-This is an unofficial fan translation. *Shin Megami Tensei if...* is © ATLUS. This repository and the patch contain no game data; you need your own copy of the game.
+This is an unofficial fan translation. *Shin Megami Tensei if...* is © ATLUS. The patch contains no game data, and this repository holds no game files: the translation files quote the original Japanese lines next to their English. You need your own copy of the game.

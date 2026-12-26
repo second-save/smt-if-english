@@ -1,0 +1,320 @@
+jp_text,en_text,id
+アイテムが一杯で買えません[WAIT],Your items are full. Can't buy.[WAIT],15223
+アイテムが一杯で持てません[WAIT],Your items are full. Can't carry.[WAIT],15224
+武器屋：いらっしゃい,Weaponsmith: Welcome!,15225
+何をお買い上げで？,What'll you buy?,15226
+"買取れる物がないねえ
+何か品物を持って来て下さいよ[WAIT]","Nothing I can buy.
+Bring me some goods, eh?[WAIT]",15227
+何か売って頂けるんで？,Got something to sell?,15228
+＞どの品の説明を聞く？,＞Hear about which item?,15229
+これは…[SP][FF57][WAIT],This is... [FF57][WAIT],15230
+毎度あり、またどうぞ[WAIT],"Thanks, come again![WAIT]",15231
+お買い上げは以上で？,Is that all you're buying?,15232
+売って下さるのは以上で？,Is that all you're selling?,15233
+なんだ何も買わないのか[WAIT],"What, not buying anything?[WAIT]",15234
+なんだ何も売らないのか[WAIT],"What, not selling anything?[WAIT]",15235
+防具屋：あーら、いらっしゃい,"Armorer: Ooh, welcome, dear!",15236
+何をお買い上げかしらぁ？,"What'll it be, hmm?",15237
+"買取れる品物がないわねぇ
+品物を持ってきてねぇ[WAIT]","Nothing I can buy, hon.
+Bring me some goods, OK?[WAIT]",15238
+何を売ってくれるのかしらぁ？,"What will you sell me, hmm?",15239
+ありがと[SP]またいらしてねぇ[WAIT],"Thanks, darling. Come again![WAIT]",15240
+買ってくれるのはそれだけぇ？,Is that all you're buying?,15241
+売ってくれるのはそれだけぇ？,Is that all you're selling?,15242
+なんだ何も買わないのぉ[WAIT],"Aww, not buying anything?[WAIT]",15243
+なんだ何も売らないのぉ[WAIT],"Aww, not selling anything?[WAIT]",15244
+よろず屋：あんた客かい,Shopkeep: You buyin'?,15245
+何を買うんだい？,What'll you buy?,15246
+"買取れる品物がない
+品物を持ってこい[WAIT]","Nothing to buy here.
+Bring me some goods.[WAIT]",15247
+何を売ってくれるんだい？,What're you selling?,15248
+毎度どうも[WAIT],Much obliged.[WAIT],15249
+買うのはそれでいいのか？,That all you're buying?,15250
+売るのはそれでいいのか？,That all you're selling?,15251
+けんきゅう員：我々の開発品をごらん下さい,"Researcher: Behold our
+new products.",15254
+何をおゆずりしましょう？,What may I offer you?,15255
+"買取れる品物がありません
+品物をお持ち下さい[WAIT]","We can't buy anything.
+Please bring goods.[WAIT]",15256
+何を売っていただけますか？,What will you sell to us?,15257
+ありがとうございました[WAIT],Thank you very much.[WAIT],15258
+それでよろしいですか？,Is that everything?,15259
+売るのはそれでよろしいですか？,Is that all you'll sell?,15260
+何も買わないのですか[WAIT],You won't buy anything?[WAIT],15261
+何も売らないですのか[WAIT],You won't sell anything?[WAIT],15262
+防具屋：いらっしゃい,Armorer: Welcome.,15263
+どれを買う？,Buying which?,15264
+"買取れる物がない
+品物を持って来い[WAIT]","Nothing to buy.
+Bring me goods.[WAIT]",15265
+何を売る？,Selling what?,15266
+どうもありがとう[WAIT],Thank you.[WAIT],15267
+買うのはそれでよいか？,Buying that?,15268
+売るのはそれでよいか？,Selling that?,15269
+アヌーン：あ、いらっしゃいませ,"Annun: Oh, w-welcome!",15272
+な、何をお買い上げですか？,Wh-what will you buy?,15273
+"買取れる品物がないです
+品物を持って来て下さい[WAIT]","Th-there's nothing to buy.
+Please bring goods.[WAIT]",15274
+な、何を売っていただけますか？,Wh-what will you sell?,15275
+あ、ありがとうございました[WAIT],Th-thank you very much![WAIT],15276
+か、買うのはこれで全部ですか？,I-is that all you're buying?,15277
+う、売るのはこれで全部ですか？,I-is that all you're selling?,15278
+な、何も買わないのですね[WAIT],Y-you're not buying anything?[WAIT],15279
+な、何も売らないのですね[WAIT],Y-you're not selling anything?[WAIT],15280
+武器屋：ワザモノが揃ってますよ,Weaponsmith: Finest blades!,15281
+どれを買いますか？,Which will you buy?,15282
+どれを売ってくれるのですか？,Which will you sell me?,15284
+ありがとうございました[SP]またどうぞ[WAIT],Thank you. Please come again.[WAIT],15285
+買うのはそれだけですか？,Is that all you're buying?,15286
+売るのはそれだけですか？,Is that all you're selling?,15287
+何も買わないのですね[WAIT],"Not buying anything, then?[WAIT]",15288
+何も売らないのですね[WAIT],"Not selling anything, then?[WAIT]",15289
+防具屋：どんな攻撃も防ぎますです,"Armorer: Blocks any attack, yes.",15290
+どれを買い上げです？,"Which one buying, yes?",15291
+"買取れる品物がありませんです
+品物をお持ち下さい[WAIT]","Nothing to buy, it is, yes.
+Please bring goods, yes.[WAIT]",15292
+何を売っていただけますですか？,"What you sell, yes?",15293
+ありがとうございますです[WAIT],"Thank you, yes, thank you.[WAIT]",15294
+以上でよろしいですか？,"That is all, yes?",15295
+武器屋：いい武器あるよ,Weaponsmith: Great weapons!,15299
+どれもいい武器だよ,All good weapons.,15300
+"こっちで買取れる物は無いな
+いい物持って来てくれよ[WAIT]","Nothin' here I can buy.
+Bring me something good.[WAIT]",15301
+何か売ってくれるのかい？,Selling me something?,15302
+ありがとうよ[SP]またな[WAIT],Thanks. See ya![WAIT],15303
+防具屋：丈夫な防具はいかが？,Armorer: Sturdy armor?,15308
+何を買うんか？,What'll ye buy?,15309
+"お前さんの持ち物は買取れん
+もっとまともな物持ってこい[WAIT]","Can't buy yer stuff.
+Bring somethin' decent.[WAIT]",15310
+何を売るんか？,What'll ye sell?,15311
+毎度あり[WAIT],Much obliged.[WAIT],15312
+で、買うのはよろしいか？,"So, buyin' that?",15313
+で、売るのはよろしいか？,"So, sellin' that?",15314
+何も買わんのか[WAIT],Not buyin' anythin'?[WAIT],15315
+何も売らんのか[WAIT],Not sellin' anythin'?[WAIT],15316
+よろず屋：いらはい[SP]いらはい,"Shopkeep: Step up, step up!",15317
+ささ、何をお買いでしょ？,"C'mon, what're ya buyin'?",15318
+"買える物をお持ちでないねぇ
+すまねぇな[WAIT]","Ya got nothin' I can buy.
+Sorry 'bout that.[WAIT]",15319
+何をお売りでしょ？,What're ya sellin'?,15320
+ありあとあしたー[WAIT],Thankyaverymuch![WAIT],15321
+買うのそんだけ？,Buyin' that?,15322
+売るのそんだけ？,Sellin' that?,15323
+なんだ何も買わないの[WAIT],"What, ya ain't buyin'?[WAIT]",15324
+なんだ何も売らないの[WAIT],"What, ya ain't sellin'?[WAIT]",15325
+神の御力が得られる品々です,Goods of divine power.,15326
+どれにしますか？,Which one?,15327
+残念ながら、買取り出来ません[WAIT],I'm afraid I cannot buy that.[WAIT],15328
+何を売って下さるのでしょう？,What will you sell me?,15329
+入り用でしたら、いつでもどうぞ[WAIT],Come whenever you have need.[WAIT],15330
+買う物はそれだけですか？,Is that all you'll buy?,15331
+売る物はそれだけですか？,Is that all you'll sell?,15332
+カオス・パワーが込められた物だ,These hold the power of Chaos.,15335
+どれにするのだ？,Which will it be?,15336
+買える物を持って無いではないか[WAIT],You have nothing I would buy.[WAIT],15337
+何を売るのだ？,What do you sell?,15338
+欲しくなったら、いつでも来い[WAIT],Come back when you want more.[WAIT],15339
+買うのはそれだけか？,Is that all you buy?,15340
+売るのはそれだけか？,Is that all you sell?,15341
+いろんなアイテム売ってるよーん,I sell all kinds of items-ooh!,15344
+どれにするのかなー？,Which one'll it be-ee?,15345
+買える物が無いよーん[WAIT],Nothing to buy-ooh![WAIT],15346
+何を売ってくれるのかなー？,What'll you sell me-ee?,15347
+いつでも売ってあげるよーん[WAIT],I'll sell to you anytime-ooh![WAIT],15348
+買う物はそれでＯＫ？,"Buying that, OK?",15349
+売る物はそれでＯＫ？,"Selling that, OK?",15350
+何も買わんのねー[WAIT],"Not buying, huh-uh?[WAIT]",15351
+何も売らんのねー[WAIT],"Not selling, huh-uh?[WAIT]",15352
+アイテムも売ってまーす,We sell items toooo!,15353
+どれにしますかー？,Which oooone?,15354
+買うのはそれでいいですかー？,"Buying that, okaaay?",15355
+買えるものがありませーん,Nothing you can buuuy.,15356
+回復の時にはアイテムもどうぞー[WAIT],Items help with healing toooo![WAIT],15357
+何を売ってくれますかー？,What will you sell meee?,15358
+売るのはそれでいいですかー？,"Selling that, okaaay?",15359
+何も買わないのねー[WAIT],Not buying anythiiing?[WAIT],15360
+何も売らないのねー[WAIT],Not selling anythiiing?[WAIT],15361
+"ＭＡＧディーラー：明るい悪魔計画を
+サポートする皆様のＭＡＧ屋で
+ございます[WAIT]","MAG Dealer: Backing your bright
+demon plans, we're everyone's
+MAG shop![WAIT]",15362
+[PAGE]いかがいたしましょうか？,[PAGE]How may I help you?,15363
+£が足りませんよ[WAIT],You haven't enough Macca.[WAIT],15369
+"[PAGE]皆様にＭＡＧをお分けするのが
+私の商いでございます
+£とＭＡＧを交換致します[WAIT][PAGE]交換レートの方ですが
+１ＭＡＧあたり£１０となっております[WAIT][PAGE]交換の方は£１０００００コース・
+£１００００コース・£１０００コース
+３コースがございます[WAIT]","[PAGE]My trade is sharing MAG with
+one and all. I exchange Macca
+for MAG.[WAIT][PAGE]As for the rate, it is
+10 Macca per 1 MAG.[WAIT][PAGE]We offer three courses: the
+100,000, 10,000 and
+1,000 Macca courses.[WAIT]",15370
+ラグ：いらっしゃい、よく来たねぇ,"Rag: Welcome, glad you came!",15372
+用は何かな？,What do you need?,15373
+宝石探しは満月に限るね[WAIT],"Full moons are best for
+jewel hunting.[WAIT]",15374
+アァそう、じゃ、どの宝石と換えるの？,"Oh? Which jewel, then?",15375
+宝石を持って来なきゃダメじゃない[WAIT],No good unless you bring a jewel.[WAIT],15376
+"じゃぁ”[FF1B]”と
+換えるよ、いい？","Then I'll trade it for
+""[FF1B]"", OK?",15377
+[FF1B]かぁ[WAIT],"[FF1B], huh?[WAIT]",15378
+２つ目の宝石を出してよ？,Show me the 2nd jewel.,15379
+"じゃぁ”[FF18]”と
+換えるね、いい？","Then I'll trade them for
+""[FF18]"", OK?",15380
+お仲魔が一杯だねぇ[WAIT],Your allies are full.[WAIT],15381
+同じ仲魔がおるようだねぇ[WAIT],Looks like you have that ally.[WAIT],15382
+宝石がなきゃ話しにならないねぇ[WAIT],"No jewels, no deal.[WAIT]",15383
+鑑定屋：いらっしゃい[WAIT],Appraiser: Welcome.[WAIT],15384
+何を鑑定する？,Appraise what?,15385
+また来てくれよ！[WAIT],Come again![WAIT],15386
+"ここではアイテムの鑑定ではなく
+メモリーカードの鑑定、すなわち
+セーブデータの鑑定をやるんだ[WAIT][PAGE]何のセーブデータかは詳しくは言えないが
+ま、しいて言うならＡＴＬＵＳってところが出した
+一部のゲームのセーブデータを鑑定するって
+事くらいかな[WAIT][PAGE]鑑定したセーブデータによって、おまえらに
+いろんなプレゼントをくれてやるよ[WAIT][PAGE]ちなみにこのゲームのデータはいらないぞ
+珍しくも何ともないからな
+ま、頑張って探してきてくれよ[WAIT]","I don't appraise items here. I
+appraise memory cards, meaning
+save data.[WAIT][PAGE]Can't say exactly whose saves,
+but let's just say it's saves
+from certain ATLUS games.[WAIT][PAGE]Depending on the save data, I'll
+give you all sorts of presents.[WAIT][PAGE]And I don't want this game's data.
+Nothing rare about that.
+Go on, find me some good ones.[WAIT]",15387
+£が足りない[WAIT]鑑定できないよ[WAIT],"Not enough Macca.[WAIT] Can't
+appraise.[WAIT]",15388
+鑑定できるものはないようだ[WAIT],Nothing here I can appraise.[WAIT],15389
+"どっちのメモリーカード差込口を
+鑑定しますか？[FF72]","Which memory card slot
+shall I appraise?[FF72]",15390
+"メモリーカードが差されていません
+差込口[FF71]に正しく接続してください[WAIT]","No memory card is inserted.
+Put it in slot [FF71] properly.[WAIT]",15392
+"メモリーカードが正常に認識されません
+差込口[FF71]にメモリーカードが
+正しく差し込まれているかご確認下さい[WAIT]","The memory card can't be read.
+Check that the memory card is
+in slot [FF71] correctly.[WAIT]",15393
+メモリーカードがフォーマットされていません[WAIT],The memory card is not formatted.[WAIT],15394
+もう持てないようだな[WAIT],"Can't carry more, eh?[WAIT]",15395
+パートナーがいないようだ[WAIT],Looks like you have no partner.[WAIT],15396
+一番古い魔法が消えちゃうけどいい？[WAIT],"Your oldest spell will be lost.
+OK?[WAIT]",15397
+じゃ消えたからよろしく[WAIT],"OK, it's gone. Take care.[WAIT]",15398
+じゃまたね[WAIT],See ya.[WAIT],15399
+既に同じ魔法を覚えてますよ[WAIT],You already know that spell.[WAIT],15400
+"まだ、あるかな．．．．．．．．．．．．．．．
+．．．．．．．．．．．．．．．．．．．．．．
+．．．．．．．[WAIT]","Anything else in here...
+......................
+.......[WAIT]",15401
+"真・女神転生が有るな
+[FF04]と[FF05]の
+全アビリティを＋２してやるよ[WAIT]","Shin Megami Tensei, eh?
+All of [FF04] and [FF05]'s
+abilities go up 2.[WAIT]",15402
+"真・女神転生２が有るな
+全仲魔の全アビリティを＋１してやるよ[WAIT]","Shin Megami Tensei II, eh?
+All abilities of all your
+allies go up 1.[WAIT]",15403
+"レブスを持っているのか！
+なかなか目のつけ所は悪くない
+パーティー全員の知力を＋５してやるよ[WAIT]","You've got Rebus! You've got
+a good eye. Whole party's
+Intelligence goes up 5.[WAIT]",15404
+"峠ＭＡＸか？
+[FF04]の速さを＋５してやるよ[WAIT]","Touge MAX, huh?
+[FF04]'s Agility goes up 5.[WAIT]",15405
+"峠ＭＡＸ２か？
+[FF05]の速さを＋５してやるよ[WAIT]","Touge MAX 2, huh?
+[FF05]'s Agility goes up 5.[WAIT]",15406
+"ソウルハッカーズか、なるほどこりゃいい
+[FF04]と[FF05]の
+体力アビリティを＋３と
+全仲魔のＨＰを２５％アップしてやるよ[WAIT]","Soul Hackers! Now that's nice.
+[FF04] and [FF05]'s
+Vitality goes up 3, and all
+allies' HP goes up 25 percent.[WAIT]",15407
+"なるほど、ペルソナか
+[FF05]にサバトマを習得させてやるよ[WAIT]","I see, Persona.
+[FF05] learns Sabbatma.[WAIT]",15408
+"ほほう、ペルソナ２罪か
+[FF05]にネクロマを習得させてやるよ[WAIT]","Oho, Persona 2: Innocent Sin.
+[FF05] learns Necroma.[WAIT]",15409
+"おおっ、ペルソナ２罰を持っているのか
+[FF05]にリカームドラを習得させてやるよ[WAIT]","Whoa, Persona 2: Eternal
+Punishment! [FF05] learns
+Recarmdra.[WAIT]",15410
+"サウザンドアームズねえ…
+[FF05]にタルカジャを習得させてやるよ[WAIT]","Thousand Arms, eh...
+[FF05] learns Tarukaja.[WAIT]",15411
+"グローランサー？[SP]まあいい
+[FF05]にマカカジャを習得させてやるよ[WAIT]","Growlanser? Well, fine.
+[FF05] learns Makakaja.[WAIT]",15412
+"ア、アイシアだって？
+[FF05]にスクカジャを習得させてやるよ[WAIT]","E-Eithea, you say?
+[FF05] learns Sukukaja.[WAIT]",15413
+"おいおい、スノポケラーだって？
+こいつはスゲえや！
+これを持っているヤツは初めてだ！
+大事にするこった[WAIT][PAGE]特別だ、あんたにはソーマを１０個やるよ[WAIT]","Whoa, Snopokeler?! Now that's
+something! You're the first
+I've seen with it! Treasure it.[WAIT][PAGE]Special deal: 10 Somas for you.[WAIT]",15414
+"デビルチルドレンか、悪くないねえ
+あんたにはドクロの弾丸を１０個やるよ
+危険な代物だ、よく考えて使うこった[WAIT]","Devil Children, not bad.
+Here, 10 Skull Bullets. Nasty
+stuff, so use 'em wisely.[WAIT]",15415
+[PAGE]どなたも回復しないのですねー[WAIT],"[PAGE]Nobody needs healing, theeen?[WAIT]",15416
+[PAGE]だれも回復しないのだな[WAIT],[PAGE]So no one is to be healed.[WAIT],15417
+[PAGE]回復エルフ：こちら回復の泉でーす,"[PAGE]Healing Elf: Healing
+spriiing here!",15418
+[PAGE]何をお望みかな？,[PAGE]What is it ye wish?,15419
+効能は回復・復活・解呪などでーす[WAIT],"We heal, revive, uncurse
+and moooore![WAIT]",15420
+効能は回復・復活・解呪などじゃ[WAIT],"I heal, revive, uncurse
+and such.[WAIT]",15421
+[PAGE]何をしますかー？,[PAGE]What would you liiike?,15422
+[PAGE]皆さん元気でーす[WAIT],[PAGE]Everyone's feeling fiiine![WAIT],15424
+[PAGE]みんな元気じゃぞい[WAIT],[PAGE]Everyone's hale and hearty.[WAIT],15425
+[PAGE]皆さん生きてまーす[WAIT],[PAGE]Everyone's aliiive![WAIT],15426
+[PAGE]みんな生きとるぞい[WAIT],"[PAGE]Everyone's alive, they are.[WAIT]",15427
+[PAGE]またいらしてくださいねー[WAIT],[PAGE]Please come agaiiin![WAIT],15428
+[PAGE]どなたも呪われていませーん[WAIT],[PAGE]Nobody's cursed at aaall![WAIT],15430
+[PAGE]誰も呪われとらんぞい[WAIT],[PAGE]Nobody here's cursed.[WAIT],15431
+誰がお入りですかー？,Who's going iiin?,15432
+誰にするのだ？,Who shall it be?,15433
+精霊と交換,Get Element,15439
+ステータスの治療,Cure status,15441
+交換品[FF00][SP],Trade item[FF00] ,15446
+交換精霊[FF00][SP],Element[FF00] ,15447
+治療費[FF00][SP],Fee[FF00] ,15448
+鑑定[FF00][SP],Appraise[FF00] ,15449
+説明[FF00][SP],Info[FF00] ,15450
+装備できないけどいいかね？,You can't equip this. OK?,15451
+"[FF1B]は
+£[FF71]になるけど
+いいかね？","[FF1B]
+comes to £[FF71].
+That OK?",15452
+すぐに装備するかね？,Equip it right away?,15453
+いくつにするんだ？,How many?,15454
+"鑑定屋：もう店はたたんじまったよ
+帰ってくれないか[WAIT]","Appraiser: I've closed up shop.
+Please go home.[WAIT]",15455

@@ -1,0 +1,193 @@
+jp_text,en_text
+"声：……起きろ！[WAIT][PAGE][FF04]……
+[FF04]君……
+……もう放課後だよ[WAIT]","Voice: ...Wake up![WAIT][PAGE][FF04]...
+Hey, [FF04]...
+...School's already out.[WAIT]"
+"[PAGE]男子生徒：……よく寝てたねえ
+僕は最近変な恐い夢を見るせいか
+ぐっすり眠れないよ[WAIT][PAGE]じゃあ、僕は帰るよ[WAIT]","[PAGE]Male student: ...You were out cold.
+I keep having weird, scary dreams
+lately, so I can't sleep well.[WAIT][PAGE]Well, I'm heading home.[WAIT]"
+"声：……ねえ、いつまで寝てるの[WAIT][PAGE][FF04]……[FF04]
+……もう放課後だよ[WAIT]","Voice: ...Hey, how long are you
+going to sleep?[WAIT][PAGE][FF04]...[FF04]
+...School's already out.[WAIT]"
+"[PAGE]女子生徒：……よく寝てたわね
+私、最近変な恐い夢を見るせいか
+よく眠れないのよ、うらやましいわ[WAIT][PAGE]先に帰るわ、じゃあね[WAIT]","[PAGE]Female student: ...You sure slept.
+I keep having weird, scary dreams
+lately. I can't sleep. I envy you.[WAIT][PAGE]I'm going home. See you![WAIT]"
+"[PAGE]＞放課後の教室
+残っている生徒は少ない……[WAIT]","[PAGE]＞The classroom after school.
+Only a few students remain...[WAIT]"
+[PAGE]男子生徒の声：な、何だ！[WAIT][PAGE]女子生徒の声：きゃーっ！！[WAIT],[PAGE]Boy's voice: Wh-what was that?![WAIT][PAGE]Girl's voice: Eeeek!![WAIT]
+[PAGE]男子生徒：早く逃げよう！[WAIT],[PAGE]Male student: We have to get out![WAIT]
+"[PAGE]女子生徒：きゃーっ！何！何！
+何があったの！？[WAIT]","[PAGE]Female student: Eek! What?! What?!
+What happened?![WAIT]"
+"[PAGE]男子生徒：外の様子がおかしい！
+夜じゃないのに真っ暗だ！[WAIT]","[PAGE]Male student: Something's wrong
+outside! It's pitch black,
+but it isn't even night![WAIT]"
+[PAGE]女子生徒：ど[SP]ど[SP]ど[SP]どうしよう！！[WAIT],"[PAGE]Female student: Wh-wh-wh-
+what do we do?![WAIT]"
+[PAGE]＞２−Ｄの教室内はパニック状態だ[WAIT],[PAGE]＞Class 2-D is in a panic.[WAIT]
+"[PAGE]女の声：[FF04]！
+教室にいたのね！[WAIT]","[PAGE]Girl's voice: [FF04]!
+So you were in the classroom![WAIT]"
+"[PAGE]＞同じクラスの白川[SP]由美が
+いきなり話し掛けてきた[WAIT][PAGE]ユミ：あんたを探してたのよ
+話があるの[FF04][WAIT][PAGE]聞いて……あたし達みんな
+学校に閉じ込められたのよ[WAIT][PAGE]外の様子もおかしくって
+まるで学校全体が
+別世界に飛ばされたみたいよ[WAIT][PAGE]あたしイヤな予感がするの
+このままじゃ無事に済まない……
+いや、それどころじゃない[WAIT][PAGE]","[PAGE]＞Your classmate Yumi Shirakawa
+suddenly speaks to you.[WAIT][PAGE]Yumi: I was looking for you.
+We need to talk, [FF04].[WAIT][PAGE]Listen... All of us are
+trapped inside the school.[WAIT][PAGE]Things look weird outside, too.
+It's like the whole school got
+thrown into another world.[WAIT][PAGE]I've got a bad feeling about this.
+If this keeps up, we won't be okay...
+No, it's worse than that.[WAIT][PAGE]"
+"何とかしなきゃ
+このままじゃ[SP]みんな助からない…
+そんな気がするのよ[WAIT][PAGE]お願い！[SP]あたしに手を貸して！
+学校を…みんなを助けるために…[WAIT][PAGE][FF04]
+あたしと一緒に来て[WAIT][PAGE]＞ユミ","We have to do something, or
+nobody's going to make it out.
+I just know it.[WAIT][PAGE]Please!
+Lend me a hand!
+For the school... for everyone...[WAIT][PAGE][FF04],
+come with me.[WAIT][PAGE]＞Team up with Yumi"
+と行動を共にしますか？,?
+[PAGE]ユミ,[PAGE]Yumi
+が仲間になった[WAIT], joined you![WAIT]
+"[PAGE]ユミ：ありがとう、すぐ行こ
+急がないと……[WAIT]","[PAGE]Yumi: Thanks! Let's go right now.
+We have to hurry...[WAIT]"
+"[PAGE]ユミ：そうよね……いきなり言われても
+決めらんないわよね[WAIT][PAGE]今どうなってるか
+校舎の中見てきなよ
+でも、時間はあんまり無いよ[WAIT]","[PAGE]Yumi: Right... I guess you can't
+decide just like that.[WAIT][PAGE]Go look around the school
+and see what's going on.
+But we don't have much time.[WAIT]"
+"ノヴァ：私は電脳占い師
+私の電脳空間へようこそ[WAIT][PAGE]あなたも占ってほしいのですね？
+それでは……[WAIT]","Nova: I am a cyber-seer.
+Welcome to my cyberspace.[WAIT][PAGE]You wish to have your fortune
+told as well? Then...[WAIT]"
+[PAGE]あなたの性別を教えてください[WAIT],[PAGE]Please tell me your gender.[WAIT]
+[PAGE]性別は？,[PAGE]Your gender?
+[PAGE]あなたの名前を教えてください[WAIT],[PAGE]Please tell me your name.[WAIT]
+"[PAGE]あなたの名前は
+[FF04]ですね？","[PAGE]Your name is
+[FF04], correct?"
+その名前ではないですね[WAIT]ふざけないでください[WAIT],"Wrong name.[WAIT]
+No jokes.[WAIT]"
+"[PAGE]ではこれから私の質問に
+お答え下さい[WAIT]","[PAGE]Now, please answer
+my questions.[WAIT]"
+[PAGE]Ｑ．ＴＶゲームは好きですか？,[PAGE]Q. Do you like video games?
+[PAGE]Ｑ．部活動で所属している部は？,[PAGE]Q. Which club are you in?
+[PAGE]Ｑ．宿題はきちんとやりますか？,[PAGE]Q. Do you do your homework?
+[PAGE]Ｑ．忘れ物はしますか？,[PAGE]Q. Do you forget things?
+[PAGE]Ｑ．好きな科目は何ですか？,[PAGE]Q. What's your favorite subject?
+[PAGE]Ｑ．好きなスポーツは何ですか？,[PAGE]Q. What's your favorite sport?
+[PAGE]Ｑ．ケータイを持っていますか？,[PAGE]Q. Do you have a cell phone?
+[PAGE]Ｑ．休日の過ごし方は？,[PAGE]Q. How do you spend days off?
+[PAGE]Ｑ．何人で居るのが好きですか？,"[PAGE]Q. How many people do you like around?"
+[PAGE]Ｑ．１万円入りのサイフを拾いました[WAIT][PAGE]どうしますか？,"[PAGE]Q. You find a wallet with 10000 yen.[WAIT][PAGE]What do you do?"
+[PAGE]Ｑ．どんなパンツを穿いていますか？,"[PAGE]Q. What underwear do you wear?"
+[PAGE]Ｑ．どんなパンティーを穿いていますか？,"[PAGE]Q. What panties do you wear?"
+"あなたはとても幸運な人です
+能力は人より劣っていますが
+それを補うほどの幸運ぶりです[WAIT]","You are a very lucky person.
+Your abilities fall short of others,
+but your luck more than makes up for it.[WAIT]"
+"[PAGE]幸運の上にあぐらをかくことなく
+劣った能力を伸ばすための
+努力をしてください[WAIT]","[PAGE]Do not rest on your luck.
+Work hard to improve
+your weaker abilities.[WAIT]"
+"[PAGE]所詮運だけで渡って行けるほど
+世の中は甘くありません
+気をつけましょう[WAIT]","[PAGE]The world is not so kind that
+luck alone will see you through.
+Be careful.[WAIT]"
+"[PAGE]あなたは人よりも強い力を持っています
+腕力ばかりでなく精神的にも強く
+少々のことでは傷つくことはありません[WAIT]","[PAGE]You are stronger than most.
+Not just in body, but in spirit.
+little things cannot hurt you.[WAIT]"
+"[PAGE]強い力を生かし何事にも悩まず
+常に前向きに進んでいくと
+よいでしょう[WAIT]","[PAGE]Use your strength, do not fret,
+and keep moving forward,
+and all will be well.[WAIT]"
+"[PAGE]ただし強引に進めてばかりでは
+失敗もあります
+気をつけましょう[WAIT]","[PAGE]But if you only ever push ahead,
+you will sometimes fail.
+Be careful.[WAIT]"
+"[PAGE]あなたは人より素早いのが長所です
+身体的な動きばかりでなく
+精神的な動きについても言えます[WAIT]","[PAGE]Your strength is that you are
+quicker than others, in body
+and in mind alike.[WAIT]"
+"[PAGE]常に早めの決断を心がけ
+先を読みつつ素早く行動すると
+よいでしょう[WAIT]","[PAGE]Decide early, think ahead,
+and act quickly,
+and all will be well.[WAIT]"
+"[PAGE]ただし時にはよく考えてから
+決断を下す必要にせまられる時も
+あります気をつけましょう[WAIT]","[PAGE]But at times you will need
+to think carefully before you
+decide. Be careful.[WAIT]"
+"[PAGE]あなたは能力のバランスがとれています
+特に優れた所はありませんが
+劣っている所もありません[WAIT]","[PAGE]Your abilities are well balanced.
+You excel at nothing in particular,
+but you are weak at nothing either.[WAIT]"
+"[PAGE]無茶な行動を控え
+落ち着いて考えながら
+進んでゆくのがよいでしょう[WAIT]","[PAGE]Avoid reckless actions.
+Stay calm, think things through,
+and move forward.[WAIT]"
+"[PAGE]ただしバランスの良さが災いして
+どっちつかずな行動をとりがちですので
+気をつけましょう[WAIT]","[PAGE]But your balance can be a curse:
+you tend to make half-hearted
+choices. Be careful.[WAIT]"
+[PAGE]少年：……我が世界へようこそ[FF7C][FF7C][FF7C][FF7C],[PAGE]Boy: ...Welcome to my world.[FF7C][FF7C][FF7C][FF7C]
+"[PAGE]昨日までの私は
+非常に優れてはいたが
+ただの人間であった[FF7C][FF7C][FF7C][FF7C]","[PAGE]Until yesterday, I was
+exceptional, yes, but still
+merely human.[FF7C][FF7C][FF7C][FF7C]"
+"[PAGE]だが今の私は全知全能の力を得た
+魔界の支配者である
+魔界の者は私のことを[FF7C][FF7C][FF7C][FF7C]","[PAGE]But now I have gained omnipotence.
+I rule the Makai.
+The creatures of the Makai call me[FF7C][FF7C][FF7C][FF7C]"
+[PAGE]魔神皇（マジンノウ）とよぶ[FF7C][FF7C][FF7C][FF7C],"[PAGE]the Demon Emperor, Majinnou.[FF7C][FF7C][FF7C][FF7C]"
+"[PAGE]支配者たる私の姿を目にした君達は
+もう二度と無い幸運に恵まれたのだ[FF7C][FF7C][FF7C][FF7C]","[PAGE]You who have beheld your ruler
+have been blessed with fortune
+that will never come again.[FF7C][FF7C][FF7C][FF7C]"
+"[PAGE]これから君達が生きるも死ぬも
+運命は全て私の手の内にある
+せいぜい楽しませてくれたまえ[FF7C][FF7C][FF7C][FF7C]","[PAGE]Whether you live or die,
+your fate is in my hands now.
+Do try to amuse me.[FF7C][FF7C][FF7C][FF7C]"
+"[PAGE]はははっはっはっはっはっは
+わーっはっはっはっはっはっは[FF7C][FF7C][FF7C][FF7C][PAGE]はーっはっはっは……[FF7C][FF7C][FF7C][FF7C]","[PAGE]Hahahahahahahahahaha
+Wahahahahahahahahaha[FF7C][FF7C][FF7C][FF7C][PAGE]Hahahaha...[FF7C][FF7C][FF7C][FF7C]"
+＞箱を見つけた[SP]開けますか？,"＞You found a box.
+Open it?"
+[FF04]は箱を諦めた[WAIT],[FF04] left the box alone.[WAIT]
+箱はからっぽだった[WAIT],The box was empty.[WAIT]
+[PAGE]………[FF7C]………[FF7C]………[FF7C]………[FF7C]………[FF7C]……[FF7C]………[FF7C]………[FF7C]………[FF7C]………[FF7C]………[FF7C]……[FF7C]………[FF7C]………[FF7C]………[FF7C]………[FF7C]………[FF7C]……[FF7C][FF7C][FF7C][PAGE],[PAGE]...[FF7C]...[FF7C]...[FF7C]...[FF7C]...[FF7C]..[FF7C]...[FF7C]...[FF7C]...[FF7C]...[FF7C]...[FF7C]..[FF7C]...[FF7C]...[FF7C]...[FF7C]...[FF7C]...[FF7C]..[FF7C][FF7C][FF7C][PAGE]

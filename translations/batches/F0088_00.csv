@@ -1,0 +1,28 @@
+jp_text,en_text,id
+"メモリーカードチェック中です
+メモリーカードとコントローラを
+抜き差ししないで下さい","Checking memory card.
+Do not remove the memory card
+or controller.",15465
+メモリーカードがフォーマットされていません,The memory card is not formatted.,15466
+メモリーカードが抜き差しされました,The memory card was removed.,15467
+"メモリーカードが正常に認識されません
+差込口にメモリーカードが
+正しく差し込まれているかご確認下さい","The memory card can't be read.
+Please check that the memory card
+is inserted in the slot correctly.",15468
+"空きブロックのあるメモリーカードが見つかりません
+セーブを行うには最低１ブロック以上の
+空きブロックが必要です
+このままゲームを進めてよろしいですか？","No memory card with free blocks
+was found. Saving needs at least
+1 free block.
+Continue the game anyway?",15469
+"メモリーカードが差されていません
+セーブを行うには最低１ブロック以上の
+空きブロックが必要です
+このままゲームを進めてよろしいですか？","No memory card is inserted.
+Saving needs at least
+1 free block.
+Continue the game anyway?",15470
+差込口[FF71],Slot [FF71],15473

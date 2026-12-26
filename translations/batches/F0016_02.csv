@@ -1,0 +1,588 @@
+jp_text,en_text,id
+、．ツろヅＭ。め’,,571
+"＞バルブ
+","＞Valve
+",572
+開けますか？,Open it?,573
+バルブを開けた[WAIT],You opened the valve.[WAIT],574
+バルブは開けられている[WAIT],The valve is already open.[WAIT],575
+"＞ジェセルの大門
+","＞Djeser Gate
+",578
+門は閉ざされている[WAIT],The gate is closed.[WAIT],579
+"[PAGE]アキラ：そうか……
+ここには、こいつがあったんだよな……[WAIT][PAGE]","[PAGE]Akira: Right...
+this thing was here, wasn't it...[WAIT][PAGE]",580
+[PAGE]アキラ：,[PAGE]Akira: ,581
+"この門を開けるには
+[FF1B]が必要だぜ[WAIT][PAGE][FF1B]は確か……
+地下の２階にあったハズだ[WAIT]","To open this gate,
+we need the [FF1B].[WAIT][PAGE]The [FF1B]... I'm pretty sure
+it was down on B2.[WAIT]",582
+[FF1B]で門を開けますか？,Open the gate with the [FF1B]?,583
+"[FF18]：誰じゃい！
+このワシに断りなく門を開けよって
+からに！[WAIT]","[FF18]: Who's there?!
+Openin' my gate without so much
+as a by-your-leave![WAIT]",584
+"[PAGE]こんなおイタをしたら、どんな目に
+会うか……[SP]わかっとるんじゃろうな！
+こっちへ来い！[WAIT]","[PAGE]You know what happens to brats who
+pull stunts like that, don'tcha?!
+Get over here![WAIT]",585
+"：お前、もしや・・・[FF7C]
+いかん・・・[SP][FF7C]魔神皇様にお伝え・・・[FF7C][FF7C][WAIT]",": You... could it be...[FF7C]
+No... [FF7C]must tell the Demon
+Emperor...[FF7C][FF7C][WAIT]",587
+向こうに行きますか？,Go through?,588
+初転弥,,589
+吐ラ,,600
+屈？初,,601
+Ｊヨすパ、＞Ｍｌ,,602
+ボす,,603
+ぉ１。、○〇Ｉす,,605
+初ラ,,606
+ヨラ,,621
+ふ４７ぶ５７ぷ６７へ９７,,623
+Ｊぉ１、○す,,626
+Ｄぉ１、○す,,627
+Ｐぉ１、○す,,628
+、ぉ１、○す,,631
+ぉ１、＿ＭＩす,,633
+？ぉ▼べ,,639
+、ぐ＿６・ォ,,643
+。（ゅ６！、○す,,648
+隅ラ,,657
+屈ラ屈,,658
+Ｉ。すすすＩ。,,660
+屈[FF00]店[FF00],,679
+す▼す,,680
+Ｍこモ６、○５すＪ,,681
+ザけｗ、Ｖ,,690
+けぷ★,,693
+[PAGE]男子生徒の声：な、何だ！[WAIT][PAGE]女子生徒の声：きゃーっ！！[WAIT][PAGE],[PAGE]Boy's voice: Wh-what the?![WAIT][PAGE]Girl's voice: Eeeek!![WAIT][PAGE],695
+"男子生徒：おめえ確か
+２−Ｄの[FF04]だな
+さすが落ち着いたもんだ[WAIT][PAGE]俺は黒井[SP]真二
+みんなチャーリーって呼ぶ
+よろしくな[WAIT]","Male student: You're [FF04]
+from 2-D, right? Cool as ever.[WAIT][PAGE]I'm Shinji Kuroi.
+Everybody calls me Charlie.
+Good to know ya.[WAIT]",696
+"男子生徒：助けてくれ！[SP]ば、化け物が
+出たーっ！！[SP]こ、殺されるーっ！[WAIT]","Male student: Help! A m-monster!!
+It's gonna kill me!![WAIT]",697
+"男子生徒：ありがとう[SP]本当に助かったよ
+君は…２−Ｄの[FF04]","Male student: Thanks, you really
+saved me. You're... from 2-D...
+[FF04]",698
+か[WAIT],", right?[WAIT]",700
+"八幡先生：[FF04]か
+すまん、さっきは取り乱してしまって
+何か用かい？[WAIT][PAGE]……ええっ[SP]ぼくのノートパソコンを
+貸してほしい？[SP]…これは…ちょっと…
+勘弁してくれよ[WAIT]","Mr. Yahata: Oh, [FF04].
+Sorry I lost my head back there.
+What can I do for you?[WAIT][PAGE]...What? You want to borrow
+my laptop? ...Well, that's...
+Come on, give me a break.[WAIT]",701
+"＞アストラル体が現れた[WAIT][PAGE]アストラル体：私は狭間[SP]偉出夫
+だった者だ、だがもう君達のような
+ただの高校生じゃない[WAIT]","＞An Astral Body appeared.[WAIT][PAGE]Astral Body: I was once Ideo
+Hazama. But I am no longer a mere
+high schooler like you.[WAIT]",703
+"[FF1B]を見つけた[WAIT][PAGE]魔神皇の声：……見つけたようだね
+それは君達にあげよう[WAIT][PAGE]だが……まずは[FF18]に
+勝ってからだ[WAIT][PAGE]","You found [FF1B].[WAIT][PAGE]Demon Emperor's voice: ...So you
+found it. You may keep it.[WAIT][PAGE]But first... you must defeat
+[FF18].[WAIT][PAGE]",706
+"大月先生：お前達、魔神皇様の
+御戯れを真に受けて
+[FF1B]を手に入れたな[WAIT][PAGE]お前達が学校の外に出ていい
+科学的根拠は無いのだ！[WAIT][PAGE]","Mr. Otsuki: You fools took the
+Demon Emperor's little game
+seriously and got the [FF1B].[WAIT][PAGE]There is no scientific basis for
+letting you leave the school![WAIT][PAGE]",707
+"[FF18]：待っていたぞ、小童共
+魔神皇様は、てきとうにあしらえと
+おっしゃられたがな[WAIT]","[FF18]: I've been waiting, whelps.
+The Demon Emperor told me just to
+toy with you, but...[WAIT]",709
+"大月：あんなガキに負けるとは…
+だが、傷ついた体の改造ができた
+これで奴には……[WAIT][PAGE]ああっ！[SP]何故お前がそこにいる！[WAIT]","Otsuki: To lose to those brats...
+But I've rebuilt my wounded body.
+Now I'll show them...[WAIT][PAGE]Ahh! Why are you here?![WAIT]",710
+＞[FF1B]を使いますか？[WAIT],＞Use the [FF1B]?[WAIT],711
+＞オーカスの体内に大きな虫がいる[WAIT],＞There's a large bug inside Orcus.[WAIT],712
+"校長：……ワシは何をしていたのか
+…今まで……とても罪深いことを
+していた…そんな気がする……[WAIT]","Principal: ...What was I doing...?
+...All this time... I feel I was
+doing something terribly sinful...[WAIT]",713
+"番人：さあ[SP]働け！[SP]働け！
+魔神皇様の御命令だ！[WAIT]","Gatekeeper: Come on! Work! Work!
+The Demon Emperor commands it![WAIT]",714
+"[FF18]：ワシの眠りを覚ましたヤツは
+誰だ！！[SP]許さんぞ！！[WAIT]","[FF18]: Who dares wake me from
+my slumber?! I won't forgive it!![WAIT]",715
+[PAGE]＞岩の中から何か出てきた……[WAIT],[PAGE]＞Something emerged from the rock...[WAIT],716
+"リュウイチ：あっ[SP]チャーリー！
+[FF04]！[SP]アキコを見つけた[WAIT]","Ryuichi: Ah, Charlie!
+[FF04]! I found Akiko![WAIT]",718
+"[PAGE]魔神皇：彼女を追ってここまで来るとは
+真にうるわしき愛情だな[WAIT]","[PAGE]Demon Emperor: You chased her all
+the way here? How touching.[WAIT]",719
+"魔界びと：手形を持っている者しか
+通さんぞ、お前は…[FF7C]…[FF7C][WAIT]","Makai native: Only those with a pass
+may go through. You...[FF7C]...[FF7C][WAIT]",720
+"[PAGE]魔神皇：来たか……やはりアキコを
+助けたいのか？[WAIT][PAGE]リュウイチ：わかった、言うことを聞こう
+どうすればいいんだ？[WAIT]","[PAGE]Demon Emperor: So you've come...
+You still want to save Akiko?[WAIT][PAGE]Ryuichi: Fine, I'll do what you say.
+What do I have to do?[WAIT]",721
+"[FF18]：魔神皇様も手ぬるい
+このようなザコを
+泳がせておくとは…[WAIT]","[FF18]: The Demon Emperor is too
+lenient, letting small fry like
+this run loose...[WAIT]",722
+"＞ツボがある[WAIT][PAGE]ツボの中には
+[FF1B]があった[WAIT][PAGE][FF1B]を取りますか？[WAIT]","＞There's a jar.[WAIT][PAGE]Inside the jar was
+[FF1B].[WAIT][PAGE]Take the [FF1B]?[WAIT]",723
+"大月：来たなガキ共、今度こそ…
+何？[SP]魔神皇様が私を？
+そ、そんな[SP]バカな……[WAIT]","Otsuki: There you are, brats. This
+time... What? The Demon Emperor
+wants me? N-no, that's absurd...[WAIT]",724
+"[PAGE]魔神皇の声：我を崇めよ……
+我を崇めよ……我を崇めよ……
+我を崇めよ……魔界の者達よ……[WAIT]","[PAGE]Demon Emperor's voice: Worship me...
+Worship me... Worship me...
+Worship me... O denizens of Makai...[WAIT]",725
+"魔神皇：さて、次だが……[WAIT][PAGE]リュウイチ：ハザマ！[SP]いい加減にしろ！！
+アキコを返せ！[WAIT]","Demon Emperor: Now, as for what
+comes next...[WAIT][PAGE]Ryuichi: Hazama! Knock it off!!
+Give Akiko back![WAIT]",726
+"[PAGE]チャーリー：ど、どこへ行った？
+リュウイチは？[SP]アキコは？
+ハザマは？[WAIT][PAGE][FF04]！[SP]すぐ探そうぜ！[WAIT]","[PAGE]Charlie: Wh-where'd they go?
+Ryuichi? Akiko?
+Hazama?[WAIT][PAGE][FF04]! Let's go find 'em![WAIT]",727
+"魔神皇の声：まだ石化して間も無い
+石を割れば中から２人を
+助け出せるかも知れないぞ[WAIT][PAGE]＞２人の石像を叩き割りますか？[WAIT]","Demon Emperor's voice: They've only
+just been turned to stone. Break it,
+and you might save the two of them.[WAIT][PAGE]＞Smash the two statues?[WAIT]",728
+"[PAGE]大月：ついに、全身これプラズマ
+パワーあふれるメカとなった！！[WAIT][PAGE]おまえを倒せば、魔神皇様も
+私を認めて下さる[WAIT][PAGE]おまえを魔神皇様の元へは
+行かせん！！[WAIT]","[PAGE]Otsuki: At last, I'm a machine
+brimming with plasma power
+from head to toe!![WAIT][PAGE]Defeat you, and the Demon
+Emperor will surely recognize me.[WAIT][PAGE]I won't let you reach
+the Demon Emperor!![WAIT]",729
+"チャーリー：やったぜ！
+今度こそ帰れそうだぁ！！[WAIT]","Charlie: We did it!
+This time we're goin' home!![WAIT]",730
+"[PAGE]チャーリー：うっとうしいガッコは
+消えちまったな、[FF04][WAIT][PAGE]しっかしよぉ……
+スゲぇことになったな[WAIT][PAGE]ま、ホントのこと話したって
+誰も信じちゃくれねぇだろうし
+ヘタすりゃ病院送りだ[WAIT][PAGE]余計な事はしゃべらねぇのが
+身のためだろうな……[WAIT][PAGE]あとはハザマのヤツが
+今ごろ何やってるのかが
+気になるな……[WAIT]","[PAGE]Charlie: That lousy school's
+gone, huh, [FF04]?[WAIT][PAGE]But man...
+What a crazy mess this was.[WAIT][PAGE]Even if we told the truth,
+nobody'd believe us. They'd
+probably ship us off to a hospital.[WAIT][PAGE]Best to keep our mouths shut,
+for our own good...[WAIT][PAGE]Still, makes you wonder what
+Hazama's up to right about now...[WAIT]",731
+"[PAGE]声：……もしもし、そこの君
+君は……[FF04]……
+","[PAGE]Voice: ...Excuse me, you there.
+Aren't you... [FF04]...
+",732
+じゃないかね……,by any chance...?,735
+[PAGE]くるまいすの男：やはり、そうかね,[PAGE]Man in wheelchair: I thought so.,736
+"[PAGE]君が悪魔召喚プログラムを使いこなし
+今回の事件を解決したことは
+よく知っとるよ","[PAGE]I know all about how you mastered
+the demon summoning program and
+resolved this incident.",737
+[PAGE]実は、君に折り入って話があるのだが…,"[PAGE]Actually, there's something
+I'd like to discuss with you...",738
+＞封印の間[WAIT],＞Sealed Chamber[WAIT],739
+"[PAGE][FF1B]が
+輝き出した……[WAIT]","[PAGE]The [FF1B]
+began to glow...[WAIT]",740
+[PAGE]封印が少し開く……[WAIT],[PAGE]The seal opens a little...[WAIT],741
+そして、西の扉の封印が解けた[WAIT],"And the seal on the west door
+was broken.[WAIT]",742
+そして、北西の扉の封印が解けた[WAIT],"And the seal on the northwest door
+was broken.[WAIT]",743
+そして、北東の扉の封印が解けた[WAIT],"And the seal on the northeast door
+was broken.[WAIT]",744
+そして、東の扉の封印が解けた[WAIT],"And the seal on the east door
+was broken.[WAIT]",745
+そして、南東の扉の封印が解けた[WAIT],"And the seal on the southeast door
+was broken.[WAIT]",746
+そして、封印は完全に解けた[WAIT],And the seal was broken completely.[WAIT],747
+[PAGE]開いた封印から外に出ますか？,[PAGE]Go out through the opened seal?,748
+"[PAGE]ユミ：[FF04]おかしいよ
+ここ、本当に学校？
+人の気配が全然無い……[WAIT]","[PAGE]Yumi: [FF04], something's off.
+Is this really our school?
+There's no sign of anyone...[WAIT]",749
+"[PAGE]レイコ：……封印は解いたけど
+イデオの力は全く衰えてない…[WAIT][PAGE]この学校の様子も
+何だかおかしいですね[WAIT]","[PAGE]Reiko: ...We broke the seal, but
+Ideo's power hasn't waned at all...[WAIT][PAGE]And something's strange
+about this school, too.[WAIT]",750
+"[PAGE]大月：・・・そ、そんな・・・
+プラズマ・パワー最強のメカが・・・
+・・・負けるとは・・・[WAIT][PAGE]・・・ま、魔神皇[SP]さ[SP]ま・・・[WAIT]","[PAGE]Otsuki: ...N-no... My machine...
+the mightiest in plasma power...
+...defeated...[WAIT][PAGE]...D-Demon... Em... per... or...[WAIT]",751
+[PAGE]＞ついに、大月を倒した……[WAIT],"[PAGE]＞At last, Otsuki was defeated...[WAIT]",752
+"魔神皇：……封印を解いたのは
+誉めてやろう[WAIT][PAGE]だが、お前達の努力も
+これで終わりだ[WAIT][PAGE]私は言ったはずだ
+脱出しようとするのはムダだと
+逆らうのは不可能だと[WAIT][PAGE]しばしの間
+私を楽しませてくれた事に
+礼を言おう[WAIT][PAGE]そして、これが永遠の別れだ
+ヨミの国へ行くがよい
+さらば、我が友よ……ふふふっ[WAIT]","Demon Emperor: ...I'll commend you
+for breaking the seal.[WAIT][PAGE]But your efforts end here.[WAIT][PAGE]I told you, didn't I? Escape is
+futile. Defiance is impossible.[WAIT][PAGE]You've kept me entertained
+for a while. For that,
+I thank you.[WAIT][PAGE]And now, we part forever.
+Go to the land of Yomi.
+Farewell, my friends... Heh heh.[WAIT]",753
+"[PAGE]魔神皇：・・・・・・よく、私に勝ったな
+・・・・・・ほうびに、現世に戻る・・・こと
+許して・・・やろう・・・・・・[FF7C][FF7C][FF7C][FF7C][FF7C][PAGE]・・・・・・だが、無事に・・・済んだと
+思うのは・・・間違い・・・だ・・・・・・[FF7C][FF7C][FF7C][FF7C][PAGE]お前達は・・・・・・少しの間
+生かされる・・・時間が・・・のびた
+だけ・・・なのだ・・・・・・[FF7C][FF7C][FF7C][FF7C][FF7C][PAGE]・・・・・・いつか、再び会うことに・・・なろう
+その時・・・魔神皇の・・・・・・
+真の・・・恐ろしさを知るのだ・・・・・・[FF7C][FF7C][FF7C][FF7C][FF7C]","[PAGE]Demon Emperor: ......You beat me...
+......As a reward... I'll allow...
+you to return... to your world...[FF7C][FF7C][FF7C][FF7C][FF7C][PAGE]......But to think... you got off
+scot-free... is a mistake......[FF7C][FF7C][FF7C][FF7C][PAGE]You have... only... been granted
+a little... more time... to live......[FF7C][FF7C][FF7C][FF7C][FF7C][PAGE]......Someday... we will meet again...
+And then... you will know... the
+true terror... of the Demon Emperor...[FF7C][FF7C][FF7C][FF7C][FF7C]",755
+[PAGE]封印はすでに解かれた……[WAIT],[PAGE]The seal has already been broken...[WAIT],756
+"[PAGE]チャーリー：おい！[SP][FF04]
+何やってんだよ！
+早いとこズラかろうぜ[WAIT]","[PAGE]Charlie: Hey! [FF04]!
+What're you doin'?
+Let's bail already![WAIT]",757
+Ｅ／Ｅ々ＦｔＧしＩ,,760
+"[FF18]：待っていたぞ、小童共
+魔神皇様は、てきとうにあしらえと
+おっしゃられたがな[WAIT][PAGE]手を抜いて軽く触れたとしても
+バラバラになってしまいそうな体を
+しているな、ブワーハッハッハ[WAIT]","[FF18]: I've been waiting, whelps.
+The Demon Emperor told me just to
+toy with you, but...[WAIT][PAGE]Looks like you'd fall to pieces
+if I gave you the lightest tap.
+Bwahahaha![WAIT]",764
+７＞７・８・９．Ａ・ＢＸＣぉＤぉＦぉＨ・Ｊ・Ｋ・Ｌ”Ｍ・Ｎ”Ｏ／Ｐ”Ｑ’ＲＮＳ・Ｖ！ＷＸＸ,,767
+"[PAGE]コックさん１号：ぼくらはオーカスの
+食べる料理を作っているのさ[WAIT][PAGE]コックさん２号：オーカスはたくさん
+たくさん食べるから、ぼくらとっても
+大変なのさ[WAIT][PAGE]オーカスの声：","[PAGE]Cook No. 1: We make the food
+that Orcus eats.[WAIT][PAGE]Cook No. 2: Orcus eats lots and
+lots, so we're super busy.[WAIT][PAGE]Orcus's voice: ",772
+"メシくれー[SP]メシくれー
+くれくれ[SP]早くー
+ハラ減ったー[SP]ヴォーーー[WAIT]","Food! Food!
+Gimme gimme, hurry!
+So hungry! Voooooh![WAIT]",773
+"[PAGE]コックさん１号：やあ、またまた
+オーカスが料理を食べおわったよー[WAIT][PAGE]コックさん２号：さあ、次の料理を
+オーカスに持って行こうー[WAIT][PAGE]コックさん１号２号：持って行こう
+持って行こう、できた料理を
+持って行こう[WAIT]","[PAGE]Cook No. 1: Well, well, Orcus
+finished eating again![WAIT][PAGE]Cook No. 2: Now, let's take the
+next dish to Orcus![WAIT][PAGE]Cooks 1 and 2: Take it there,
+take it there, the finished dish,
+let's take it there![WAIT]",774
+"[PAGE]コックさん１号：やあ、オーカスが
+いなくなったので、ヒマになったよ[WAIT]","[PAGE]Cook No. 1: Well, well, Orcus
+is gone, so now we're free![WAIT]",775
+"[PAGE]コックさん２号：さあ、つかれたので
+しばらくゆっくり休もうよ[WAIT]","[PAGE]Cook No. 2: We're tired, so let's
+rest for a while.[WAIT]",776
+[PAGE]＞,[PAGE]＞,777
+[FF1B]を使いますか？,Use the [FF1B]?,778
+"[PAGE]＞[FF04]が
+[FF1B]を使った[WAIT][PAGE][FF04]達は小さくなって
+料理の中にまぎれこんだ[WAIT]","[PAGE]＞[FF04] used
+the [FF1B].[WAIT][PAGE][FF04] and the others shrank
+and slipped into the food.[WAIT]",779
+"[PAGE]ウェーイ[SP]来た来た[SP]来た来た
+食うぞ食うぞ[SP]食うぞ食うぞ
+ウォー[SP]グォグォグォ……[WAIT]","[PAGE]Wahey! It's here! It's here!
+Gonna eat! Gonna eat!
+Woooh! Gwohgwohgwoh...[WAIT]",780
+"[PAGE]＞[FF04]達は
+オーカスの体内へ入った[WAIT]","[PAGE]＞[FF04] and the others
+entered Orcus's body.[WAIT]",781
+"オーカス：ヴォーーー[SP]ハラ減った
+メシくれ[SP]メシー[SP]足りない[SP]足りない
+ハラ減ったー[SP]メシくれーー[WAIT][PAGE]メシくれー[SP]メシくれー
+くれくれ[SP]早くー
+ハラ減ったー[SP]ヴォーーー[WAIT]","Orcus: Voooooh! So hungry!
+Gimme food! Food! Not enough!
+Not enough! Hungry! Food!![WAIT][PAGE]Food! Food!
+Gimme gimme, hurry!
+So hungry! Voooooh![WAIT]",784
+’／’ｔ”し）,,787
+"大月：あんなガキに負けるとは…
+だが、傷ついた体の改造ができた
+これで奴には……[WAIT][PAGE]ああっ！[SP]何故お前がそこにいる！
+まあいい、こちらから出向く手間が
+省けた！[WAIT][PAGE]パワーアップした私にお前が勝てる
+科学的根拠は無いのだ！[WAIT]","Otsuki: To lose to those brats...
+But I've rebuilt my wounded body.
+Now I'll show them...[WAIT][PAGE]Ahh! Why are you here?!
+Well, no matter. Saves me the
+trouble of coming to you![WAIT][PAGE]There is no scientific basis for
+you beating the powered-up me![WAIT]",789
+"[PAGE]大月：……また、負けた……[WAIT][PAGE]だが、お前達が魔神皇様に
+逆らっても何もならんぞ
+覚えてろ[WAIT]","[PAGE]Otsuki: ...Beaten again...[WAIT][PAGE]But defying the Demon Emperor
+will get you nowhere.
+You'll regret this.[WAIT]",790
+[PAGE]＞校長は学校に戻った[WAIT],[PAGE]＞The principal returned to school.[WAIT],798
+"魔界びと：魔神皇様の命により
+飽食界は邪鬼オーカスが治めている[WAIT][PAGE]だが、あのオーカスは人間が
+変えられた姿だといわれている[WAIT][PAGE]食欲におぼれた醜い人間が
+体内に欲望のシンボルを
+植え付けられた結果だと[WAIT][PAGE]だから、オーカスは絶え間なく
+物を食べ続けている……[WAIT][PAGE]体内の欲望が命じるままに……[WAIT]","Makai native: By the Demon Emperor's
+order, the fiend Orcus rules
+Gluttony World.[WAIT][PAGE]But they say Orcus was once
+a human being.[WAIT][PAGE]An ugly human, drowning in appetite,
+who had a symbol of desire planted
+inside his body.[WAIT][PAGE]That's why Orcus never stops
+eating...[WAIT][PAGE]Just as the desire inside him
+commands...[WAIT]",801
+"魔界びと：やはり、オーカスは
+人間だったそうだ[WAIT]","Makai native: Turns out Orcus
+really was human.[WAIT]",802
+"魔界びと：怪しい男が
+便利な道具を作っているよ
+向こうの世界から来た男らしい[WAIT][PAGE]体を小さくする道具もあるみたいだ[WAIT]","Makai native: A shady man makes
+handy gadgets. Seems he came from
+the other world.[WAIT][PAGE]He's even got one that makes
+you small.[WAIT]",804
+"魔界びと：怪しい男はどこかへ
+逃げて行った[WAIT]","Makai native: The shady man ran off
+somewhere.[WAIT]",805
+う／う々ぇｔえしお,,808
+屈初転弥,,809
+"[FF18]：お前みたいな
+欲の無い人間からは
+力が奪えないコーン[WAIT][PAGE]力が出ないコーン……[WAIT]","[FF18]: I can't steal power from
+someone with no greed, kon.[WAIT][PAGE]My strength is gone, kon...[WAIT]",811
+"[PAGE][FF18]：・・・やっぱり・・・
+ダメだ・・・コーン・・・・・・[WAIT]","[PAGE][FF18]: ...Just as I thought...
+It's no good... kon......[WAIT]",812
+"[FF18]：だめだー[SP]お前
+宝箱の中身[SP]取らないんだもーん
+ぜんっぜん[SP]おもしろくなーい[WAIT]","[FF18]: No fair! You didn't take
+anything from the treasure chests!
+That's no fun at all![WAIT]",813
+"[PAGE][FF18]：・・・だめだー・・・
+負けちゃった・・・つまんない・・・[WAIT]","[PAGE][FF18]: ...No fair...
+I lost... How boring...[WAIT]",814
+"[FF18]：あなたみたいな
+欲の少ない、控え目な人って
+珍しいわねー[WAIT]","[FF18]: My, someone as modest and
+free of greed as you is quite
+a rarity.[WAIT]",815
+"[PAGE][FF18]：・・・あら・・・
+負けちゃったわ[SP]あたしって
+ダメね・・・[WAIT]","[PAGE][FF18]: ...Oh my...
+I lost. I'm just
+hopeless......[WAIT]",816
+"[FF18]：あーら、あんたも結構
+欲ばりねー[SP]あんまり欲かいってっと
+ろくな事無いわよ[WAIT][PAGE]こういう風にねっ！[WAIT]","[FF18]: Well, well, you're pretty
+greedy yourself. Get too greedy,
+and nothing good comes of it.[WAIT][PAGE]Like this![WAIT]",817
+"[PAGE][FF18]：・・・あらあら・・・
+あたしが負けちゃうなんて
+どういうこと・・・これ・・・[WAIT]","[PAGE][FF18]: ...Oh dear...
+Me, losing? How did
+this happen...?[WAIT]",818
+"[FF18]：欲に駆られた人間が
+やって来たわ[SP]ホーッホッホッホッホ[WAIT][PAGE]欲張りは、欲張りらしく
+醜く死になさぁーい！[WAIT]","[FF18]: A human driven by greed
+has come. Oh ho ho ho ho![WAIT][PAGE]Greedy folk should die ugly,
+as greedy folk do![WAIT]",819
+"[FF18]：こんな人間に
+負けるなんて・・・・・・ま、魔神皇様・・・・・・
+すみませぬ・・・・・・[WAIT]","[FF18]: Losing to a human like
+this... D-Demon Emperor......
+Forgive me......[WAIT]",820
+"[FF18]：お前が欲張ってくれた
+おかげで、こちらも力は十分だ
+ハーッハッハッハッハッハ！！[WAIT]","[FF18]: Thanks to your greed,
+my power is at its peak.
+Ha ha ha ha ha ha!![WAIT]",821
+"[PAGE][FF18]：・・・ち、力は
+十分であった・・・はずだ・・・[WAIT]","[PAGE][FF18]: ...M-my power...
+should have been... enough...[WAIT]",822
+"[FF18]：人間の貪欲さが
+我が力となるのだ！！[WAIT]","[FF18]: Human greed becomes
+my strength!![WAIT]",823
+"[PAGE][FF18]：・・・た、たとえ[SP]我に
+勝とうとも・・・その貪欲さ・・・
+いつか身を滅ぼすぞ・・・[WAIT]","[PAGE][FF18]: ...Even if... you beat
+me... that greed of yours...
+will destroy you someday...[WAIT]",824
+"[FF18]：貴様の様な
+貪欲な人間は、もはや救いようが無い
+報いを受けるがよい[WAIT]","[FF18]: A greedy human like you
+is beyond saving. Receive your
+just reward.[WAIT]",825
+"[PAGE][FF18]：・・・ま、全く・・・
+救われん・・・[WAIT]","[PAGE][FF18]: ...Truly...
+beyond saving...[WAIT]",826
+"[PAGE]大月：恨み重なる
+[FF04]め！
+[FF1B]は私が貰った！[WAIT][PAGE]欲しければ私のＬＡＢＯへ来い！
+私のプラズマ・パワーを見せてやる！！[WAIT]","[PAGE]Otsuki: My bitter enemy,
+[FF04]!
+The [FF1B] is mine now![WAIT][PAGE]If you want it, come to my LAB!
+I'll show you my plasma power!![WAIT]",827
+弥屈,,830
+戯々戯Ｘ技・欺？疑”義ｓ議ｑ客あ客Ｍ客ぃ脚ぜ逆う逆ｓ逆：休,,839
+ぉ１。、○＞Ｉす,,845
+○ヨけ６,,853
+Ｄ６□５パす,,854
+ぽぉ▼ＧヨＨヨＩすけヨヨヨヨ,,919
+"＞次元の裂け目が広がり
+外に出られない……[WAIT]","＞The dimensional rift has widened.
+There's no getting outside...[WAIT]",920
+＞外には元通りの街が見える……[WAIT],"＞Outside, the town is back
+to normal...[WAIT]",921
+"[PAGE]ユミ：[FF04]ありがと
+あんたが居なかったら
+無事に戻れなかったわ[WAIT][PAGE]さあ、行こ！[WAIT][PAGE]","[PAGE]Yumi: [FF04], thanks.
+If it weren't for you, we'd
+never have made it back.[WAIT][PAGE]Come on, let's go![WAIT][PAGE]",922
+"＞誰かが[SP]近づいて来る
+敵意は[SP]無いようだ……[WAIT]","＞Someone is approaching.
+They don't seem hostile...[WAIT]",923
+[PAGE]声：……レイコ……レイコ[WAIT],[PAGE]Voice: ...Reiko... Reiko...[WAIT],924
+[PAGE]声：……ユミ……ユミ[WAIT],[PAGE]Voice: ...Yumi... Yumi...[WAIT],925
+"[PAGE]待っていたよ
+さあ[SP]ぼくの元へ[SP]おいで[WAIT][PAGE]＞ナゾの人かげが[SP]現れた[WAIT]","[PAGE]I've been waiting for you.
+Now, come to me.[WAIT][PAGE]＞A mysterious figure appeared.[WAIT]",926
+"[PAGE]レイコ：きゃーっ[SP]ウソ[SP]ウソ…
+あなたが[SP]待っててくれたなんて…[WAIT][PAGE]＞レイコは[SP]去って行った[WAIT]","[PAGE]Reiko: Eek! No way... no way...
+You were waiting for me...?[WAIT][PAGE]＞Reiko went away.[WAIT]",927
+"[PAGE]レイコの声：いく…いくわ
+いっしょに……[FF7C]
+あなたに[SP]ついていくわ……[WAIT]","[PAGE]Reiko's voice: I'll go... I'll go
+with you...[FF7C]
+I'll follow you...[WAIT]",928
+"[PAGE]ユミ：ウソ……あんたが…
+待ってるワケ……マジ？
+うそじゃない！？[SP]信じらんない[WAIT][PAGE]うれしい…夢みたい…[WAIT][PAGE]＞ユミは[SP]去って行った[WAIT]","[PAGE]Yumi: No way... You were...
+waiting for me... For real?
+Not a lie?! I can't believe it![WAIT][PAGE]I'm so happy... It's like a dream...[WAIT][PAGE]＞Yumi went away.[WAIT]",929
+"[PAGE]ユミの声：……こんなに[SP]うれしいこと
+なかったわ……今まで……[WAIT]","[PAGE]Yumi's voice: ...I've never been
+this happy... ever...[WAIT]",930
+"[PAGE]魔神皇の声：はっはっはっはっは
+どうだい[SP]君のパートナーは
+いってしまったよ[WAIT][PAGE]彼女にとって[SP]パートナーは
+君でなくても良かった
+誰でも良かったんだよ[WAIT][PAGE]はっはっはっはっは
+このまま[SP]いさぎよく
+あきらめるかい[WAIT][PAGE]それとも[SP]みれんがましく
+後を[SP]追いかけるかい[WAIT][PAGE]はーはっはっはっはっは……[WAIT]","[PAGE]Demon Emperor's voice: Ha ha ha ha!
+Well? Your partner
+has left you.[WAIT][PAGE]For her, the partner didn't have
+to be you. Anyone would
+have done.[WAIT][PAGE]Ha ha ha ha ha!
+Will you give up
+gracefully?[WAIT][PAGE]Or will you chase after her
+like a sore loser?[WAIT][PAGE]Ha ha ha ha ha ha...[WAIT]",931
+"ユミ：あんたを探してたのよ
+話があるの[FF04][WAIT][PAGE]聞いて……あたし達みんな
+学校に閉じ込められたのよ[WAIT]","Yumi: I've been looking for you.
+We need to talk, [FF04].[WAIT][PAGE]Listen... we're all trapped
+inside the school.[WAIT]",933
+"八幡先生：[FF04]か
+すまん、さっきは取り乱してしまって
+何か用かい？[WAIT][PAGE]……ええっ[SP]僕のノートパソコンを
+貸してほしい？[SP]…これは…ちょっと…
+勘弁してくれよ[WAIT]","Mr. Yahata: Oh, [FF04].
+Sorry I lost my head back there.
+What can I do for you?[WAIT][PAGE]...What? You want to borrow
+my laptop? ...Well, that's...
+Come on, give me a break.[WAIT]",938
+"大月先生：お前達、魔神皇様の
+御戯れを真に受けて
+[FF1B]を手に入れたな[WAIT][PAGE]お前達が学校の外に出ていい
+科学的根拠は無いのだ！[WAIT]","Mr. Otsuki: You fools took the
+Demon Emperor's little game
+seriously and got the [FF1B].[WAIT][PAGE]There is no scientific basis for
+letting you leave the school![WAIT]",943
+"＞ナゾの人影が現れた[WAIT][PAGE]ユミ：ウソ……あんたが…
+待ってるワケ……マジ？
+うそじゃない！？[SP]信じらんない[WAIT]","＞A mysterious figure appeared.[WAIT][PAGE]Yumi: No way... You were...
+waiting for me... For real?
+Not a lie?! I can't believe it![WAIT]",954
+"ユミ：あきらめが悪いね
+今の自分をカガミで見てみなよ！[WAIT]","Yumi: You just don't give up, huh?
+Go look at yourself in a mirror![WAIT]",955
+"大月：ふふふ、来たな
+お前達を通すわけにはいかん
+絶対逃がさんぞ！[WAIT]","Otsuki: Heh heh, so you've come.
+I can't let you through.
+You won't escape me![WAIT]",956
+"大月：私のプラズマ・パワーは
+ついに限界を超えた！！
+もう絶対負けん！！[WAIT][PAGE]お前が生きて貪欲界から出られる
+科学的根拠は全く無いっ！！[WAIT]","Otsuki: My plasma power has finally
+surpassed its limits!!
+I'll never lose again!![WAIT][PAGE]There's no scientific basis at all
+for you leaving Greed World alive!![WAIT]",965
+"ユミ：おはよう[SP][FF04]！[WAIT][PAGE]…なにボーッとしてんの？
+学校はじまるよ、はやく行こ！[WAIT]","Yumi: Morning, [FF04]![WAIT][PAGE]...What're you spacing out for?
+School's starting. Let's hurry![WAIT]",966
+"[PAGE]＞結局、軽子坂高校は元のまま
+元の場所に立っている……[WAIT][PAGE]再び平和で退屈な日々が
+始まった……[WAIT]","[PAGE]＞In the end, Karukozaka High stands
+where it always has, unchanged...[WAIT][PAGE]Peaceful, boring days
+begin once more...[WAIT]",967
+"[PAGE]ユミ：学校が、みんなが
+元に戻った……ありがと
+[FF04][WAIT][PAGE]あんたが一緒に戦ってくれた
+おかげだよ[WAIT][PAGE]あたし達がやったこと
+きっと、誰にも信じてもらえないだろうね
+[FF04][SP]あんた不満？[WAIT][PAGE]みんなによくやったって
+誉めてもらいたい？[WAIT]","[PAGE]Yumi: The school, everyone...
+they're back to normal. Thanks,
+[FF04].[WAIT][PAGE]It's 'cause you fought
+alongside me.[WAIT][PAGE]Nobody's ever gonna believe
+what we did, huh?
+[FF04], does that bug you?[WAIT][PAGE]Do you want everyone to
+praise you for a job well done?[WAIT]",968
+[PAGE]ヒーロー,"[PAGE]You want people to see you
+as a hero",969
+[PAGE]ヒロイン,"[PAGE]You want people to see you
+as a heroine",970
+として、認めてもらいたい？,?,971
+[PAGE]へぇー[SP]そうなんだ……[WAIT],[PAGE]Huh... I see...[WAIT],972
+[PAGE]うふふっ[SP]さすが[FF04]ね[WAIT],"[PAGE]Hee hee. That's so you, [FF04].[WAIT]",973

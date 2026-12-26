@@ -1,0 +1,469 @@
+jp_text,en_text,id
+＞魔法の箱がある[WAIT][PAGE]開けてみますか？,＞There's a magic box.[WAIT][PAGE]Open it?,2194
+[PAGE]箱の中に宝石は無かった[WAIT],[PAGE]There was no jewel in the box.[WAIT],2195
+[PAGE]宝石”[FF1B]”を手に入れた[WAIT],"[PAGE]Got the jewel ""[FF1B]""![WAIT]",2196
+"[PAGE][FF18]：ねぇねぇ、お兄ちゃん
+","[PAGE][FF18]: Hey, big brother...
+",2197
+"[PAGE][FF18]：ねぇねぇ、お姉ちゃん
+","[PAGE][FF18]: Hey, big sister...
+",2198
+"そのきれいな”[FF1B]”
+わたしにちょうだい？","Can I have that pretty
+""[FF1B]""?",2199
+[PAGE]やったー！[SP]ありがとー！[WAIT],[PAGE]Yay! Thank you![WAIT],2200
+"[PAGE]ウェーン！[SP]ひどいよー[SP]ひどいよー！
+","[PAGE]Waaah! Meanie! You're so mean!
+",2201
+わたしのいうこと、きいてくれない,You won't listen to,2202
+"んだー
+"," me, huh?
+",2203
+なら…[WAIT][PAGE]死んでくれる？[WAIT],Then...[WAIT][PAGE]will you die for me?[WAIT],2204
+初転ラ屈,,2359
+"ナゾの美女：あら、いやだわ
+こんなとこまで来ちゃったのね[WAIT][PAGE]でも、せっかくだから……[FF7C]
+もっと奥まで来ても、よろしくてよ
+ウフフフッ……[FF7C][FF7C]","Mysterious Beauty: Oh, my.
+You've come all this way?[WAIT][PAGE]Well, since you're here...[FF7C]
+you're welcome to come in deeper.
+Hee hee hee...[FF7C][FF7C]",2375
+転弥ラ屈,,2380
+リ屈,,2399
+"魔界びと：あなたも向こうの世界から
+きたの？……魔神皇様が来てから
+向こうから来る人が多くなったわね[WAIT]","Makai native: Are you from the
+other world too? So many have come
+since the Demon Emperor arrived.[WAIT]",2423
+お、々は々●ひ：ぱ：ば：Ｉ。,,2425
+ラ初屈転初転,,2427
+"[PAGE]魔神皇：では、南の扉を出て
+手前の階段を上がって行くと
+”[FF1B]”がある[WAIT][PAGE]それを持って来い[WAIT][PAGE]リュウイチ：わかった
+すぐに持ってくる[WAIT][PAGE]魔神皇：待て！[SP]君が行けとは
+言っていないぞ[WAIT][PAGE][FF04]に１人で
+行ってもらおう[WAIT][PAGE]１人といっても、","[PAGE]Demon Emperor: Now then, go out
+the south door and up the near
+stairs. You'll find ""[FF1B]"".[WAIT][PAGE]Bring it to me.[WAIT][PAGE]Ryuichi: Fine.
+I'll go get it right now.[WAIT][PAGE]Demon Emperor: Wait! I never
+said you were going.[WAIT][PAGE][FF04] will go,
+alone.[WAIT][PAGE]Well, ""alone""... though ",2436
+彼,he,2437
+彼女,she,2438
+"は使い魔共を
+ゾロゾロ連れて歩けるからな[WAIT][PAGE]だが…果たして
+持って来られるかな？
+はっはっは……[WAIT]","
+can bring a whole troop
+of familiars along.[WAIT][PAGE]But... will you really manage
+to bring it back, I wonder?
+Ha ha ha...[WAIT]",2439
+"[PAGE]魔神皇：どうした？
+早く[FF1B]を持ってこい[WAIT]","[PAGE]Demon Emperor: What's wrong?
+Hurry and bring me [FF1B].[WAIT]",2440
+"[PAGE]魔神皇：[FF1B]は
+持って来たようだな[WAIT][PAGE]さて、次は……[WAIT][PAGE]リュウイチ：まだ何かあるのか！！[WAIT][PAGE]魔神皇：大月を倒してもらおうか[WAIT][PAGE]リュウイチ：えっ！[SP]大月はお前の
+手下じゃなかったのか？[WAIT][PAGE]魔神皇：ちがう、彼は勝手に
+私を崇拝し、私に気に入られようと
+しているだけだ[WAIT][PAGE]だが、君達を学校から
+出してしまったり、失敗ばかりで
+全く使えない男だ[SP]もう彼に用は無い[WAIT][PAGE]南の扉を通って
+二番目の階段を上がって行け[WAIT][PAGE][FF04]が
+大月を始末してくれたまえ[WAIT]","[PAGE]Demon Emperor: I see you've
+brought [FF1B].[WAIT][PAGE]Now, next...[WAIT][PAGE]Ryuichi: There's more?!![WAIT][PAGE]Demon Emperor: I'd like you
+to defeat Otsuki.[WAIT][PAGE]Ryuichi: What?! Isn't Otsuki
+one of your lackeys?[WAIT][PAGE]Demon Emperor: No. He worships me
+of his own accord, hoping
+to win my favor.[WAIT][PAGE]But he let you all out of the
+school, and he fails at everything.
+He's useless. I'm done with him.[WAIT][PAGE]Go through the south door and
+up the second staircase.[WAIT][PAGE]I want [FF04]
+to dispose of Otsuki.[WAIT]",2441
+"[PAGE]魔神皇：まだ大月を倒してないのか
+彼同様、君も使えないようだな[WAIT]","[PAGE]Demon Emperor: Still haven't
+beaten Otsuki? It seems you're
+as useless as he is.[WAIT]",2442
+"魔神皇：やっと大月を倒したか
+もっとも、とどめは刺せなかった
+ようだが……[WAIT][PAGE]まだ彼女を解き放つわけにはいかん
+北の扉の奥に私の像がある
+像の前にひざまづき、礼拝するのだ[WAIT]","Demon Emperor: So you finally
+beat Otsuki. Though it seems you
+couldn't finish him off...[WAIT][PAGE]I can't set her free just yet.
+Beyond the north door is my statue.
+Kneel before it and worship.[WAIT]",2443
+魔神皇：早く我が像を礼拝せよ[WAIT],"Demon Emperor: Go and worship
+my statue. Hurry.[WAIT]",2444
+"[PAGE]魔神皇：君が我が像の前で
+ひざまづく姿、得と見せてもらった
+よい眺めだったな[WAIT][PAGE]さて、次だが……[WAIT][PAGE]リュウイチ：ハザマ！[SP]いい加減にしろ！！
+アキコを返せ！[WAIT][PAGE]＞リュウイチが
+魔神皇に飛びかかった！[WAIT]","[PAGE]Demon Emperor: I watched you
+kneel before my statue.
+Quite the lovely sight.[WAIT][PAGE]Now then, next...[WAIT][PAGE]Ryuichi: Hazama! Enough of this!!
+Give Akiko back![WAIT][PAGE]＞Ryuichi lunged at
+the Demon Emperor![WAIT]",2445
+"[PAGE]しかし、リュウイチは消えてしまった！！[WAIT][PAGE]アキコ：きゃーっ！[SP]リュウイチ！！[WAIT][PAGE]魔神皇：心配することは無い
+彼には別の場所へ
+行ってもらっただけだ[WAIT][PAGE]では、望み通り２人を
+一緒にしてやろう[WAIT]","[PAGE]But Ryuichi vanished!![WAIT][PAGE]Akiko: Eeek! Ryuichi!![WAIT][PAGE]Demon Emperor: No need to
+worry. I've merely sent him
+somewhere else.[WAIT][PAGE]Now, as you wish, I shall
+reunite the two of you.[WAIT]",2446
+[PAGE]＞魔神皇は彼女を連れ、消え去った[WAIT],"[PAGE]＞The Demon Emperor vanished,
+taking her with him.[WAIT]",2447
+哲ラ屈初,,2451
+也ラ屈初,,2452
+ラ屈初,,2453
+"魔界びと：[FF1B]は、なー
+変な魔法がかかっててなー
+人間には持てないなー[WAIT][PAGE]ほんで、とってもおもくってなー
+”ちから”と”たいりょく”がなー
+たして……[WAIT][PAGE]…１…２…３…４…５…６…７…８…[WAIT]","Makai native: The [FF1B], see,
+it's got a weird spell on it.
+Humans can't carry it, nope.[WAIT][PAGE]And it's real heavy, see.
+You take Strength and Vitality
+and add 'em up...[WAIT][PAGE]...1...2...3...4...5...6...7...8...[WAIT]",2454
+"[PAGE]びんぼーで思い出せないなー
+£１０００[SP]あれば
+思い出せそうだなー[WAIT]","[PAGE]Too broke to remember, nope.
+With 1,000 Macca, I reckon
+it'd come back to me.[WAIT]",2455
+[PAGE]＞£１０００渡しますか？,"[PAGE]＞Give 1,000 Macca?",2456
+"[PAGE]魔界びと：…９…１０…１１…１２…
+…１３…１４…１５…１６…[WAIT]","[PAGE]Makai native: ...9...10...11...
+...12...13...14...15...16...[WAIT]",2457
+"[PAGE]魔界びと：…１７…１８…１９…２０…
+…２１…２２…２３…２４…[WAIT]","[PAGE]Makai native: ...17...18...19...
+...20...21...22...23...24...[WAIT]",2458
+"[PAGE]魔界びと：…２５…２６…２７…２８…
+…２９…[WAIT]","[PAGE]Makai native: ...25...26...27...
+...28...29...[WAIT]",2459
+"[PAGE]魔界びと：…３０…３１…３２…３３…
+…３４……あぁ[SP]３０あればいいなー[WAIT]","[PAGE]Makai native: ...30...31...32...
+...33...34... Ah, 30 oughta do it.[WAIT]",2460
+"[PAGE]魔界びと：あんた、いい仲魔
+いるなー[WAIT]","[PAGE]Makai native: You've got some
+good allies there, huh.[WAIT]",2461
+[PAGE]魔界びと：ケチはいやなー[WAIT],"[PAGE]Makai native: Cheapskates, ugh.[WAIT]",2462
+[PAGE]魔界びと：びんぼーはいやなー[WAIT],"[PAGE]Makai native: Bein' broke, ugh.[WAIT]",2463
+"魔界びと：あなた悪魔使いか？
+邪教の館行った？","Makai native: You a demon tamer?
+Been to the Cathedral of Shadows?",2466
+"[PAGE]合体で仲魔を強くしておくのだな
+……なーんちゃって[WAIT]","[PAGE]Then make your allies strong
+through fusion... Just kidding![WAIT]",2467
+"[PAGE]邪教の館は２体以上の仲魔を
+連れていくと、合体させてくれる所よ
+この村にあるの[WAIT][PAGE]他の場所にもあるらしいよ[WAIT][PAGE]……それと、これはウワサだけど
+悪魔以外のモノも合体してくれる
+らしいよ[WAIT]","[PAGE]The Cathedral of Shadows will
+fuse your allies if you bring
+two or more. It's in this village.[WAIT][PAGE]I hear there are others, too.[WAIT][PAGE]...And this is just a rumor, but
+they say it can fuse things
+other than demons, too.[WAIT]",2468
+"魔界びと：封印のリングは
+各界の支配者が持っている……
+とは限らないらしい[WAIT][PAGE]オーカスは人間が変えられた姿
+だから、本当の支配者じゃないんだ
+真の支配者は腹の中に……[WAIT]","Makai native: Seems the Seal Rings
+aren't always held by the ruler
+of each world...[WAIT][PAGE]Orcus is a transformed human,
+so he's not the true ruler.
+The real ruler is in his belly...[WAIT]",2471
+"魔界びと：魔神皇様は
+魔界に来られた時に通られた
+道を封印された[WAIT][PAGE]それが封印の間だ[WAIT][PAGE]封印を解かない限り
+魔界と向こうの世界との
+行き来はできない[WAIT]","Makai native: The Demon Emperor
+sealed the path he took when he
+came to the Makai.[WAIT][PAGE]That is the Sealed Chamber.[WAIT][PAGE]Unless that seal is broken, no one
+can travel between the Makai
+and the other world.[WAIT]",2474
+ラ弥初,,2476
+むぉ▼,,2477
+"魔界のおじさん：お嬢ちゃん…
+女の子がこんな所へ来てしまって
+いろいろ大変じゃと思うてなぁ…[WAIT][PAGE]それに、お嬢ちゃんとっても
+かわいいと思うし…[SP]そこでじゃ…
+おじちゃんがいい物を上げよう[WAIT]","Makai Uncle: Little missy...
+A girl stuck in a place like this
+must have it awful hard...[WAIT][PAGE]And you're just so very cute,
+too... So, ahem... Uncle's
+got something nice for you.[WAIT]",2479
+"[PAGE]＞かわいい[FF04]ちゃんは
+魔界のおじさんに
+[FF1B]を貰った[WAIT]","[PAGE]＞Cute little [FF04]
+received [FF1B]
+from the Makai Uncle.[WAIT]",2480
+"[PAGE]しかし…おじちゃん思うにチョット…
+持ち物が…多いような…
+気がする…そ、そこでじゃ…[WAIT][PAGE]少し身軽になってきてはどうじゃ？
+それから、またここへ帰ってきなさい
+その時にいい物を上げよう…[WAIT]","[PAGE]But... Uncle thinks you might...
+be carrying a bit... too much...
+So, er, here's the thing...[WAIT][PAGE]Why not lighten your load a bit,
+then come back here again?
+I'll have something nice then...[WAIT]",2481
+"魔界びと：三日月の時、ここへ来ると
+素敵なおじ様がいるって聞いたの
+だから、ここでずーっと待ってるの！[WAIT][PAGE]三日月の時におじ様に出会った
+かわいい女の子は、とても素敵な
+プレゼントが貰えるって聞いたの！[WAIT][PAGE]あわてんぼさんのためにいっておくけど
+三日月は３／８じゃなく１／８だからね
+これで、あわてんぼさんも心配なし！[WAIT][PAGE]ところで[FF7C]…[FF7C]…[FF7C]…[FF7C]
+今日は三日月だったかしら？
+アナタ知らない？[WAIT]","Makai native: I heard a lovely
+gentleman comes here at the
+crescent moon. So I'm waiting![WAIT][PAGE]I heard cute girls who meet him
+at the crescent moon get a
+really lovely present![WAIT][PAGE]Note for all you scatterbrains:
+the crescent is 1／8, not 3／8.
+Now no scatterbrain can miss it![WAIT][PAGE]By the way[FF7C]...[FF7C]...[FF7C]...[FF7C]
+is the moon a crescent today?
+Do you know?[WAIT]",2482
+"魔界びと：おじ様なら、もう来ないわ
+私の[FF1B]が最後だったの
+本当にゴメンナサイね！[WAIT][PAGE]けど[FF7C]…[FF7C]…[FF7C]…[FF7C]
+[FF1B]って何に使う物なの？
+アナタわかる？[WAIT]","Makai native: The gentleman won't
+come anymore. My [FF1B]
+was the last one. So sorry![WAIT][PAGE]But[FF7C]...[FF7C]...[FF7C]...[FF7C]
+what's [FF1B] for?
+Do you know?[WAIT]",2483
+"魔界びと：おじ様なら、もう来ないわ
+私の[FF1B]が最後だったの
+本当にゴメンナサイね！[WAIT][PAGE]けど[FF7C]…[FF7C]…[FF7C]…[FF7C]
+これサイズがちっちゃいのかなぁ？
+アナタサイズいくつ？[WAIT]","Makai native: The gentleman won't
+come anymore. My [FF1B]
+was the last one. So sorry![WAIT][PAGE]But[FF7C]...[FF7C]...[FF7C]...[FF7C]
+maybe it's just too small?
+What size are you?[WAIT]",2492
+"魔界びと：三日月の時ここへ来ると
+素敵なおじ様がいるって聞いたの
+だから、ここでずーっと待ってるの！[WAIT][PAGE]三日月の時におじ様に出会った
+かわいい女の子はとても素敵な
+プレゼントが貰えるって聞いたの！[WAIT][PAGE]あわてんぼさんのためにいっておくけど
+三日月は３／８じゃなく１／８だからね
+これで、あわてんぼさんも心配なし！[WAIT][PAGE]ところで[FF7C]…[FF7C]…[FF7C]…[FF7C]
+今日は三日月だったかしら？
+アナタ知らない？[WAIT]","Makai native: I heard a lovely
+gentleman comes here at the
+crescent moon. So I'm waiting![WAIT][PAGE]I heard cute girls who meet him
+at the crescent moon get a
+really lovely present![WAIT][PAGE]Note for all you scatterbrains:
+the crescent is 1／8, not 3／8.
+Now no scatterbrain can miss it![WAIT][PAGE]By the way[FF7C]...[FF7C]...[FF7C]...[FF7C]
+is the moon a crescent today?
+Do you know?[WAIT]",2500
+"魔界びと：三日月の時、ここへ来ると
+素敵なおじ様がいるって聞いたの
+だから、ここでずーっと待ってるの！[WAIT][PAGE]三日月の時におじ様に出会った
+かわいい女の子はとても素敵な
+プレゼントが貰えるって聞いたの！[WAIT][PAGE]あわてんぼさんのためにいっておくけど
+三日月は３／８じゃなく１／８だからね
+これで、あわてんぼさんも心配なし！[WAIT][PAGE]ところで[FF7C]…[FF7C]…[FF7C]…[FF7C]
+今日は三日月だったかしら？
+アナタ知らない？[WAIT]","Makai native: I heard a lovely
+gentleman comes here at the
+crescent moon. So I'm waiting![WAIT][PAGE]I heard cute girls who meet him
+at the crescent moon get a
+really lovely present![WAIT][PAGE]Note for all you scatterbrains:
+the crescent is 1／8, not 3／8.
+Now no scatterbrain can miss it![WAIT][PAGE]By the way[FF7C]...[FF7C]...[FF7C]...[FF7C]
+is the moon a crescent today?
+Do you know?[WAIT]",2509
+"魔界びと：昔はこの塔も
+魔界の中ほどに当たる場所にあり
+塔の外へも行けたものだった[WAIT][PAGE]だが、魔神皇様が人間の世界に
+引きよせ、魔界のハズレに来てからは
+塔の外へは行けなくなったのだ[WAIT][PAGE]以来、どこへも行けぬこの塔は
+”幽閉の塔”と呼ばれている……[WAIT]","Makai native: Long ago, this tower
+stood in the middle of the Makai,
+and one could go outside it.[WAIT][PAGE]But since the Demon Emperor drew
+it toward the human world, to the
+Makai's edge, none can leave it.[WAIT][PAGE]Trapped with nowhere to go, it is
+now called ""the Tower of
+Confinement""...[WAIT]",2523
+"魔界びと：魔神皇様の配下になった
+マンモンは、アモンの力を授かり
+強くなったという[WAIT][PAGE]魔神皇様に体と魂とに引き裂かれた
+アモンの体にあたる部分の力を
+頂いたということだ[WAIT][PAGE]魂のみとなり、力を奪われたアモンは
+この塔の地下に閉じ込められたという
+今頃はどうしているやら……[WAIT]","Makai native: They say Mammon,
+now the Demon Emperor's servant,
+grew strong with Amon's power.[WAIT][PAGE]The Demon Emperor tore Amon into
+body and soul, and Mammon was
+given the power of the body.[WAIT][PAGE]Amon, left a powerless soul, was
+locked beneath this tower. Who
+knows what's become of him...[WAIT]",2527
+"アキラ：……どうもおかしいと思ったが
+まさか、マンモンなんかにオレの力を
+奪われていようとはな[WAIT][PAGE]奴に利用されるくらいなら
+いっそのこと、無くなってた方が
+良かったが……[WAIT][PAGE]いや……[SP]奴を倒すことができれば
+あるいは……[FF7C][WAIT]","Akira: ...I knew something was off,
+but to think Mammon of all demons
+had stolen my power...[WAIT][PAGE]Better it were gone for good
+than used by that bastard...[WAIT][PAGE]No... If I can beat him,
+then maybe...[FF7C][WAIT]",2528
+幕弥,,2540
+"[PAGE]魔界びと：お一人で憤怒界を行く人
+あなた…あなただけに
+いいモノ[SP]あ・げ・る[WAIT]","[PAGE]Makai native: You, crossing
+Wrath World all alone... For you,
+j-u-s-t you, a little present.[WAIT]",2541
+"[PAGE]なーんだ[SP]二人連れじゃない
+それじゃ[SP]だ・め・よ[WAIT]","[PAGE]Oh, phooey. There's two of you.
+Then it's n-o d-e-a-l.[WAIT]",2542
+"[PAGE]”[FF1B]”よ
+……はい、£１００００ね[FF7C][FF7C]
+何よ、タダじゃないわよ[WAIT]","[PAGE]It's ""[FF1B]""...
+That'll be 10,000 Macca.[FF7C][FF7C]
+What? It's not free, you know.[WAIT]",2543
+[PAGE]＞£１００００渡しますか？,"[PAGE]＞Pay 10,000 Macca?",2544
+"[PAGE]魔界びと：うふふっ
+素直な人って[SP]ス・キ・よ[WAIT]","[PAGE]Makai native: Hee hee.
+I just l-o-v-e honest types.[WAIT]",2545
+"[PAGE]魔界びと：うふふっ
+じゃあ、あなたのカラダで
+払って[SP]く・れ・る？","[PAGE]Makai native: Hee hee.
+Then how about paying me
+with your b-o-d-y?",2547
+"[PAGE]うふふっ[SP]じゃあ
+目をつぶってくれる？","[PAGE]Hee hee. Then why don't
+you close your eyes?",2548
+"ハナの下伸ばしやがって
+このスケベ野郎！[WAIT]","Look at you, all hot and bothered!
+You dirty lech![WAIT]",2549
+"[PAGE]あら残念、せっかく
+イイことしようと思ったのに[WAIT]","[PAGE]Aw, too bad. And I wanted
+to show you a good time.[WAIT]",2550
+[PAGE]何よっ[SP]いくじなし！[WAIT],[PAGE]Hmph! Chicken![WAIT],2551
+[PAGE]ふっ[SP]シケた女ね、あっちへ行きな[WAIT],[PAGE]Hmph. What a drab girl. Get lost.[WAIT],2552
+[PAGE]ふっ[SP]貧乏人に用は無いわよ[WAIT],[PAGE]Hmph. I've no use for paupers.[WAIT],2553
+ぢぉ▼,,2555
+屈ラ屈ラ初,,2556
+"[PAGE]魔界びと：手形を持っている者しか
+通さんぞ、お前は…[FF7C]…[FF7C]
+","[PAGE]Makai native: Only those with a
+pass may go through. You...[FF7C]...[FF7C]
+",2557
+持ってないな、帰れ！[WAIT],don't have one. Go back![WAIT],2558
+持ってるな、通れ……[WAIT],have one. Go on through...[WAIT],2559
+Ｒぉ▼オ・,,2560
+屈ラ初屈初,,2561
+＞誰もいない……[WAIT],＞No one is here...[WAIT],2580
+"大月：・・・なぜ・・・
+私のプラズマ・パワーが負けるのだ
+全身を改造したのに・・・[WAIT][PAGE]・・・な、何故だ・・・[WAIT]","Otsuki: ...Why...
+Why did my plasma power lose?
+I remodeled my entire body...[WAIT][PAGE]...W-why...?[WAIT]",2582
+[PAGE]＞ついに大月を倒した……[WAIT],"[PAGE]＞At last, Otsuki is defeated...[WAIT]",2583
+＞飽食界（ホウショクカイ）,＞Gluttony World,2587
+"の
+扉は閉ざされている[WAIT]","
+The door is shut.[WAIT]",2588
+"の
+扉の封印は解けている[WAIT]","
+The door's seal is broken.[WAIT]",2589
+"に
+行きますか？","
+Go there?",2590
+＞怠惰界（タイダカイ）,＞Sloth World,2593
+＞傲慢界（ゴウマンカイ）,＞Pride World,2599
+初初,,2605
+ｒな,,2606
+＞貪欲界（ドンヨクカイ）,＞Greed World,2608
+"＞これより[SP]
+","＞Now entering 
+",2615
+＞傲慢界（ゴウマンカイ）[WAIT],＞Pride World[WAIT],2616
+傲慢界（ゴウマンカイ）を出ますか？,Leave Pride World?,2617
+＞飽食界（ホウショクカイ）[WAIT],＞Gluttony World[WAIT],2621
+飽食界（ホウショクカイ）を出ますか？,Leave Gluttony World?,2622
+＞これより怠惰界（タイダカイ）,＞Now entering Sloth World,2625
+怠惰界（タイダカイ）を出ますか？,Leave Sloth World?,2626
+／ザぎＴ,,2630
+＞これより嫉妬界（シットカイ）,＞Now entering Envy World,2631
+嫉妬界（シットカイ）を出ますか？,Leave Envy World?,2632
+＞貪欲界（ドンヨクカイ）[WAIT],＞Greed World[WAIT],2638
+＞貪欲界（ドンヨクカイ）を出ますか？,＞Leave Greed World?,2639
+６・６・７。８・８・９．ＡＸＢ？ＣＩＤＮＥぐＨＸＪ・Ｋ、ＬＮＬぐＯＨＱぞＱ,,2643
+初弥,,2644
+きグＫ,,2646
+転屈転初,,2648
+＞嫉妬界（シットカイ）,＞Envy World,2650
+＞憤怒界（フンヌカイ）,＞Wrath World,2654
+＞これより憤怒界（フンヌカイ）,＞Now entering Wrath World,2658
+憤怒界（フンヌカイ）を出ますか？,Leave Wrath World?,2659
+．。。ＳぽＳぽーＳほＳ◆〇。・Ｓ◆〇Ｓぽー,,2661
+ラ転,,2663
+"＞ゲート
+何かの魔力で閉ざされているようだ[WAIT]","＞Gate
+Some magic power seems to seal it.[WAIT]",2664
+"＞ゲート
+向こうへ行きますか？","＞Gate
+Go through?",2665
+ララ弥,,2667
+ａこぼこま、,,2669
+？こま、こ□／,,2670
+"アキラ：……どうも、変な気を感じるぜ
+ここを支配している奴の物らしいが
+この感じは、覚えがある……[FF7C][WAIT]","Akira: ...I sense a strange aura.
+It must be from whoever rules here,
+and it feels familiar...[FF7C][WAIT]",2673
+ｘァ,,2678
+"[PAGE]占い師：そなたの迷い、悩みを
+打ち払い、正しき道へと
+導いてしんぜよう[WAIT]","[PAGE]Fortune-teller: I shall dispel
+your doubts and worries and guide
+you onto the true path.[WAIT]",2687
+"[PAGE]正しき道へ導いて欲しければ
+£１００を納めよ","[PAGE]If you wish to be guided,
+offer 100 Macca.",2688
+"[PAGE]うむ……うむむむむ
+そなたがとるべき道は…[WAIT]","[PAGE]Hmm... hmmmmm...
+The path you must take is...[WAIT]",2689
+[PAGE]£が無ければ、占えぬ[WAIT],"[PAGE]No Macca, no fortune.[WAIT]",2690
+[PAGE]迷い、悩みし時[SP]来るがよい[WAIT],[PAGE]Come when you are lost or troubled.[WAIT],2691
+奥にひそむ悪魔と戦うがよい[WAIT],Fight the demon lurking within.[WAIT],2692
+新たな扉を開けるのだ[WAIT],Open a new door.[WAIT],2693
+"ラッキーアイテムは”[FF1B]”
+持っているのは、白服の中年男……[WAIT]","Your lucky item is ""[FF1B]"".
+Its holder: a middle-aged man
+in white...[WAIT]",2694
+食べられてみるのも、また一興[WAIT],Being eaten might prove amusing...[WAIT],2695
+"掘って、掘って、掘られて、掘って
+掘って、掘って、掘りまくれ[WAIT]","Dig, dig, get dug, then dig,
+dig, dig, and dig like mad.[WAIT]",2697
+"ムッ…[SP]これまた何ともいい男
+わらわもホレてしまいそう……[WAIT]","Mm... What a fine figure of a man.
+Even I might fall for you...[WAIT]",2699
+"嫉妬界にて去りし者
+そなたが追わねば誰が追う……[WAIT]","One who departed in Envy World...
+If you won't follow, who will?[WAIT]",2700
+"あまたある宝箱
+開ける開けぬはお主等の勝手[WAIT]","Many are the treasure chests.
+To open or not is your affair.[WAIT]",2702
+"”ＬＡＢＯ”のカンバン
+貪欲界で探すがよい[WAIT]","Seek a sign reading ""LABO""
+in Greed World.[WAIT]",2703
+もはや行くべき道は、一つのみ[WAIT],Only one road remains to you now.[WAIT],2704
+たもと分かつも運命か……[WAIT],Parting ways may be your fate...[WAIT],2706
+£で買わねば始まらぬ[WAIT],Nothing begins till you buy.[WAIT],2707
+無理を言われて困るやも……[WAIT],You may be asked the impossible...[WAIT],2708
+力強き仲魔は在り難いぞ[WAIT],A strong ally is a blessing.[WAIT],2709
+命下した男に会うがよい[WAIT],Meet the man who gave the order.[WAIT],2710
+またまた、あの男と戦うのだ[WAIT],"Once more, you will fight that man.[WAIT]",2711
+命には素直に従うがよい……[WAIT],Obey your orders meekly...[WAIT],2713
+"そなたらが探したる二人……
+元の姿にあらざるかも[WAIT]","The two you seek... may not be
+as they once were.[WAIT]",2715
+もはや、行くべき道は一つのみ[WAIT],Only one road remains to you now.[WAIT],2716
+初初ラ,,2722
+初転転ラ,,2745
+弥転転屈,,2746
+転転初,,2747

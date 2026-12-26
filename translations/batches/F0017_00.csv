@@ -1,0 +1,247 @@
+jp_text,en_text,id
+ナカマを呼ぶ,Summon ally,3902
+ナカマを戻す,Recall ally,3903
+ナカマを外す,Dismiss ally,3904
+魔法解析,Magic analysis,3905
+オートマッピング,Auto-map,3906
+デビルアナライズ,Devil Analyze,3907
+コンフィグ,Config,3908
+アイテム解析,Item analysis,3909
+マーカーセット,Set marker,3910
+使う,Use,3911
+並べ替え,Sort,3912
+オートリカバー,Auto-heal,3913
+捨てる,Discard,3914
+装備する,Equip,3915
+装備を外す,Unequip,3916
+買う,Buy,3917
+売る,Sell,3918
+説明,Info,3919
+ステータスを見る,View status,3920
+店を出る,Leave shop,3921
+ＲＡＭチェック,RAM check,3922
+アイテム,Items,3923
+装備品,Equipment,3924
+酒を飲む,Have a drink,3925
+話を聞く,Listen,3926
+ＨＰ・ＭＰの回復,Restore HP and MP,3927
+アイテムを買う,Buy items,3928
+ステイタスの治療,Cure ailments,3929
+ステイタスを見る,View status,3930
+復活,Revive,3931
+外に出る,Go outside,3932
+呪いを解く,Lift curse,3933
+記録,Record,3934
+トレーニング,Training,3935
+プラズマソード,Plasma Edge,3936
+ジャイロジェット,Gyrojet,3937
+ギガスマッシャー,Giga Smasher,3938
+レールガン,Railgun,3939
+ブラスターガン,Blaster Gun,3940
+まけてもらう,Haggle,3941
+脅し取る,Extort,3942
+諦める,Give up,3943
+無理やり連れ出す,Drag them out,3944
+名前を入力,Enter name,3945
+ＣＯＭＰを破壊する,Destroy COMP,3946
+ヴァーチャル・バトル,Virtual Battle,3947
+ＬＥＶＥＬ[SP]１,LEVEL 1,3948
+ＬＥＶＥＬ[SP]２,LEVEL 2,3949
+ＬＥＶＥＬ[SP]３,LEVEL 3,3950
+アクマＸ２合体,Demon x2 fusion,3951
+アクマＸ３合体,Demon x3 fusion,3952
+剣Ｘ２合体,Sword x2 fusion,3953
+ＬＥＶＥＬ[SP]４,LEVEL 4,3954
+邪教の館,Cathedral of Shadows,3955
+ＬＡＷ,LAW,3956
+ＣＨＡＯＳ,CHAOS,3957
+バトル,Battle,3958
+ＢＧＭ１,BGM 1,3959
+ＢＧＭ２,BGM 2,3960
+ＢＧＭ３,BGM 3,3961
+整頓,Organize,3962
+威圧的,Intimidating,3963
+ゲームスタート,Game Start,3964
+アドバイスを聞く,Get advice,3965
+転送,Transfer,3966
+剣・アクマ合体,Sword and demon fusion,3967
+剣Ｘ２・アクマ合体,Sword x2 and demon fusion,3968
+コインと交換,Trade for coins,3969
+アイテムと交換,Trade for items,3970
+セイレイと交換,Trade for spirits,3971
+コードブレーカー,Code Breaker,3972
+スロット１,Slot 1,3973
+スロット２,Slot 2,3974
+スロット３,Slot 3,3975
+ＫＥＮＯ,KENO,3976
+バカラ,Baccarat,3977
+ビッグ＆スモール,Big and Small,3978
+ロシアンルーレット,Russian Roulette,3979
+スロットチェック１,Slot check 1,3980
+スロットチェック２,Slot check 2,3981
+スロットチェック３,Slot check 3,3982
+カジノ予備０,Casino spare 0,3983
+カジノ予備１,Casino spare 1,3984
+ティフェレト,Tiphereth,3985
+ネツァク,Netzach,3986
+ホド,Hod,3987
+イェソド,Yesod,3988
+１番台,Machine 1,3989
+２番台,Machine 2,3990
+３番台,Machine 3,3991
+４番台,Machine 4,3992
+前に戻る,Go back,3993
+リペア・ガレージ,Repair Garage,3994
+ターミナルを使う,Use terminal,3995
+かえる,Head home,3996
+ガイア神殿,Gaia Temple,3997
+レベル[SP]１[SP][SP]£[SP]２０,Level 1  £20,3998
+レベル[SP]２[SP][SP]£[SP]３０,Level 2  £30,3999
+レベル[SP]３[SP][SP]£[SP]４０,Level 3  £40,4000
+レベル[SP]４[SP][SP]£[SP]５０,Level 4  £50,4001
+レベル[SP]１[SP][SP]£[SP]４５,Level 1  £45,4002
+レベル[SP]２[SP][SP]£[SP]５５,Level 2  £55,4003
+レベル[SP]３[SP][SP]£[SP]６５,Level 3  £65,4004
+レベル[SP]４[SP][SP]£[SP]７５,Level 4  £75,4005
+レベル[SP]１[SP][SP]£[SP]８０,Level 1  £80,4006
+レベル[SP]２[SP][SP]£１００,Level 2  £100,4007
+レベル[SP]３[SP][SP]£１２０,Level 3  £120,4008
+レベル[SP]４[SP][SP]£１４０,Level 4  £140,4009
+レベル[SP]１[SP][SP]£１００,Level 1  £100,4010
+レベル[SP]２[SP][SP]£１５０,Level 2  £150,4011
+レベル[SP]３[SP][SP]£２００,Level 3  £200,4012
+レベル[SP]４[SP][SP]£２５０,Level 4  £250,4013
+レベル[SP]１[SP][SP]£２００,Level 1  £200,4014
+レベル[SP]２[SP][SP]£３００,Level 2  £300,4015
+レベル[SP]３[SP][SP]£４００,Level 3  £400,4016
+レベル[SP]４[SP][SP]£５００,Level 4  £500,4017
+ＢＧＭ４,BGM 4,4018
+ＢＧＭ５,BGM 5,4019
+ＢＧＭ６,BGM 6,4020
+ＢＧＭ７,BGM 7,4021
+ＢＧＭ８,BGM 8,4022
+ＢＧＭ９,BGM 9,4023
+ＢＧＭ１０,BGM 10,4024
+ＢＧＭ１１,BGM 11,4025
+ＢＧＭ１２,BGM 12,4026
+ＢＧＭ１３,BGM 13,4027
+ＢＧＭ１４,BGM 14,4028
+ＢＧＭ１５,BGM 15,4029
+ＢＧＭ１６,BGM 16,4030
+ＢＧＭ１７,BGM 17,4031
+ＢＧＭ１８,BGM 18,4032
+ＢＧＭ１９,BGM 19,4033
+買い物の常識,Shopping basics,4034
+ＡＬＬ回復,Heal all,4035
+種族別に並べる,Sort by race,4036
+５０音別に並べる,Sort by name,4037
+レベル別に並べる,Sort by level,4038
+属性別に並べる,Sort by alignment,4039
+種族,Race,4040
+属性,Alignment,4041
+ナカマにしたアクマ,Recruited demons,4042
+戦う,Fight,4043
+説得する,Persuade,4044
+立ち去る,Leave,4045
+ＭＡＧと交換,Trade for MAG,4046
+１０００００マッカ,100000 Macca,4047
+１００００マッカ,10000 Macca,4048
+１０００マッカ,1000 Macca,4049
+男,Male,4050
+女,Female,4051
+パワータイプ,Power type,4052
+スピードタイプ,Speed type,4053
+バランスタイプ,Balanced type,4054
+大好き,Love it,4055
+好き,Like it,4056
+嫌い,Hate it,4057
+見た事もない,Never seen it,4058
+運動部,Sports club,4059
+文化部,Arts club,4060
+帰宅部,No club,4061
+わからない,Don't know,4062
+よくやる,All the time,4063
+よく忘れる,Often forget,4064
+絶対やらない,Never,4065
+絶対しない,Never,4066
+時々する,Sometimes,4067
+よくする,Often,4068
+したかどうか分らない,Can't remember,4069
+国語,Japanese,4070
+数学,Math,4071
+社会,Social studies,4072
+理科,Science,4073
+ない,None,4074
+野球,Baseball,4075
+サッカー,Soccer,4076
+ボクシング,Boxing,4077
+プロレス,Pro wrestling,4078
+持っていてよくかかる,"Have one, often rings",4079
+持っているがかからない,"Have one, never rings",4080
+持っていない,Don't have one,4081
+何の事か分らない,What's that?,4082
+外に出て遊ぶ,Play outside,4083
+家で遊ぶ,Play at home,4084
+読書する,Read,4085
+独りでいるのが好き,Being alone,4086
+２、３人でいるのが好き,With 2 or 3 friends,4087
+大勢でいるのが好き,In a big group,4088
+人数が数えられない,Can't count that high,4089
+交番に届ける,Hand it to police,4090
+独り占めする,Keep it all,4091
+みんなで分ける,Split it with everyone,4092
+金を捨てサイフを貰う,Keep only the wallet,4093
+丁寧に葬る,Bury it properly,4094
+適当な場所に捨てる,Dump it somewhere,4095
+見て見ぬ振りをする,Look the other way,4096
+棒で突つく,Poke it with a stick,4097
+トランクス,Boxers,4098
+ブリーフ,Briefs,4099
+ビキニパンツ,Bikini briefs,4100
+穿いていない,Not wearing any,4101
+コットン,Cotton,4102
+シルク,Silk,4103
+ノーコメント,No comment,4104
+捕まえる,Catch it,4105
+逃げる,Run,4106
+話し掛ける,Talk to it,4107
+タイトルデモ,Title demo,4108
+敵出現,Enemy appears,4109
+戦闘,Battle,4110
+レベルアップ,Level up,4111
+ボス１,Boss 1,4112
+ボス２,Boss 2,4113
+転生,Reincarnation,4114
+ダンジョン１,Dungeon 1,4115
+ダンジョン２,Dungeon 2,4116
+ダンジョン３,Dungeon 3,4117
+ダンジョン４,Dungeon 4,4118
+ダンジョン５,Dungeon 5,4119
+ダンジョン６,Dungeon 6,4120
+ダンジョン７,Dungeon 7,4121
+ダンジョン８,Dungeon 8,4122
+ダンジョン９,Dungeon 9,4123
+ダンジョン１０,Dungeon 10,4124
+ダンジョン１１,Dungeon 11,4125
+ダンジョン１２,Dungeon 12,4126
+ショップ１,Shop 1,4127
+ショップ２,Shop 2,4128
+合体,Fusion,4130
+イベント１,Event 1,4131
+イベント２,Event 2,4132
+イベント３,Event 3,4133
+イベント４,Event 4,4134
+カジノ,Casino,4135
+ロウ１,Law 1,4136
+ロウ２,Law 2,4137
+ニュートラル１,Neutral 1,4138
+ニュートラル２,Neutral 2,4139
+カオス１,Chaos 1,4140
+その１,Part 1,4141
+その２,Part 2,4142
+その３,Part 3,4143
+また今度,Maybe later,4146
+その４,Part 4,4147
+その５,Part 5,4148
+カオス２,Chaos 2,4149
+校歌,School song,4150
