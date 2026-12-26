@@ -44,6 +44,18 @@ Tested in DuckStation.
 - The school song in two endings keeps its Japanese on screen, with English subtitles.
 - Debug-only menus are not translated.
 
+## Tools
+
+`tools/` holds the Python scripts that build the patch: text extraction (`extract_script.py`), the English
+font (`en_font.py`, `build_font.py`), insertion and disc rebuild (`insert_script.py`, `cdimage.py`), movie
+captions (`movie_captions.py`, `str_video.py`) and checks (`check_translation.py`, `verify_build.py`).
+`smt_if_ps1.tbl` is the game's character table.
+
+They expect the original disc in `Shin Megami Tensei If... (Japan) (v1.1)/` and its files extracted to
+`extracted/`. The translation files are not in this repository, because they are keyed by the original
+Japanese lines; the scripts are published as a reference for how the game stores its text and how the
+patch is made.
+
 ## Disclaimer
 
 This is an unofficial fan translation. *Shin Megami Tensei if...* is © ATLUS. This repository and the patch contain no game data; you need your own copy of the game.
