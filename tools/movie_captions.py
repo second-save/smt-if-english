@@ -201,9 +201,14 @@ def text_layer(spec, n, size, alphas):
     for (c, x, _, text), alpha in zip(spec["lines"], alphas):
         if alpha <= 0:
             continue
+        # sub-pixel position, as the Japanese scrolls: blend the line drawn at the two nearest rows (rounding
+        # to whole rows moved the text in uneven 1 px jumps)
+        y = c - spec["speed"] * n - 1
+        y0 = int(np.floor(y))
         im = Image.new("L", (w, h), 0)
-        ImageDraw.Draw(im).text((x, round(c - spec["speed"] * n) - 1), text, font=font, fill=255)
-        a = np.asarray(im, dtype=np.float32) / 255 * alpha
+        ImageDraw.Draw(im).text((x, y0), text, font=font, fill=255)
+        a = np.asarray(im, dtype=np.float32) / 255
+        a = ((1 - (y - y0)) * a + (y - y0) * np.vstack([np.zeros((1, w), np.float32), a[:-1]])) * alpha
         ink = np.maximum(ink, a)
         for dy in (-1, 0, 1):
             for dx in (-1, 0, 1):
