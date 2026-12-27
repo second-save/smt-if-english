@@ -162,7 +162,8 @@ CHOICE_MAX_CODES = 35
 MESSAGE_BUFFER_ALLOC = 0x80049580  # addiu $a0, $zero, 0x400
 # Shift-JIS strings of the level-up screen (converted to glyph codes when drawn; full-width Latin letters
 # are the English glyphs). Each replacement is no longer than the original and ends with the same NUL.
-SJIS_STRINGS = {0x800F862C: ("これでよろしいですか？", "Ｃｏｎｆｉｒｍ？"), 0x800F8644: ("のこりポイント", "Ｐｏｉｎｔｓ")}
+# That screen draws them in the large font, which has capitals only: lowercase came out as the macca sign.
+SJIS_STRINGS = {0x800F862C: ("これでよろしいですか？", "ＣＯＮＦＩＲＭ？"), 0x800F8644: ("のこりポイント", "ＰＯＩＮＴＳ")}
 PARTY_SUFFIX = 0x8002CEB0  # FUN_8002ce24: hero name + 達 ("and co.", code 0x3BB, now a letter pair) for [FF6F]
 
 

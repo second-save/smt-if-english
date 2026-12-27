@@ -214,8 +214,12 @@ def plain_runs(text):
     return [r for r in TOKEN.split(text) if r]
 
 
-DIALOGUE_PAIRS = 40
-DIALOGUE_ALPHABET_MAX = 125  # of the 147 cache slots; the rest is room for names put in by placeholders
+# Dialogue windows give every glyph drawn its own sprite slot (no reuse for repeated glyphs), and a page's
+# slots are freed only after the next page is drawn: past ~150 slots for two pages in a row, the window
+# drops what it has drawn (text vanishes, or a page comes up empty) and soon after hangs with a garbage
+# screen. Measured in DuckStation with pages of 73-100 glyphs. A page next to an unknown one (the first
+# and last of a message) gets half.
+GLYPH_POOL = 147
 
 
 def is_dialogue(f):
@@ -235,17 +239,37 @@ PLACEHOLDERS = {0xFF04, 0xFF05, 0xFF7D, 0xFF18, 0xFF19, 0xFF7F, 0xFF1B, 0xFF7A, 
                 0xFF68, 0xFF6F, 0xFF70, 0xFF71, 0xFF76, 0xFF77, 0xFF7B, 0xFF88}
 
 
+NAME_GLYPHS = 8  # glyphs a placeholder's name usually draws (hero, partner, demon)
+
+
+def page_glyphs(codes):
+    """Sprite slots each page ([PAGE]-separated) of a dialogue message takes."""
+    out = [0]
+    for c in codes:
+        if c == 0xFF02:
+            out.append(0)
+        else:
+            out[-1] += 1 if c < 0xFF00 else NAME_GLYPHS if c in PLACEHOLDERS else 0
+    return out
+
+
+assert page_glyphs([0x34, 0xFF03, 0xFF04, 0xFF02, 0x35]) == [1 + NAME_GLYPHS, 1]
+
+
 def runtime_limits(script, todo, enc, tight=None):
     """Limits of the game's text code (found with Ghidra), as error messages:
-    - dialogue: the alphabet must fit the glyph cache (147 slots, held until a window closes), and a
+    - dialogue: two pages in a row must fit the window's sprite slots (GLYPH_POOL), and a
       message, placeholders expanded and each [WAIT] doubled, must fit the 0x400-byte copy buffer
       (FUN_8005a888 / FUN_80049300) unless the Japanese was already longer;
     - menus: FUN_80047688 writes one sprite per glyph into a buffer each caller sizes for the longest
       Japanese string of the table it draws from, so no string may have more codes than that."""
     out = []
-    alphabet = {c for r in todo if is_dialogue(r["file"]) for c in enc[r["id"]] if c < 0xFF00}
-    if len(alphabet) > DIALOGUE_ALPHABET_MAX:
-        out.append("dialogue uses %d distinct glyphs, at most %d fit" % (len(alphabet), DIALOGUE_ALPHABET_MAX))
+    for r in todo:
+        if is_dialogue(r["file"]):
+            g = page_glyphs(enc[r["id"]])
+            if max(g[0], g[-1]) > GLYPH_POOL // 2 or any(a + b > GLYPH_POOL for a, b in zip(g, g[1:])):
+                out.append("row %s: pages of %s glyphs (names counted as %d); two pages in a row may hold %d, "
+                           "the first and last page %d: add a [PAGE]" % (r["id"], g, NAME_GLYPHS, GLYPH_POOL, GLYPH_POOL // 2))
     longest = {}
     for r in script:
         key = (r["file"], r["block"])
@@ -504,6 +528,12 @@ def relayout_area(d, f, edits, exe):
     return out
 
 
+# Partner names (F0094 entry 0) are copied into the save as codes, so their multi-letter glyphs keep the
+# codes v1.1 gave them: a v1.1 save then shows the right name in any later build. v1.0 used other codes.
+SAVED_NAMES = {"14060": [(0x1A5, "Re"), (0x223, "iko")], "14061": [(0x242, "Yu"), (0x187, "mi")],
+               "14062": [(0x1C4, "Ch"), (0x135, "ar"), (0x28C, "lie")], "14063": [(0x1E2, "Aki"), (0x175, "ra")]}
+PINNED = {seq: code for pairs in SAVED_NAMES.values() for code, seq in pairs}
+
 OVERRIDES = "overrides.csv"  # jp_text, en_text, id: English for that one row only (e.g. a name in a narrow column)
 
 
@@ -541,6 +571,8 @@ def main():
         for p in glob.glob(os.path.join(tr_path, "**", "*.csv"), recursive=True):
             blank |= {r["jp_text"] for r in csv.DictReader(open(p, encoding="utf-8")) if not r.get("en_text")}
     slots = free_slots([r for r in script if r["jp_text"] not in en], blank)
+    assert set(PINNED.values()) <= set(slots), "a saved-name glyph slot is taken by untranslated text"
+    slots = [c for c in slots if c not in PINNED.values()]
     over = load_overrides(tr_path)
     text = {r["id"]: over.get(r["id"], en[r["jp_text"]]) for r in todo}
     # Location names, and menu strings that would not fit their slots otherwise, get glyphs of their own, as
@@ -558,14 +590,10 @@ def main():
                 break
             keep = len(missing)
         table.update(zip(missing, slots))
+        table.update(PINNED)
         mte = {code: seq for seq, code in table.items()}
-        # Dialogue windows cache each distinct glyph in one of 147 VRAM slots (s_wfvram.c) and keep them until
-        # the window closes; with no free slot the game writes through NULL and hangs. Dialogue therefore
-        # uses only the most common multi-letter glyphs, so its whole alphabet stays well under 147.
-        dialogue_table = dict(list(table.items())[:DIALOGUE_PAIRS])
-        table_for = lambda r: dialogue_table if is_dialogue(r["file"]) else table
         tight = set()
-        problems = runtime_limits(script, todo, {r["id"]: encode_text(text[r["id"]], rev, table_for(r)) for r in todo}, tight)
+        problems = runtime_limits(script, todo, {r["id"]: encode_text(text[r["id"]], rev, table) for r in todo}, tight)
         if own(tight) <= forced:
             break
         forced |= own(tight)
@@ -575,7 +603,8 @@ def main():
     per_file, n_old, n_new = {}, 0, 0
     for r in todo:
         old = [int(h, 16) for h in r["raw_hex"].split()]
-        new = encode_text(text[r["id"]], rev, table_for(r))
+        new = encode_text(text[r["id"]], rev, table)
+        assert r["id"] not in SAVED_NAMES or new == [c for c, _ in SAVED_NAMES[r["id"]]], "saved name %s" % r["id"]
         n_old += len(old)
         n_new += len(new)
         most = max(3, max(pg.count("\n") + 1 for pg in r["jp_text"].split("[PAGE]")))  # dialogue box: 3
@@ -590,7 +619,7 @@ def main():
             (int(r["offset"]), struct.pack("<%dH" % len(old), *old), struct.pack("<%dH" % len(new), *new)))
     expected = {r["id"]: r["raw_hex"] for r in script}  # what each string must read back as (verify_build.py)
     for r in todo:
-        expected[r["id"]] = " ".join("%04x" % c for c in encode_text(text[r["id"]], rev, table_for(r)))
+        expected[r["id"]] = " ".join("%04x" % c for c in encode_text(text[r["id"]], rev, table))
     os.makedirs(os.path.join(BASE, "build"), exist_ok=True)
     with open(os.path.splitext(out_bin)[0] + ".expected.csv", "w", newline="", encoding="utf-8") as fh:
         csv.writer(fh).writerows([["id", "raw_hex"]] + sorted(expected.items(), key=lambda kv: int(kv[0])))

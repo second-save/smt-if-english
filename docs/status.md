@@ -1,6 +1,6 @@
 # Status
 
-Released: v1.1 (2026-12-26). Next: **v1.2, built locally, not published** (`build/SMT if (full).bin`).
+Released: v1.3 (2026-12-27), v1.2 (2026-12-26).
 
 ## Build setup (once per checkout)
 
@@ -19,6 +19,29 @@ Released: v1.1 (2026-12-26). Next: **v1.2, built locally, not published** (`buil
   round-half-even, so lines jumped 2 px then paused) — issue #1.
 - Patch: `build/release/SMT if English v1.2.xdelta` (re-apply checked). Smoke: cold boot through the opening in headless DuckStation, no green frames.
 - Two silent lines translated (Akiko / Ideo "……", rows 2206, 2208).
+
+## v1.3 fixes from the v1.1 player reports (2026-12-27)
+
+- Text vanishing / empty boxes / Dr. Demonish softlock: a dialogue window takes one sprite slot per glyph
+  drawn and frees a page's slots only after the next page is drawn. Two pages past ~150 glyphs drop the
+  text drawn so far, and a few such pages later the game hangs on a garbage screen. Measured with test
+  pages put into Nova's first line (`ds_run.py`, route below). The old "147 *distinct* glyphs" limit was a
+  misreading, so dialogue now uses the full multi-letter table (script down from 148% to 106% of the Japanese
+  codes). `runtime_limits` checks pages: two in a row ≤ 147, first/last ≤ 73, names counted as 8.
+- A mid-page `[WAIT]` already starts a new line (a `[WAIT]\n` leaves a blank line).
+- Level-up screen: "ＰＯＩＮＴＳ" / "ＣＯＮＦＩＲＭ？" in capitals (that large font has no lowercase).
+- Partner names: copied into the save as codes, and the multi-letter codes changed between builds. They
+  are now pinned to v1.1's codes (`SAVED_NAMES`), so v1.1 saves are fine. v1.0 saves keep a garbled
+  partner name (v1.0 used other codes).
+- New-game route to Nova / name entry: first 20 lines of `work/route_newgame.txt`, then
+  `200 - / 4 circle / 100 - / 4 down / 30 - / 4 circle / 600 -` and `4 circle / 150 -` ×10 (≈ frame 5100).
+
+Still open (no save to reach them; need the reporter's memory card or a debug warp):
+- Fusion crash when fusing an Element (e.g. Aquans): not reproduced. The race-name slots were fixed in v1.1, and
+  F0048's result strings fit their 9-glyph rows. It may have been the dialogue overflow above.
+- Shop "所持数" label and the macca sign: neither is text in any file (Shift-JIS, codes or LZ), so they are
+  probably drawn as a graphic.
+- "Guardian Points" untranslated: no such string outside the debug overlay F0092. Needs a screenshot.
 
 ## Issues
 
