@@ -48,7 +48,7 @@ from extract_script import (BASE, DATA, is_junk, OVERLAY_TABLES, table_bytes, EN
                             raw_sections, string_table, text_runs)
 from mte import choose, encode_run, pieces  # noqa: E402
 from name_font import expansion_table, patch as patch_name_font  # noqa: E402
-from build_images import (DISCLAIMER_PAIR, NAME_LAYOUT_RAM, NAME_PAIRS, build_disclaimer, build_name_entry,
+from build_images import (DISCLAIMER_PAIR, NAME_LAYOUT_RAM, NAME_PAIRS, build_disclaimer, build_name_entry, build_ui_sheet,
                           name_code_patches)  # noqa: E402
 from movie_captions import CAPTIONS, build_movie  # noqa: E402
 
@@ -633,7 +633,7 @@ def main():
     f73_old, f73_new, layout, f73_words = build_name_entry()
     f83_old, f83_new = build_disclaimer()
     files, moved, extra = [("/D/F0014.BIN",) + build_menu_font(mte), ("/D/F0083.BIN", f83_old, f83_new),
-                           ("/D/F0073.BIN", f73_old, f73_new)] + [("/D/" + m,) + build_movie(m) for m in CAPTIONS], [], b""
+                           ("/D/F0073.BIN", f73_old, f73_new), ("/D/F0042.BIN",) + build_ui_sheet()] + [("/D/" + m,) + build_movie(m) for m in CAPTIONS], [], b""
     # read pairs must end in the sector of their last entry (pair_end): the redrawn images are smaller
     for at, old_words, new_words in ((NAME_PAIRS, [0x04000000, 0x04003800, 0x4800], f73_words),
                                      (DISCLAIMER_PAIR, [0x04000000, 0x2800], [0x04000000, pair_end(f83_new, 0, 2)])):

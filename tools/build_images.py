@@ -20,7 +20,7 @@ import sys
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build_font import FONT, entries_end, pair_end  # noqa: E402
+from build_font import FONT, compose, entries_end, pair_end  # noqa: E402
 from extract_script import DATA  # noqa: E402
 from rle_decode import MAGIC, find_blocks, rle, rle_encode  # noqa: E402
 
@@ -61,6 +61,48 @@ def build_disclaimer():
     if len(block) > len(d):
         raise SystemExit("F0083: new image is %d bytes, the file holds %d" % (len(block), len(d)))
     return d, block + b"\0" * (len(d) - len(block))
+
+
+# F0042: the UI sprite sheet (a CLUT entry, then at 0x800 an RLE image whose header holds its VRAM place
+# 640,256 instead of 0: 64 x 256 halfwords, 4bpp). Three labels on it are Japanese: (text, ink x, cap-top y,
+# area x0, y0, x1, y1). Ink is 15; the area's Japanese ink (15, and the 9/12 edges in the bar) becomes its
+# background (0, or 6 in the Guardian points bar), so the frames around stay.
+UI_SHEET_AT, UI_NEXT = 0x800, 0x4800  # the next entry (sector-aligned) stays where it is
+UI_LABELS = [("Owned", 176, 35, 174, 33, 208, 47),               # 所持数: shop, how many you have
+             ("Guardian", 178, 59, 174, 56, 239, 70),            # ガーディアン
+             ("Guardian Pts", 132, 219, 131, 219, 194, 227)]     # ガーディアンPTS: level-up bar
+
+
+def build_ui_sheet():
+    """(original F0042, new F0042)."""
+    d = open(os.path.join(DATA, "F0042.BIN"), "rb").read()
+    q = UI_SHEET_AT
+    assert d[q:q + 4] == b"\x02\x01\x01\x00", "F0042: unexpected layout"
+    size, x, y, w, h = struct.unpack_from("<I4H", d, q + 4)
+    assert (x, y, w, h) == (640, 256, 64, 256)
+    pix, end = rle(d, q + 16, w * h * 2)
+    assert end == q + size and not any(d[end:UI_NEXT])
+    W = w * 4
+    px = bytearray((b >> s) & 15 for b in pix for s in (0, 4))
+    for text, tx, ty, x0, y0, x1, y1 in UI_LABELS:
+        bg = px[(y1 - 1) * W + x1 - 1]  # the area's bottom-right pixel is background
+        for yy in range(y0, y1):
+            for xx in range(x0, x1):
+                if px[yy * W + xx] in (15, 9, 12):
+                    px[yy * W + xx] = bg
+        width, rows = compose(text)
+        assert tx + width <= x1, text
+        for r, line in enumerate(rows):
+            for c, dot in enumerate(line):
+                if dot not in ". ":
+                    assert y0 <= ty + r - 2 < y1, text  # font rows 2-9 are the capitals
+                    px[(ty + r - 2) * W + tx + c] = 15
+    new_pix = bytes(px[i] | px[i + 1] << 4 for i in range(0, len(px), 2))
+    body = rle_encode(new_pix)
+    block = d[q:q + 4] + struct.pack("<I4H", 16 + len(body), x, y, w, h) + body
+    if q + len(block) > UI_NEXT:
+        raise SystemExit("F0042: new sheet is %d bytes, %d fit" % (len(block), UI_NEXT - q))
+    return d, d[:q] + block + bytes(UI_NEXT - q - len(block)) + d[UI_NEXT:]
 
 
 NAME_LAYOUT_RAM = 0x80024814
@@ -141,6 +183,12 @@ def build_name_entry():
 
 
 if __name__ == "__main__":
+    old, new = build_ui_sheet()
+    sz, x, y, w, h = struct.unpack_from("<I4H", new, UI_SHEET_AT + 4)
+    pix = rle(new, UI_SHEET_AT + 16, w * h * 2)[0]
+    px = bytes(v * 17 for b in pix for v in (b & 15, b >> 4))
+    Image.frombytes("L", (w * 4, h), px).resize((w * 12, h * 3), Image.NEAREST).save(os.path.join(sys.argv[1], "F0042.png"))
+    print("F0042: %d -> %d bytes" % (struct.unpack_from("<I", old, UI_SHEET_AT + 4)[0], sz))
     old, new = build_disclaimer()
     (_, w, h, pix), = find_blocks(new)
     Image.frombytes("L", (w * 2, h), bytes(b * 8 for b in pix)).save(os.path.join(sys.argv[1], "F0083.png"))

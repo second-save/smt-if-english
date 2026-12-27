@@ -1,6 +1,6 @@
 # Status
 
-Released: v1.3 (2026-12-27), v1.2 (2026-12-26).
+Released: v1.4 (2026-12-27), v1.3 (2026-12-27), v1.2 (2026-12-26).
 
 ## Build setup (once per checkout)
 
@@ -39,9 +39,11 @@ Released: v1.3 (2026-12-27), v1.2 (2026-12-26).
 Still open (no save to reach them; need the reporter's memory card or a debug warp):
 - Fusion crash when fusing an Element (e.g. Aquans): not reproduced. The race-name slots were fixed in v1.1, and
   F0048's result strings fit their 9-glyph rows. It may have been the dialogue overflow above.
-- Shop "所持数" label and the macca sign: neither is text in any file (Shift-JIS, codes or LZ), so they are
-  probably drawn as a graphic.
-- "Guardian Points" untranslated: no such string outside the debug overlay F0092. Needs a screenshot.
+
+v1.4: the UI sprite sheet F0042 (RLE image at 0x800, VRAM 640,256; found with a
+PCSX-Redux VRAM dump from the Nova scene, since it is resident from boot) had three Japanese labels:
+所持数 → "Owned" (shop), ガーディアン → "Guardian", ガーディアンPTS → "Guardian Pts" (`build_images.build_ui_sheet`).
+The macca sign is a font glyph (F0012) and stays. The screens themselves are not checked in game (no save).
 
 ## Issues
 
