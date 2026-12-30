@@ -1,6 +1,6 @@
 # Status
 
-Released: v1.5 (2026-12-30), v1.4 (2026-12-27), v1.3 (2026-12-27), v1.2 (2026-12-26).
+Released: v1.6 (2026-12-30), v1.5 (2026-12-30), v1.4 (2026-12-27), v1.3 (2026-12-27), v1.2 (2026-12-26).
 
 ## Build setup (once per checkout)
 
@@ -44,6 +44,15 @@ Reporter's save state (v1.3, in front of Jakyo, Pride Town): `bug report/SLPM-87
 are uncompressed here, so an exe fix can be tested by patching its RAM copy (the state holds the old exe).
 Route from the state: `10 - / 6 up / 120 -`, `4 circle / 100 -` ×4, `4 circle / 100 - / 4 down / 30 - / 4 circle`
 → Aquans (two downs → Bogle). Its memory card's FILE 1 loads elsewhere (not the Cathedral).
+
+Second v1.4 report (`bug report 2/`, Sloth World), after v1.5:
+- Fusion hangs (Bogle + Ihika, Goblin + Jack Frost, Femme Hag's status) and the Tsuchigumo summon freeze: same
+  5-letter race overflow as above (Femme, Jirae, Brute), fixed in v1.5; not replayed (no save).
+- Battle/negotiation fragments joined with no space: the actor prefixes [FF04]は / [FF7D]は / [FF77]は were
+  translated as the bare name ("GarmIt attacked…"), now "[name]: "; 25 prefix fragments ending [SP][FF72] in
+  Japanese had lost the space. Rule: a fragment ending [FF72] that continues into the next needs its own space.
+- Untranslated: 4 negotiation lines (クックックック！, キャハハハハハハハハ！ばーか！, two もっとぉ★) were in no batch.
+- The hero's gun and ammo slots emptying now and then: the original game's behaviour (user ruling), not a bug.
 
 v1.4: the UI sprite sheet F0042 (RLE image at 0x800, VRAM 640,256; found with a
 PCSX-Redux VRAM dump from the Nova scene, since it is resident from boot) had three Japanese labels:

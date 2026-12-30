@@ -2,11 +2,11 @@ jp_text,en_text,id
 弥屈ラ’ラ,,8198
 ル声＋,,8199
 さらに、[FF72],"What's more, [FF72]",8215
-[FF04]は,[FF04],8216
-[FF04]と,[FF04] and,8217
-[FF7D]は,[FF7D],8218
-[FF77]も,[FF77] too,8219
-[FF77]は[FF72],[FF77][FF72],8220
+[FF04]は,[FF04]: ,8216
+[FF04]と,[FF04] and ,8217
+[FF7D]は,[FF7D]: ,8218
+[FF77]も,[FF77] too: ,8219
+[FF77]は[FF72],[FF77]: [FF72],8220
 [FF77]の足元にさく裂！,It exploded at [FF77]'s feet!,8221
 "奇妙な踊りを
 踊りまくった！","Danced a
@@ -79,7 +79,7 @@ with megaton force!",8267
 お・[FF7C]し・[FF7C]お・[FF7C]き[FF7C][FF7C]パァー[FF7C][FF7C][FF7C]ンチ！","Maiden's Wrath![FF7C][FF7C]
 Mega[FF7C] [FF7D][FF7C] A[FF7C]to[FF7C][FF7C][FF7C]o[FF7C][FF7C]o[FF7C][FF7C]mic[FF7C][FF7C]
 Pu-[FF7C]nish-[FF7C]ment[FF7C]![FF7C][FF7C] Pu-[FF7C][FF7C][FF7C]unch!",8272
-[FF77]の[FF72],[FF77]'s[FF72],8273
+[FF77]の[FF72],[FF77]'s [FF72],8273
 ×××を,xxx,8274
 ××××で,with xxxx,8275
 ×××のように,like xxx,8276
