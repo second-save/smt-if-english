@@ -29,10 +29,10 @@ You need your own copy of the game as a single-track BIN/CUE:
 | MD5 | `c63b16854ac2e75486025f5897ebff2e` |
 | SHA-1 | `95b2b5dcdf9aaab682d3dde65d6f2699828b8f52` |
 
-1. Download `SMT if English v1.4.xdelta` from the [releases](../../releases).
+1. Download `SMT if English v1.5.xdelta` from the [releases](../../releases).
 2. Apply it with [xdelta UI](https://www.romhacking.net/utilities/598/), [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher), or on the command line:
    ```
-   xdelta3 -d -s "Shin Megami Tensei If... (Japan) (v1.1).bin" "SMT if English v1.4.xdelta" "SMT if (English).bin"
+   xdelta3 -d -s "Shin Megami Tensei If... (Japan) (v1.1).bin" "SMT if English v1.5.xdelta" "SMT if (English).bin"
    ```
 3. Copy the original `.cue`, rename it to match the new `.bin`, and edit the `FILE` line inside it to the new file name.
 

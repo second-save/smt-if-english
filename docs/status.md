@@ -1,6 +1,6 @@
 # Status
 
-Released: v1.4 (2026-12-27), v1.3 (2026-12-27), v1.2 (2026-12-26).
+Released: v1.5 (2026-12-30), v1.4 (2026-12-27), v1.3 (2026-12-27), v1.2 (2026-12-26).
 
 ## Build setup (once per checkout)
 
@@ -36,9 +36,14 @@ Released: v1.4 (2026-12-27), v1.3 (2026-12-27), v1.2 (2026-12-26).
 - New-game route to Nova / name entry: first 20 lines of `work/route_newgame.txt`, then
   `200 - / 4 circle / 100 - / 4 down / 30 - / 4 circle / 600 -` and `4 circle / 150 -` ×10 (≈ frame 5100).
 
-Still open (no save to reach them; need the reporter's memory card or a debug warp):
-- Fusion crash when fusing an Element (e.g. Aquans): not reproduced. The race-name slots were fixed in v1.1, and
-  F0048's result strings fit their 9-glyph rows. It may have been the dialogue overflow above.
+Fusion crash (Fairy + Fairy → Aquans), fixed after v1.4: the demon status screen (exe, fusion result and COMP)
+draws the race into 0xC0-byte slots with a shadow (4 glyphs); "Element"/"Brute" (5) overran them and hung the GPU
+chain. `build_font.RACE_SHADOW` drops the shadow (9 glyphs). Found by tracing FUN_80047688 calls
+(`ds_run.py ... -tracepoint 0x80047688:ra,a0,a1,a3,sp+0x20,a0+0x20 -jsonout F`: arg5 = dest at sp+0x10).
+Reporter's save state (v1.3, in front of Jakyo, Pride Town): `bug report/SLPM-87153_1.zip`; DuckStation states
+are uncompressed here, so an exe fix can be tested by patching its RAM copy (the state holds the old exe).
+Route from the state: `10 - / 6 up / 120 -`, `4 circle / 100 -` ×4, `4 circle / 100 - / 4 down / 30 - / 4 circle`
+→ Aquans (two downs → Bogle). Its memory card's FILE 1 loads elsewhere (not the Cathedral).
 
 v1.4: the UI sprite sheet F0042 (RLE image at 0x800, VRAM 640,256; found with a
 PCSX-Redux VRAM dump from the Nova scene, since it is resident from boot) had three Japanese labels:

@@ -165,6 +165,10 @@ MESSAGE_BUFFER_ALLOC = 0x80049580  # addiu $a0, $zero, 0x400
 # That screen draws them in the large font, which has capitals only: lowercase came out as the macca sign.
 SJIS_STRINGS = {0x800F862C: ("これでよろしいですか？", "ＣＯＮＦＩＲＭ？"), 0x800F8644: ("のこりポイント", "ＰＯＩＮＴＳ")}
 PARTY_SUFFIX = 0x8002CEB0  # FUN_8002ce24: hero name + 達 ("and co.", code 0x3BB, now a letter pair) for [FF6F]
+# The demon status screen (fusion result, COMP) draws the race into two 0xC0-byte slots (s1 + 0x624, one per
+# frame) with a drop shadow: 2 * (20 * glyphs + 8) bytes, so 4 glyphs. A 5-glyph race ("Brute") wrote into
+# what follows and hung the GPU chain after the fusion. Flag bit 0 drops the shadow: 9 glyphs fit.
+RACE_SHADOW = 0x80078080  # ori $a3, $a3, 0x2ec
 
 
 def build_exe(mte=None):
@@ -183,6 +187,9 @@ def build_exe(mte=None):
     at = 0x800 + PARTY_SUFFIX - 0x80010000
     assert d[at:at + 4] == bytes.fromhex("bb030524"), "unexpected code at %x" % PARTY_SUFFIX
     new[at:at + 4] = bytes.fromhex("ffff0534")  # ori $a1, $zero, 0xFFFF: the name alone
+    at = 0x800 + RACE_SHADOW - 0x80010000
+    assert d[at:at + 4] == bytes.fromhex("ec02e734"), "unexpected code at %x" % RACE_SHADOW
+    new[at] = 0xED
     for a, (jp, en) in SJIS_STRINGS.items():
         at, old, text = 0x800 + a - 0x80010000, jp.encode("shift_jis"), en.encode("shift_jis")
         assert d[at:at + len(old) + 1] == old + b"\0" and len(text) <= len(old), "unexpected text at %x" % a
